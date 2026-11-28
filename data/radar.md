@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3222 · Updated: 28/11/2026, 21:15:23 (Asia/Kolkata)
+Run #3223 · Updated: 28/11/2026, 21:24:48 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(37)
+Sources this run: trends(36)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,11 +16,25 @@ Sources this run: trends(37)
 
 <details><summary>show</summary>
 
+### Ben Wang — 14/100
+
+**Event:** Ben Wang: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ben Wang ben wang: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 12 videos in last 6h · TTS ≈ 3.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Matt Damon — 18/100
 
 **Event:** Matt Damon: Casey Affleck on Matt Damon Rivalry, a Chris Nolan Phone Call and Being a Proud “Hollywood Outsider”
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(37)
 
 **Event:** Damon Says Returning: Matt Damon Says Returning Home After Filming The Odyssey Was ‘Difficult’ as He Adjusted to Family Life (Exclus
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -42,13 +56,13 @@ Sources this run: trends(37)
 
 **Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
-**Status:** RESEARCH
+**Status:** KEPT
 
-### Stephen Garcia — 31/100
+### Stephen Garcia — 26/100
 
 **Event:** Stephen Garcia: How Clemson's Hevin Brown-Shuler, South Carolina's Stephen Garcia bonded over cancer fight
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 9 · risk 64 · external momentum 31 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 9 · risk 64 · external momentum 26 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -58,11 +72,11 @@ Sources this run: trends(37)
 
 **Status:** RESEARCH
 
-### Fans Say It's — 22/100
+### Fans Say It's — 19/100
 
 **Event:** Fans Say It's: A First-Of-Its-Kind Oreo Just Hit Store Shelves—And Fans Say It’s a ‘GAME CHANGER’
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -76,27 +90,13 @@ Sources this run: trends(37)
 
 **Event:** Peter Hermann: Mariska Hargitay Joins Her Daughter’s Production of THE NUTCRACKER With Husband Peter Hermann
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · external momentum 28 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 64 · external momentum 25 below 45 — watching, not striking
 
 **Recommended angle**
 
 > What the Peter Hermann peter hermann: mariska hargitay joins her daughter’s production of the nutcracker with husband peter hermann filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Mark Ingram — 27/100
-
-**Event:** Mark Ingram: Brought to Tears by Surprise ‘Big Noon Kickoff’ Tribute
-
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Mark Ingram mark ingram: brought to tears by surprise ‘big noon kickoff’ tribute filings actually say — line by line — the part that was not supposed to be public
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
 
