@@ -1,0 +1,23 @@
+{
+  "runNo": 3221,
+  "at": "2026-11-28T15:17:50.221Z",
+  "rows": [
+    {
+      "event": "story-james-garner",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 25,
+      "window": "closed"
+    },
+    {
+      "event": "story-harry-potter",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 35,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
