@@ -1,0 +1,16 @@
+{
+  "runNo": 3245,
+  "at": "2026-11-28T23:22:49.355Z",
+  "rows": [
+    {
+      "event": "story-diego-state",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 20,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
