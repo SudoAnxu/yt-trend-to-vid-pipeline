@@ -1,0 +1,23 @@
+{
+  "runNo": 3239,
+  "at": "2026-11-28T22:00:20.379Z",
+  "rows": [
+    {
+      "event": "story-nate-sheppard",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 30,
+      "window": "closed"
+    },
+    {
+      "event": "story-david-mirkovic",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 12,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3238 · Updated: 29/11/2026, 03:18:51 (Asia/Kolkata)
+Run #3239 · Updated: 29/11/2026, 03:30:21 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Nate Frazier — 22/100
+### Nate Sheppard — 23/100
 
-**Event:** Nate Frazier: Georgia availability report reveals first update on Nate Frazier, Isiah Canion
+**Event:** Nate Sheppard: Watch Nate Sheppard set Duke football record with TD run vs NC State
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (+18 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 30 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Nate Frazier nate frazier: georgia rb nate frazier suffers injury on opening drive against georgia tech story is actually a money story — the other side of the fight
+> The Nate Sheppard story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Anthony Davis — 19/100
+### David Mirkovic — 17/100
 
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+**Event:** David Mirkovic: Brad Underwood’s update on David Mirkovic injury shows he is inching closer to an Illinois basketball return
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-24 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Anthony Davis anthony davis: is anthony davis playing tonight filings actually say — line by line — the other side of the fight
+> What the David Mirkovic david mirkovic: notebook: illini's pace wearing down opponents; david mirkovic nearing return to practice filings actually say — line by line — the other side of the fight
 
-**Competition:** 19 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
