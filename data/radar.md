@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3226 · Updated: 28/11/2026, 22:37:15 (Asia/Kolkata)
+Run #3227 · Updated: 28/11/2026, 22:44:19 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,11 +16,39 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Ryan Day — 23/100
+
+**Event:** Ryan Day: Dave Portnoy on Fox ‘Big Noon’ Exit: Ryan Day Thinks I ‘Doxxed’ Him
+
+**Why now:** 2 source lane(s): news, trends · momentum 22 (+13 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Ryan Day ryan day: has struggled vs michigan. what is ohio state coach's record vs wolverines? filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Tyler Mahle — 26/100
+
+**Event:** Tyler Mahle: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+5 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tyler Mahle tyler mahle: braves bring back rhp tyler mahle on 2-year, $40m deal filings actually say — line by line — the number behind the headline
+
+**Competition:** 8 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Harry Kane — 24/100
 
 **Event:** Harry Kane: England's Thomas Tuchel backs star Harry Kane to win Ballon d'Or: 'The full package'
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+9 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-1 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -29,34 +57,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** BOOSTED
-
-### Jerry Jones — 23/100
-
-**Event:** Jerry Jones: won't give George Pickens the contract he wants, and his future may lie outside the Cowboys
-
-**Why now:** 2 source lane(s): news, trends · momentum 27 (+20 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Jerry Jones jerry jones: to 'question everything' after cowboys' 'damning' thanksgiving loss story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Brian Schottenheimer — 13/100
-
-**Event:** Brian Schottenheimer: OK with Cowboys' players-only meeting panned by Mike Tomlin
-
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Brian Schottenheimer brian schottenheimer: says jerry jones shares 'in our disappointment' story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.5h · sources: news, trends
-
-**Status:** KEPT
 
 
 </details>
