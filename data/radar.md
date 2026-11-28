@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3236 · Updated: 29/11/2026, 02:43:56 (Asia/Kolkata)
+Run #3237 · Updated: 29/11/2026, 02:59:20 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,9 +12,23 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (0)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
+
+### Anthony Davis — 19/100
+
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+18 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Anthony Davis anthony davis: is anthony davis playing tonight story is actually a money story — the other side of the fight
+
+**Competition:** 18 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
