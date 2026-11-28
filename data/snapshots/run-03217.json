@@ -1,0 +1,16 @@
+{
+  "runNo": 3217,
+  "at": "2026-11-28T12:34:06.348Z",
+  "rows": [
+    {
+      "event": "story-tom-brady",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
