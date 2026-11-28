@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3245 · Updated: 29/11/2026, 04:52:49 (Asia/Kolkata)
+Run #3246 · Updated: 29/11/2026, 05:24:36 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,19 +16,19 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Diego State — 26/100
+### Peter Porte — 32/100
 
-**Event:** Diego State: San Diego State vs. Fresno State live stream, where to watch online, CBS Sports Network channel finder, odds
+**Event:** Peter Porte: ‘The Most Wonderful Secret’ Cast, Plot, Filming Locations & How to Watch the Tammin Sursok & Peter Porte Holid
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-1 vs prev run) · spice 16 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 12 · risk 64 · external momentum 31 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Diego State diego state: why wsu football will have some extra motivation vs. san diego state filings actually say — line by line — the other side of the fight
+> The Peter Porte story is a proxy fight about something bigger — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
