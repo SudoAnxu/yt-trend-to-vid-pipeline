@@ -1,0 +1,23 @@
+{
+  "runNo": 3243,
+  "at": "2026-11-28T22:43:58.268Z",
+  "rows": [
+    {
+      "event": "story-alex-vesia",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 26,
+      "window": "closed"
+    },
+    {
+      "event": "story-adrian-morejon",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 8,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
