@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3232 · Updated: 29/11/2026, 00:31:44 (Asia/Kolkata)
+Run #3233 · Updated: 29/11/2026, 00:46:55 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,49 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Jack Sawyer — 23/100
+### Luis Enrique — 15/100
 
-**Event:** Jack Sawyer: trending now
+**Event:** Luis Enrique: PSG: Problème confirmé pour un cadre de Luis Enrique
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Jack Sawyer jack sawyer: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Aaron Rodgers' — 14/100
-
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
-
-**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Aaron Rodgers' aaron rodgers': tua tagovailoa cut, falcons gm releases statement as qb joins aaron rodgers, daniel jones in fa story is actually a money story — the other side of the fight
+> What the Luis Enrique luis enrique: “nobody asks me about it…” – luis enrique gets cheeky with journalists over “best team” stat filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Daniel Jones — 14/100
+### Jose Earthquakes — 24/100
 
-**Event:** Daniel Jones: drops 4 spots in NFL QB rankings entering Week 4
+**Event:** Jose Earthquakes: Know Before You Go: MNUFC vs. San Jose Earthquakes | November 7, 2026
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 15 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Daniel Jones daniel jones: tua tagovailoa cut, falcons gm releases statement as qb joins aaron rodgers, daniel jones in fa story is actually a money story — the other side of the fight
+> The Jose Earthquakes situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
 
 **Status:** ARCHIVED
 
