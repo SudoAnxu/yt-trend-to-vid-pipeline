@@ -1,0 +1,37 @@
+{
+  "runNo": 3252,
+  "at": "2026-11-29T02:28:40.798Z",
+  "rows": [
+    {
+      "event": "story-kurt-russell",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 7,
+      "window": "closed"
+    },
+    {
+      "event": "story-kurt-russell-s",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "closed"
+    },
+    {
+      "event": "story-danny-trejo",
+      "alert": "ARCHIVE",
+      "opportunity": 27,
+      "momentum": 21,
+      "window": "closed"
+    },
+    {
+      "event": "story-ben-shapiro-s",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
