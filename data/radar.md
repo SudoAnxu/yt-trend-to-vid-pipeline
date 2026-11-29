@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3276 · Updated: 30/11/2026, 00:17:13 (Asia/Kolkata)
+Run #3277 · Updated: 30/11/2026, 00:31:24 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(38)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,35 +12,63 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Chris Rodriguez — 21/100
+### Kirk Cousins — 13/100
 
-**Event:** Chris Rodriguez: Why Chris Rodriguez Jr. is Getting Carries Over Bhayshul Tuten for Jaguars
+**Event:** Kirk Cousins: Fantasy football free agent pickups: Kirk Cousins, Keon Coleman lead top options
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+9 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 1 (-24 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Chris Rodriguez chris rodriguez: jr. set for rb1 duties vs. tennessee filings actually say — line by line — the other side of the fight
+> What the Kirk Cousins kirk cousins: td to t.j. hockenson gives vikings 14-0 lead filings actually say — line by line — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Travis Etienne — 23/100
+### Will Anderson — 19/100
 
-**Event:** Travis Etienne: trending now
+**Event:** Will Anderson: Jr.'s strip-sack on Jones results in Indy turnover
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 21 (-8 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Travis Etienne travis etienne: trending now filings actually say — line by line — the other side of the fight
+> What the Will Anderson will anderson: ravens' offensive line faces an impossible will anderson jr. challenge in week 12 filings actually say — line by line — what happens next
 
-**Competition:** 9 videos in last 6h · TTS ≈ 4.3h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Chris Rodriguez — 24/100
+
+**Event:** Chris Rodriguez: Why Chris Rodriguez Jr. is Getting Carries Over Bhayshul Tuten for Jaguars
+
+**Why now:** 2 source lane(s): trends, news · momentum 28 (+5 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Chris Rodriguez story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Josh Cameron — 15/100
+
+**Event:** Josh Cameron: WATCH: Trevor Lawrence connects with Josh Cameron for TD vs Patriots
+
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Josh Cameron josh cameron: ollie gordon or josh cameron filings actually say — line by line — the other side of the fight
+
+**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -48,7 +76,7 @@ Sources this run: trends(38)
 
 **Event:** Jonathan Taylor: Actor Jonathan Taylor Thomas arrested in Malibu traffic stop
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -58,17 +86,17 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Malik Nabers — 25/100
+### Travis Etienne — 23/100
 
-**Event:** Malik Nabers: Giants vs. Commanders live updates: Malik Nabers TD forces overtime
+**Event:** Travis Etienne: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+7 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Malik Nabers malik nabers: j.j. mccarthy finds malik nabers in the end zone for td | giants vs. jaguars highlights filings actually say — line by line — the other side of the fight
+> What the Travis Etienne travis etienne: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
