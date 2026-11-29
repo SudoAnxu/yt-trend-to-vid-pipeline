@@ -1,0 +1,16 @@
+{
+  "runNo": 3266,
+  "at": "2026-11-29T14:29:45.382Z",
+  "rows": [
+    {
+      "event": "story-jon-ossoff",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 23,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}

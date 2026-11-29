@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3265 · Updated: 29/11/2026, 19:26:50 (Asia/Kolkata)
+Run #3266 · Updated: 29/11/2026, 19:59:45 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,17 +16,17 @@ Sources this run: trends(38)
 
 <details><summary>show</summary>
 
-### Ben Stiller — 20/100
+### Jon Ossoff — 17/100
 
-**Event:** Ben Stiller: Spielberg's forgotten war film launched Christian Bale AND Ben Stiller, and it secretly birthed Tropic Thunder
+**Event:** Jon Ossoff: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 15 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Ben Stiller ben stiller: finally breaks silence on severance's infamous arsenal references filings actually say — line by line — the detail nobody has explained
+> The Jon Ossoff jon ossoff: aoc’s 2028 chances against jon ossoff as she surges with dsa members story is actually a money story — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
