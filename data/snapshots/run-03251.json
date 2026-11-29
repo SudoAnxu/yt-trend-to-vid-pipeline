@@ -1,0 +1,16 @@
+{
+  "runNo": 3251,
+  "at": "2026-11-29T01:57:03.495Z",
+  "rows": [
+    {
+      "event": "story-ryan-rollins",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
