@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3264 · Updated: 29/11/2026, 19:12:01 (Asia/Kolkata)
+Run #3265 · Updated: 29/11/2026, 19:26:50 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,21 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Connor Wood — 21/100
+### Ben Stiller — 20/100
 
-**Event:** Connor Wood: dwts
+**Event:** Ben Stiller: Spielberg's forgotten war film launched Christian Bale AND Ben Stiller, and it secretly birthed Tropic Thunder
 
-**Why now:** 2 source lane(s): trends, news · momentum 32 (+20 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Connor Wood connor wood: rylee arnold’s boyfriend showed support for her and connor wood ahead of the pair’s sultry dwts freestyle story is actually a money story — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Michael Kors — 22/100
-
-**Event:** Michael Kors: Early Black Friday deals live now: Ugg, Michael Kors, Hoka, Dyson, Ring and more are on major sale for the 202
-
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 15 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Michael Kors michael kors: walmart black friday deals on style are as low as $5: shop hanes, crocs, michael kors, wrangler and more fashi filings actually say — line by line — the number behind the headline
+> What the Ben Stiller ben stiller: finally breaks silence on severance's infamous arsenal references filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** KEPT
-
-### Josh Cameron — 15/100
-
-**Event:** Josh Cameron: WATCH: Trevor Lawrence connects with Josh Cameron for TD vs Patriots
-
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-25 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Josh Cameron josh cameron: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+**Competition:** 16 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
