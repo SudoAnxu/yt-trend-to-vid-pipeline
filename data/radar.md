@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3261 · Updated: 29/11/2026, 16:41:53 (Asia/Kolkata)
+Run #3262 · Updated: 29/11/2026, 17:56:21 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,59 +16,59 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Robert De — 17/100
+### Warren Buffett — 17/100
 
-**Event:** Robert De: Niro and partner Tiffany host Anupam Kher for lunch in the US, gift him a cap: ‘Fortunate to call you my frien
+**Event:** Warren Buffett: Says Buy This Vanguard Index Fund -- It Could Turn $400 Per Month Into $820,000
 
-**Why now:** 1 source lane(s): news · momentum 10 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-6 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Robert De story is a proxy fight about something bigger — the other side of the fight
+> The Warren Buffett warren buffett: if the ai stock crash is just beginning, warren buffett says this is the warning investors should remember story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Reggie Absolom — 29/100
+### Ryan Day — 26/100
 
-**Event:** Reggie Absolom: 'Club Kid' Reggie Absolom on Jordan Firstman and Missing Harry Potter
+**Event:** Ryan Day: Dave Portnoy on Fox ‘Big Noon’ Exit: Ryan Day Thinks I ‘Doxxed’ Him
 
-**Why now:** 1 source lane(s): news · momentum 23 (-2 vs prev run) · spice 12 · risk 34 · external momentum 23 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Reggie Absolom story is a proxy fight about something bigger — the detail nobody has explained
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
-
-### Jordan Firstman — 23/100
-
-**Event:** Jordan Firstman: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+2 vs prev run) · spice 18 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jordan Firstman jordan firstman: 'club kid' reggie absolom on jordan firstman and missing harry potter filings actually say — line by line — the detail nobody has explained
+> What the Ryan Day ryan day: urban meyer says there is 'no chance' ryan day will get fired if michigan wins filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
-**Status:** KEPT
+**Status:** ARCHIVED
 
-### Harry Potter — 24/100
+### Eli Lilly — 20/100
 
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
+**Event:** Eli Lilly: retatrutide phase iii results
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 12 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-12 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Harry Potter story is a proxy fight about something bigger — the detail nobody has explained
+> What the Eli Lilly eli lilly: spends obesity windfall on $34bn dealmaking spree filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 17 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Will Be — 17/100
+
+**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
+
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Will Be will be: prediction: this will be eli lilly’s next growth area filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
