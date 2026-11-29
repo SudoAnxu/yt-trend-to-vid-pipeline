@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3249 · Updated: 29/11/2026, 06:35:45 (Asia/Kolkata)
+Run #3250 · Updated: 29/11/2026, 06:56:52 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,49 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Louis City — 19/100
+### Chad Lowe — 17/100
 
-**Event:** Louis City: Minnesota United vs St. Louis City: Major League Soccer stats & head-to-head
+**Event:** Chad Lowe: fiona lowe daughter of chad lowe
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Louis City louis city: daniel edelman, jeon sang-bin spark st. louis city to 3-2 victory over lafc to take first-round lead filings actually say — line by line — the other side of the fight
+> What the Chad Lowe chad lowe: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 10 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Joel Embiid — 18/100
+### Chad Lowe's — 20/100
 
-**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
+**Event:** Chad Lowe's: New details released after death of Chad Lowe's teenage daughter
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 21 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Joel Embiid joel embiid: source: sixers' joel embiid, lebron james, jaylen brown all out against rockets story is actually a money story — the other side of the fight
+> The Chad Lowe's story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 20 videos in last 6h · TTS ≈ 6.4h · sources: news
 
 **Status:** ARCHIVED
 
-### Cody Rhodes — 21/100
+### Chris Pratt's — 17/100
 
-**Event:** Cody Rhodes: Shares Major Update on WWE Contract and Future
+**Event:** Chris Pratt's: Inside Chris Pratt's 'Terminal List' fight with real Navy SEAL Jack Carr
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (-3 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 22 (+9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Cody Rhodes cody rhodes: wwe star cody rhodes fires back at criticism for supporting trump's presidential fitness campaign story is actually a money story — the other side of the fight
+> The Chris Pratt's story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: news
+
+**Status:** ARCHIVED
+
+### Chris Pratt — 14/100
+
+**Event:** Chris Pratt: Says Marvel Has Taken “Hard Action” To Bring Star-Lord Back: “He’s Not Going Anywhere” [Interview]
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Chris Pratt chris pratt: fiona lowe appears in chris pratt movie after her death story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Ryan Williams — 20/100
+
+**Event:** Ryan Williams: quem é o camisa 10 da Índia? Ele é indiano?
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ryan Williams ryan williams: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
