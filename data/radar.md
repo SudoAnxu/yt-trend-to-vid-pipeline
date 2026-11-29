@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3263 · Updated: 29/11/2026, 18:17:21 (Asia/Kolkata)
+Run #3264 · Updated: 29/11/2026, 19:12:01 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,63 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Daniel Farke's — 22/100
+### Connor Wood — 21/100
 
-**Event:** Daniel Farke's: The latest team news and Daniel Farke’s Coventry expectations
+**Event:** Connor Wood: dwts
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Daniel Farke's daniel farke's: leeds united: how daniel farke's side got fans dreaming of europe filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Daniel Farke — 19/100
-
-**Event:** Daniel Farke: Joe Hart makes end-of-season Leeds prediction as Daniel Farke message shared
-
-**Why now:** 1 source lane(s): news · momentum 27 (+8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 32 (+20 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Daniel Farke daniel farke: addresses elland road europe songs after dominant win over coventry city filings actually say — line by line — the other side of the fight
+> The Connor Wood connor wood: rylee arnold’s boyfriend showed support for her and connor wood ahead of the pair’s sultry dwts freestyle story is actually a money story — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 3.9h · sources: news
-
-**Status:** BOOSTED
-
-### Warren Buffett — 17/100
-
-**Event:** Warren Buffett: Says Buy This Vanguard Index Fund -- It Could Turn $400 Per Month Into $820,000
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Warren Buffett warren buffett: if the ai stock crash is just beginning, warren buffett says this is the warning investors should remember story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Marc Marquez — 21/100
+### Michael Kors — 22/100
 
-**Event:** Marc Marquez: and Marco Bezzecchi disagree on Qatar MotoGP sprint clash
+**Event:** Michael Kors: Early Black Friday deals live now: Ugg, Michael Kors, Hoka, Dyson, Ring and more are on major sale for the 202
 
-**Why now:** 2 source lane(s): news, trends · momentum 22 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Marc Marquez marc marquez: broke his arms, shoulders and feet becoming motogp’s goat. he kept coming back - the athletic filings actually say — line by line — the other side of the fight
+> What the Michael Kors michael kors: walmart black friday deals on style are as low as $5: shop hanes, crocs, michael kors, wrangler and more fashi filings actually say — line by line — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** KEPT
+
+### Josh Cameron — 15/100
+
+**Event:** Josh Cameron: WATCH: Trevor Lawrence connects with Josh Cameron for TD vs Patriots
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-25 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Josh Cameron josh cameron: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
