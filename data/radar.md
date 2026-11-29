@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3254 · Updated: 29/11/2026, 09:23:34 (Asia/Kolkata)
+Run #3255 · Updated: 29/11/2026, 11:17:27 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,105 +12,119 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Felix Okpara — 24/100
+### Rob Sand — 18/100
 
-**Event:** Felix Okpara: G League bans Felix Okpara 5 games for punching ex-lottery pick Rob Dillingham
+**Event:** Rob Sand: vs. Zach Lahn: Latest Polls as Iowa Governor Candidates Debate
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Felix Okpara story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: news
-
-**Status:** RESEARCH
-
-### Rob Dillingham — 18/100
-
-**Event:** Rob Dillingham: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Rob Dillingham story is a proxy fight about something bigger — the other side of the fight
+> What the Rob Sand rob sand: iowa governor election 2026 live results: rob sand wins filings actually say — line by line — the other side of the fight
 
-**Competition:** 14 videos in last 6h · TTS ≈ 5.8h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jennifer Garner — 19/100
+### Emma Stone — 17/100
 
-**Event:** Jennifer Garner: Ben Affleck Explains Shared Custody Arrangement With Ex-Wife Jennifer Garner Over Their 3 Kids
+**Event:** Emma Stone: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-20 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jennifer Garner jennifer garner: trending now story is actually a money story — the other side of the fight
+> What the Emma Stone emma stone: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 13 videos in last 6h · TTS ≈ 8h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Mark Ruffalo — 21/100
+### Emma Stone's — 19/100
 
-**Event:** Mark Ruffalo: blasts Paramount-Warner Bros. merger after judge clears $110B Hollywood deal
+**Event:** Emma Stone's: R-Rated Cult Classic Officially Returns as a Streaming Hit
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mark Ruffalo mark ruffalo: & more condemn controversial decision over macklemore’s free palestine tour filings actually say — line by line — the other side of the fight
+> What the Emma Stone's emma stone's: druski reveals emma stone’s advice for his first night hosting snl filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
-### Jeff Traylor — 22/100
+### Jennifer Lawrence — 17/100
 
-**Event:** Jeff Traylor: Baylor expected to hire UTSA's Jeff Traylor as Bears' next coach, sources say
+**Event:** Jennifer Lawrence: Denied Chris Pratt Affair Rumors After Apology
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Jeff Traylor jeff traylor: baylor expected to hire utsa's jeff traylor as bears' next coach, sources say filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** RESEARCH
-
-### David Murphy — 22/100
-
-**Event:** David Murphy: Sixers have a backup center problem. They need to solve it at whatever the cost. | David Murphy
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 5 (-19 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the David Murphy david murphy: sixers have a backup center problem. they need to solve it at whatever the cost. | david murphy filings actually say — line by line — the other side of the fight
+> What the Jennifer Lawrence jennifer lawrence: cheekily pushes back on eyelid plastic surgery rumors filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### John Wick — 19/100
+
+**Event:** John Wick: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+7 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the John Wick john wick: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### To Host — 19/100
+
+**Event:** To Host: Oregon State Stays Home To Host WSU Saturday At Reser
+
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the To Host to host: druski to host chicago’s portion of ‘dick clark’s new year’s rockin’ eve’ at navy pier filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** KEPT
 
-### Joel Embiid — 16/100
+### Ryan Seacrest — 14/100
 
-**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
+**Event:** Ryan Seacrest: Fans React to Shocking Way He Eats His Pizza
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (-11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 0 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Joel Embiid joel embiid: blazers beat up sixers after joel embiid scratched due to illness filings actually say — line by line — the other side of the fight
+> The Ryan Seacrest story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jim Mora — 24/100
+
+**Event:** Jim Mora: Did Jim Mora, CSU make an in-game change at defensive coordinator?
+
+**Why now:** 2 source lane(s): news, trends · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jim Mora jim mora: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 8.3h · sources: news, trends
 
 **Status:** ARCHIVED
 
