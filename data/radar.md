@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3281 · Updated: 30/11/2026, 02:38:03 (Asia/Kolkata)
+Run #3282 · Updated: 30/11/2026, 02:56:12 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,63 +12,91 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Mike Green — 24/100
+### David Harbour — 20/100
 
-**Event:** Mike Green: trending now
+**Event:** David Harbour: Violent Night 2: David Harbour Explains Why Extreme Gore Isn’t the Point of the Franchise
 
-**Why now:** 2 source lane(s): trends, news · momentum 30 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mike Green mike green: trending now filings actually say — line by line — the other side of the fight
+> The David Harbour david harbour: violent night 2: david harbour explains why extreme gore isn’t the point of the franchise story is actually a money story — the detail nobody has explained
 
-**Competition:** 4 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
 
-### Marvin Harrison — 18/100
+### Justin Herbert — 24/100
 
-**Event:** Marvin Harrison: Where is Marvin Harrison Jr. headed? Inside the mystery surrounding Cardinals' unfinished trade
+**Event:** Justin Herbert: could pass to his brother as Chargers elevate tight end Patrick Herbert
 
-**Why now:** 2 source lane(s): news, trends · momentum 4 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 22 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Marvin Harrison marvin harrison: trending now filings actually say — line by line — the other side of the fight
+> The Justin Herbert story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Jonathan Taylor — 19/100
+### Tyler Shough — 15/100
 
-**Event:** Jonathan Taylor: Actor Jonathan Taylor Thomas arrested in Malibu traffic stop
+**Event:** Tyler Shough: Watch Jeff Brohm breaks down transfer quarterbacks Tyler Shough and Lincoln Kienholz - Wake Up Barstool
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jonathan Taylor jonathan taylor: has his first 100-yard game of the season, and it’s still the first half filings actually say — line by line — the other side of the fight
+> The Tyler Shough story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+**Competition:** 19 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Jonathan Taylor's — 19/100
+### Will Anderson — 14/100
 
-**Event:** Jonathan Taylor's: New Price Tag Just Changed Things for Broncos
+**Event:** Will Anderson: Jr.'s strip-sack on Jones results in Indy turnover
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jonathan Taylor's jonathan taylor's: can't-miss play: jonathan taylor's 32-yard td run trims giants' lead to 20-19 in wild first half filings actually say — line by line — the other side of the fight
+> The Will Anderson story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 13 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### David Fincher — 17/100
+
+**Event:** David Fincher: Aaron Sorkin Was His Own ‘Second Choice’ to Direct ‘The Social Reckoning’ — David Fincher Was His First
+
+**Why now:** 1 source lane(s): news · momentum 11 (-11 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the David Fincher david fincher: officially reveals why netflix cancelled ‘mindhunter’ filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Ben Johnson — 23/100
+
+**Event:** Ben Johnson: and Nick Sirianni face off in Monday's unapologetic bowl | Mike Sielski
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ben Johnson ben johnson: on bears offense's collective calm in win vs. lions filings actually say — line by line — the other side of the fight
+
+**Competition:** 17 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
