@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3260 · Updated: 29/11/2026, 16:21:26 (Asia/Kolkata)
+Run #3261 · Updated: 29/11/2026, 16:41:53 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -20,7 +20,7 @@ Sources this run: trends(38)
 
 **Event:** Robert De: Niro and partner Tiffany host Anupam Kher for lunch in the US, gift him a cap: ‘Fortunate to call you my frien
 
-**Why now:** 1 source lane(s): news · momentum 10 (-10 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 10 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(38)
 
 **Event:** Reggie Absolom: 'Club Kid' Reggie Absolom on Jordan Firstman and Missing Harry Potter
 
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 12 · risk 34 · external momentum 25 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 23 (-2 vs prev run) · spice 12 · risk 34 · external momentum 23 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -48,7 +48,7 @@ Sources this run: trends(38)
 
 **Event:** Jordan Firstman: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -56,13 +56,13 @@ Sources this run: trends(38)
 
 **Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** KEPT
 
 ### Harry Potter — 24/100
 
 **Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+1 vs prev run) · spice 12 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 12 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
