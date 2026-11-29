@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3283 · Updated: 30/11/2026, 03:02:37 (Asia/Kolkata)
+Run #3284 · Updated: 30/11/2026, 03:22:30 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,35 +12,21 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### David Harbour — 20/100
-
-**Event:** David Harbour: Violent Night 2: David Harbour Explains Why Extreme Gore Isn’t the Point of the Franchise
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The David Harbour david harbour: violent night 2: david harbour explains why extreme gore isn’t the point of the franchise story is actually a money story — the detail nobody has explained
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Justin Herbert — 23/100
+### Justin Herbert — 13/100
 
 **Event:** Justin Herbert: could pass to his brother as Chargers elevate tight end Patrick Herbert
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-2 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 1 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Justin Herbert story is a proxy fight about something bigger — the other side of the fight
+> What the Justin Herbert justin herbert: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -48,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Tyler Shough: Watch Jeff Brohm breaks down transfer quarterbacks Tyler Shough and Lincoln Kienholz - Wake Up Barstool
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Will Anderson — 14/100
+### Will Anderson — 15/100
 
 **Event:** Will Anderson: Jr.'s strip-sack on Jones results in Indy turnover
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -72,31 +58,73 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### David Fincher — 17/100
+### Kurt Russell — 14/100
 
-**Event:** David Fincher: Aaron Sorkin Was His Own ‘Second Choice’ to Direct ‘The Social Reckoning’ — David Fincher Was His First
+**Event:** Kurt Russell: trending now
 
-**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the David Fincher david fincher: officially reveals why netflix cancelled ‘mindhunter’ filings actually say — line by line — the detail nobody has explained
+> What the Kurt Russell kurt russell: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 8 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Ben Johnson — 23/100
+### Kurt Russell's — 17/100
 
-**Event:** Ben Johnson: and Nick Sirianni face off in Monday's unapologetic bowl | Mike Sielski
+**Event:** Kurt Russell's: Meet Kurt Russell's rarely-seen eldest son — who completely rejected his massive Hollywood dynasty for a quiet
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ben Johnson ben johnson: on bears offense's collective calm in win vs. lions filings actually say — line by line — the other side of the fight
+> The Kurt Russell's situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 17 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 11 videos in last 6h · TTS ≈ 4.3h · sources: news
+
+**Status:** KEPT
+
+### Amanda Seyfried — 16/100
+
+**Event:** Amanda Seyfried: Is Jump-Scared by 9-Year-Old Daughter Nina Wearing Scream Mask in Hilarious Video
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Amanda Seyfried amanda seyfried: talks you can see everything on the tonight show , plus cardi b, andrew garfield and more filings actually say — line by line — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Andrew Garfield — 13/100
+
+**Event:** Andrew Garfield: Luca Guadagnino's 'Artificial' Red Carpet Premiere Photos: Andrew Garfield, Jason Schwartzman, Billie Lourd, I
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Andrew Garfield andrew garfield: amanda seyfried talks you can see everything on the tonight show , plus cardi b, andrew garfield and more filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Zach Charbonnet — 27/100
+
+**Event:** Zach Charbonnet: injury update: Seahawks running back set to return to practice
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+13 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Zach Charbonnet story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 8 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
