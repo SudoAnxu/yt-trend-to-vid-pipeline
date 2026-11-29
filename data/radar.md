@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3253 · Updated: 29/11/2026, 08:17:04 (Asia/Kolkata)
+Run #3254 · Updated: 29/11/2026, 09:23:34 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,93 +12,107 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Kevin Durant — 21/100
+### Felix Okpara — 24/100
 
-**Event:** Kevin Durant: trending now
+**Event:** Felix Okpara: G League bans Felix Okpara 5 games for punching ex-lottery pick Rob Dillingham
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Kevin Durant kevin durant: trending now story is actually a money story — the other side of the fight
+> The Felix Okpara story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: news
+
+**Status:** RESEARCH
+
+### Rob Dillingham — 18/100
+
+**Event:** Rob Dillingham: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.8h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Rob Dillingham story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 14 videos in last 6h · TTS ≈ 5.8h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Tom Fornelli's — 19/100
+### Jennifer Garner — 19/100
 
-**Event:** Tom Fornelli's: CFP Vibe Check: Good night, Oregon -- your dream season never had a chance
+**Event:** Jennifer Garner: Ben Affleck Explains Shared Custody Arrangement With Ex-Wife Jennifer Garner Over Their 3 Kids
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tom Fornelli's tom fornelli's: college football power ratings: georgia leaving everyone else behind filings actually say — line by line — the other side of the fight
+> The Jennifer Garner jennifer garner: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 8h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Mark Ruffalo — 21/100
+
+**Event:** Mark Ruffalo: blasts Paramount-Warner Bros. merger after judge clears $110B Hollywood deal
+
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mark Ruffalo mark ruffalo: & more condemn controversial decision over macklemore’s free palestine tour filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Jeff Traylor — 22/100
+
+**Event:** Jeff Traylor: Baylor expected to hire UTSA's Jeff Traylor as Bears' next coach, sources say
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Jeff Traylor jeff traylor: baylor expected to hire utsa's jeff traylor as bears' next coach, sources say filings actually say — line by line — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** RESEARCH
+
+### David Murphy — 22/100
+
+**Event:** David Murphy: Sixers have a backup center problem. They need to solve it at whatever the cost. | David Murphy
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the David Murphy david murphy: sixers have a backup center problem. they need to solve it at whatever the cost. | david murphy filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
-
-### Anthony Ferraris — 29/100
-
-**Event:** Anthony Ferraris: ‘Chicago Fire’ Actor Anthony Ferraris Recalls Moment He Almost Died in Real-Life Blaze
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 7 · risk 64 · external momentum 31 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Anthony Ferraris story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: trends, news
-
 **Status:** RESEARCH
 
-### Steve Austin — 24/100
+### Joel Embiid — 16/100
 
-**Event:** Steve Austin: stone cold steve austin
+**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Steve Austin steve austin: stone cold steve austin filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Kurt Russell — 14/100
-
-**Event:** Kurt Russell: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Kurt Russell kurt russell: trending now filings actually say — line by line — the other side of the fight
+> What the Joel Embiid joel embiid: blazers beat up sixers after joel embiid scratched due to illness filings actually say — line by line — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
-
-### Kurt Russell's — 21/100
-
-**Event:** Kurt Russell's: Meet Kurt Russell's rarely-seen eldest son — who completely rejected his massive Hollywood dynasty for a quiet
-
-**Why now:** 1 source lane(s): news · momentum 24 (-4 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 5.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Kurt Russell's kurt russell's: goldie hawn & kurt russell's unexpected mini christmas tree story is actually a money story — the part that was not supposed to be public
-
-**Competition:** 11 videos in last 6h · TTS ≈ 5.6h · sources: news
-
-**Status:** KEPT
 
 
 </details>
