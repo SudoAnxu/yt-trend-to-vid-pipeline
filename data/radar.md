@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3257 · Updated: 29/11/2026, 13:53:46 (Asia/Kolkata)
+Run #3258 · Updated: 29/11/2026, 14:24:25 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(37)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,59 +16,59 @@ Sources this run: trends(37)
 
 <details><summary>show</summary>
 
-### Alexandra Daddario — 24/100
+### Alexandra Daddario — 22/100
 
 **Event:** Alexandra Daddario: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (+21 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Alexandra Daddario story is a proxy fight about something bigger — the other side of the fight
+> What the Alexandra Daddario alexandra daddario: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 4.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Ryan Reynolds — 15/100
+### Alexandra Daddario's — 19/100
+
+**Event:** Alexandra Daddario's: 3 Best Movies To Watch On Disney+ This Weekend (#1 Is Alexandra Daddario's Action Fantasy Epic)
+
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Alexandra Daddario's alexandra daddario's: alexandra daddario’s hershey role became more ‘heartbreaking’ after motherhood filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Lively Shares Photos — 23/100
+
+**Event:** Lively Shares Photos: Blake Lively Shares Photos From Her Unexpected and Whimsical Date Night Activity
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 11 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Lively Shares Photos lively shares photos: blake lively shares photos from her unexpected and whimsical date night activity filings actually say — line by line — the part that was not supposed to be public
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Ryan Reynolds — 17/100
 
 **Event:** Ryan Reynolds: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Ryan Reynolds ryan reynolds: blake lively's latest 'date night' post has people questioning whether ryan reynolds was even there filings actually say — line by line — the other side of the fight
+> The Ryan Reynolds ryan reynolds: blake lively's latest 'date night' post has people questioning whether ryan reynolds was even there story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Chris Pratt — 19/100
-
-**Event:** Chris Pratt: Says Marvel Has Taken “Hard Action” To Bring Star-Lord Back: “He’s Not Going Anywhere” [Interview]
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Chris Pratt chris pratt: backs james gunn return for guardians 4 filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jonathan Wilson — 24/100
-
-**Event:** Jonathan Wilson: Brighton are the apex B club – their next target should be a Champions League place | Jonathan Wilson
-
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jonathan Wilson jonathan wilson: city and co all huffing and puffing to keep pace with the arsenal title juggernaut | jonathan wilson filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
