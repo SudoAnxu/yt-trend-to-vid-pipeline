@@ -1,0 +1,16 @@
+{
+  "runNo": 3312,
+  "at": "2026-11-30T16:01:50.901Z",
+  "rows": [
+    {
+      "event": "story-connor-onion",
+      "alert": "ARCHIVE",
+      "opportunity": 30,
+      "momentum": 36,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
