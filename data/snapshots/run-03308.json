@@ -1,0 +1,23 @@
+{
+  "runNo": 3308,
+  "at": "2026-11-30T12:06:36.983Z",
+  "rows": [
+    {
+      "event": "story-colin-farrell",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 8,
+      "window": "closed"
+    },
+    {
+      "event": "story-colin-farrell-s",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
