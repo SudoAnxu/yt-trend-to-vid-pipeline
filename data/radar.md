@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3305 · Updated: 30/11/2026, 15:04:46 (Asia/Kolkata)
+Run #3306 · Updated: 30/11/2026, 15:30:39 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(38)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
