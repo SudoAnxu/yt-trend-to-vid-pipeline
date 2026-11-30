@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3295 · Updated: 30/11/2026, 07:21:26 (Asia/Kolkata)
+Run #3296 · Updated: 30/11/2026, 07:33:53 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,107 +12,79 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Luis Romo — 20/100
+### Kyle Juszczyk — 19/100
+
+**Event:** Kyle Juszczyk: Names the Real Culprits Behind the Viral ‘Juice’ Celebration on Travis Kelce’s Podcast
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Kyle Juszczyk kyle juszczyk: wife filings actually say — line by line — the other side of the fight
+
+**Competition:** 7 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Brandon Ingram — 29/100
+
+**Event:** Brandon Ingram: All-Star Brandon Ingram has partially torn Achilles, will miss start of Clippers' season
+
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+13 vs prev run) · spice 16 · risk 64 · forecast window elapsed (TTS 7.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Brandon Ingram story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 7.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Tom Hanks' — 19/100
+
+**Event:** Tom Hanks': Comedy Masterclass Is Still His Greatest Movie 36 Years Later
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Tom Hanks' story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
+
+### Tom Hanks — 18/100
+
+**Event:** Tom Hanks: This Tom Hanks Movie Won Best Picture & Made $678 Million, Yet Reportedly Lost $62 Million
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-6 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tom Hanks tom hanks: joe versus the volcano endures as tom hanks comedy classic story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Luis Romo — 16/100
 
 **Event:** Luis Romo: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Luis Romo luis romo: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 15 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 20 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** RESEARCH
-
-### Jordan Poole — 23/100
-
-**Event:** Jordan Poole: Will Jordan Poole play vs Warriors as Pelicans come to Chase?
-
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+3 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jordan Poole jordan poole: drops 28 points monday filings actually say — line by line — the part that was not supposed to be public
-
-**Competition:** 14 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Mason Graham — 23/100
-
-**Event:** Mason Graham: How Mason Graham, Quincy Williams, and the rest of the Browns defense graded vs. the Panthers
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Mason Graham mason graham: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 6.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Todd Monken — 22/100
-
-**Event:** Todd Monken: has jokes before facing T.J. Watt: 'I think it's about time he retires'
-
-**Why now:** 2 source lane(s): news, trends · momentum 17 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Todd Monken todd monken: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 16 videos in last 6h · TTS ≈ 3.6h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Mike Tomlin — 17/100
-
-**Event:** Mike Tomlin: Shows Off Minecraft City in New Video After Former Steelers HC's Viral Comments
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Mike Tomlin mike tomlin: tips his cap to todd monken as browns change narrative filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Grant Delpit — 25/100
-
-**Event:** Grant Delpit: Browns' Grant Delpit Trolls Steelers' Mike McCarthy in Video After Aaron Rodgers' Comments
-
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Grant Delpit grant delpit: browns' grant delpit trolls steelers' mike mccarthy in video after aaron rodgers' comments filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Aaron Rodgers' — 17/100
-
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
-
-**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Aaron Rodgers' aaron rodgers': browns' grant delpit trolls steelers' mike mccarthy in video after aaron rodgers' comments filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
 
 
 </details>
