@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3317 · Updated: 01/12/2026, 01:21:51 (Asia/Kolkata)
+Run #3318 · Updated: 01/12/2026, 01:57:38 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,35 +12,21 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Connor Wong — 20/100
+### Will Have — 22/100
 
-**Event:** Connor Wong: trending now
+**Event:** Will Have: Unpopular Opinion: I Don't Like "Blackout-Themed" Football Games Like Baylor Will Have vs. TCU in Week 7
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Connor Wong connor wong: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Michael Penix — 16/100
-
-**Event:** Michael Penix: Falcons to start QB Michael Penix on Thursday vs. Packers
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Michael Penix michael penix: trending now filings actually say — line by line — the other side of the fight
+> What the Will Have will have: ‘gta 6’ will have ‘sideways’ expansion, not just ‘gta 6 online’ filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
