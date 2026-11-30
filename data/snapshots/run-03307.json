@@ -1,0 +1,16 @@
+{
+  "runNo": 3307,
+  "at": "2026-11-30T10:53:00.743Z",
+  "rows": [
+    {
+      "event": "story-david-potts",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 12,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
