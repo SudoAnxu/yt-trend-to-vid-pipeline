@@ -1,0 +1,16 @@
+{
+  "runNo": 3313,
+  "at": "2026-11-30T16:32:38.446Z",
+  "rows": [
+    {
+      "event": "story-connor-onion",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
