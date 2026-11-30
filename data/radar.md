@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3291 · Updated: 30/11/2026, 05:12:31 (Asia/Kolkata)
+Run #3292 · Updated: 30/11/2026, 06:08:52 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,87 +16,87 @@ Sources this run: trends(38)
 
 <details><summary>show</summary>
 
-### Earl Thomas — 19/100
+### Sam Darnold — 23/100
 
-**Event:** Earl Thomas: Seahawks Legends Shaun Alexander, Marshawn Lynch, Richard Sherman & Earl Thomas Advance In Voting For Pro Foot
+**Event:** Sam Darnold: seahawks sam darnold
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Earl Thomas earl thomas: seahawks legends shaun alexander, marshawn lynch, richard sherman & earl thomas advance in voting for pro foot filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Mike Brown — 19/100
-
-**Event:** Mike Brown: Knicks' Mike Brown questions FT disparity, Jalen Brunson's zero attempts in loss
-
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-6 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mike Brown mike brown: wants more consistency on offense after knicks lose close one to heat filings actually say — line by line — the other side of the fight
+> The Sam Darnold filing that will matter in six months — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** KEPT
-
-### Eric Winter — 35/100
-
-**Event:** Eric Winter: ‘The Rookie’ Star Eric Winter Calls Out “Disrespectful” Fans Who “Blur the Lines” Between Show and Real Life
-
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 14 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Eric Winter story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Jon Bernthal — 20/100
-
-**Event:** Jon Bernthal: trending now
-
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Jon Bernthal jon bernthal: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** RESEARCH
-
-### Jon Bernthal's — 22/100
-
-**Event:** Jon Bernthal's: Brad Pitt, Jon Bernthal’s ‘Fury’ climbs Apple TV chart
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jon Bernthal's jon bernthal's: jon bernthal’s gritty taylor sheridan thriller is officially being removed from netflix filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Joe Montana — 16/100
+### Brandon Aiyuk — 26/100
 
-**Event:** Joe Montana: trending now
+**Event:** Brandon Aiyuk: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+0 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Joe Montana joe montana: trending now filings actually say — line by line — the other side of the fight
+> The Brandon Aiyuk brandon aiyuk: debut date, latest on new commanders contract revealed in nfl rumors after 49ers exit story is actually a money story — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### John Lynch — 15/100
+
+**Event:** John Lynch: details why Mike Evans likely will miss 49ers' Week 9 game vs Raiders
+
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The John Lynch john lynch: how john lynch, kyle shanahan aligned on brandon aiyuk after ‘trust was broken' story is actually a money story — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 7.3h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Kyle Shanahan — 16/100
+
+**Event:** Kyle Shanahan: That one time Kyle Shanahan forgot about Jaxon Smith-Njigba
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kyle Shanahan kyle shanahan: how john lynch, kyle shanahan aligned on brandon aiyuk after ‘trust was broken' story is actually a money story — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Olivia Culpo — 24/100
+
+**Event:** Olivia Culpo: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Olivia Culpo olivia culpo: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** BOOSTED
+
+### Kyle Juszczyk — 23/100
+
+**Event:** Kyle Juszczyk: Names the Real Culprits Behind the Viral ‘Juice’ Celebration on Travis Kelce’s Podcast
+
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Kyle Juszczyk kyle juszczyk: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
