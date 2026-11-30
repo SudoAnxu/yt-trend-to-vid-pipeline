@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3301 · Updated: 30/11/2026, 09:26:40 (Asia/Kolkata)
+Run #3302 · Updated: 30/11/2026, 09:55:39 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed · youtube: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,11 +16,53 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Justin Bieber — 19/100
+### Sean Duffy — 13/100
+
+**Event:** Sean Duffy: Jimmy Fallon Gets a Sunday-Night Head Start on Sean Duffy Jokes
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (-22 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Sean Duffy sean duffy: reveals what’s driving thanksgiving flight delays filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Daniel Jones — 15/100
+
+**Event:** Daniel Jones: drops 4 spots in NFL QB rankings entering Week 4
+
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Daniel Jones daniel jones: browns not interested in qb daniel jones, did not receive trade calls on shedeur sanders, dillon gabriel filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Stephen Curry — 21/100
+
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
+
+**Why now:** 2 source lane(s): news, trends · momentum 16 (-5 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Stephen Curry story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Justin Bieber — 20/100
 
 **Event:** Justin Bieber: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+9 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -29,48 +71,6 @@ Sources this run: trends(39)
 **Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Robert Wagner — 26/100
-
-**Event:** Robert Wagner: Hart to Hart star Robert Wagner, 96, makes emotional confession about late wife Natalie Wood 45 years after he
-
-**Why now:** 2 source lane(s): trends, news · momentum 28 (-8 vs prev run) · spice 10 · risk 64 · external momentum 28 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Robert Wagner story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Sam Elliott — 14/100
-
-**Event:** Sam Elliott: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Sam Elliott sam elliott: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** KEPT
-
-### Sam Elliott's — 22/100
-
-**Event:** Sam Elliott's: Why Landman star Sam Elliott's wife once filed a restraining order against their only daughter
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 12 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Sam Elliott's sam elliott's: why landman star sam elliott's wife once filed a restraining order against their only daughter story is actually a money story — the detail nobody has explained
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
