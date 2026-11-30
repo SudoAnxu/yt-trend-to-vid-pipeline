@@ -1,0 +1,23 @@
+{
+  "runNo": 3304,
+  "at": "2026-11-30T08:46:17.134Z",
+  "rows": [
+    {
+      "event": "story-paul-walker",
+      "alert": "ARCHIVE",
+      "opportunity": 12,
+      "momentum": 8,
+      "window": "closed"
+    },
+    {
+      "event": "story-paul-walker-s",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 22,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
