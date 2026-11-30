@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3293 · Updated: 30/11/2026, 06:26:12 (Asia/Kolkata)
+Run #3294 · Updated: 30/11/2026, 06:59:54 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Aaron Wiggins — 24/100
+### Jason Garrett — 22/100
 
-**Event:** Aaron Wiggins: trending now
+**Event:** Jason Garrett: to fill in for Cris Collinsworth for Raiders-Browns 'Sunday Night Football' game in Week 12
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+21 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 21 (-7 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Aaron Wiggins aaron wiggins: trending now filings actually say — line by line — the other side of the fight
+> What the Jason Garrett jason garrett: where is cris collinsworth? why jason garrett is in nbc booth in week 12 filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 1 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
+
+**Status:** RESEARCH
+
+### Rudy Gobert — 14/100
+
+**Event:** Rudy Gobert: corrals 15 rebounds vs. Miami
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Rudy Gobert filing that will matter in six months — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 12h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Nick Bosa — 19/100
+### Michael Mayer — 23/100
 
-**Event:** Nick Bosa: injury
+**Event:** Michael Mayer: Week 3 Preview vs. the Saints
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 29 (+22 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Nick Bosa nick bosa: trending now filings actually say — line by line — the other side of the fight
+> The Michael Mayer michael mayer: raiders injury update: is michael mayer playing in week 12? story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Sam Darnold — 16/100
+### David Murphy — 19/100
 
-**Event:** Sam Darnold: seahawks sam darnold
+**Event:** David Murphy: Sixers have a backup center problem. They need to solve it at whatever the cost. | David Murphy
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Sam Darnold sam darnold: niners' ninth sack of sam darnold forces seahawks to use their final timeout filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Scott Speedman — 18/100
-
-**Event:** Scott Speedman: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Scott Speedman story is a proxy fight about something bigger — the other side of the fight
+> What the David Murphy david murphy: sixers have a backup center problem. they need to solve it at whatever the cost. | david murphy filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Joel Embiid — 16/100
+
+**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Joel Embiid joel embiid: blazers beat up sixers after joel embiid scratched due to illness filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 

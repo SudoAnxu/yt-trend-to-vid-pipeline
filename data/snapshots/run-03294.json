@@ -1,0 +1,44 @@
+{
+  "runNo": 3294,
+  "at": "2026-11-30T01:29:53.474Z",
+  "rows": [
+    {
+      "event": "story-jason-garrett",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 21,
+      "window": "closed"
+    },
+    {
+      "event": "story-rudy-gobert",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-michael-mayer",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 29,
+      "window": "closed"
+    },
+    {
+      "event": "story-david-murphy",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-joel-embiid",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 11,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
