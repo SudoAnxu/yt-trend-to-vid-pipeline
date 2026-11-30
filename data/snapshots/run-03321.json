@@ -1,0 +1,16 @@
+{
+  "runNo": 3321,
+  "at": "2026-11-30T21:42:53.835Z",
+  "rows": [
+    {
+      "event": "story-paul-blackburn",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
