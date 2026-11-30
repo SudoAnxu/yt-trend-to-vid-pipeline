@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3294 · Updated: 30/11/2026, 06:59:54 (Asia/Kolkata)
+Run #3295 · Updated: 30/11/2026, 07:21:26 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,77 +12,105 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Jason Garrett — 22/100
+### Luis Romo — 20/100
 
-**Event:** Jason Garrett: to fill in for Cris Collinsworth for Raiders-Browns 'Sunday Night Football' game in Week 12
+**Event:** Luis Romo: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (-7 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jason Garrett jason garrett: where is cris collinsworth? why jason garrett is in nbc booth in week 12 filings actually say — line by line — the detail nobody has explained
+> What the Luis Romo luis romo: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
+**Competition:** 15 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Rudy Gobert — 14/100
+### Jordan Poole — 23/100
 
-**Event:** Rudy Gobert: corrals 15 rebounds vs. Miami
+**Event:** Jordan Poole: Will Jordan Poole play vs Warriors as Pelicans come to Chase?
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 28 (+3 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Rudy Gobert filing that will matter in six months — the other side of the fight
+> What the Jordan Poole jordan poole: drops 28 points monday filings actually say — line by line — the part that was not supposed to be public
 
-**Competition:** 25 videos in last 6h · TTS ≈ 12h · sources: trends, news
+**Competition:** 14 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Michael Mayer — 23/100
+### Mason Graham — 23/100
 
-**Event:** Michael Mayer: Week 3 Preview vs. the Saints
+**Event:** Mason Graham: How Mason Graham, Quincy Williams, and the rest of the Browns defense graded vs. the Panthers
 
-**Why now:** 2 source lane(s): trends, news · momentum 29 (+22 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Michael Mayer michael mayer: raiders injury update: is michael mayer playing in week 12? story is actually a money story — the other side of the fight
+> The Mason Graham mason graham: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 6.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### David Murphy — 19/100
+### Todd Monken — 22/100
 
-**Event:** David Murphy: Sixers have a backup center problem. They need to solve it at whatever the cost. | David Murphy
+**Event:** Todd Monken: has jokes before facing T.J. Watt: 'I think it's about time he retires'
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the David Murphy david murphy: sixers have a backup center problem. they need to solve it at whatever the cost. | david murphy filings actually say — line by line — the other side of the fight
+> What the Todd Monken todd monken: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 16 videos in last 6h · TTS ≈ 3.6h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Mike Tomlin — 17/100
+
+**Event:** Mike Tomlin: Shows Off Minecraft City in New Video After Former Steelers HC's Viral Comments
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mike Tomlin mike tomlin: tips his cap to todd monken as browns change narrative filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Grant Delpit — 25/100
+
+**Event:** Grant Delpit: Browns' Grant Delpit Trolls Steelers' Mike McCarthy in Video After Aaron Rodgers' Comments
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Grant Delpit grant delpit: browns' grant delpit trolls steelers' mike mccarthy in video after aaron rodgers' comments filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Joel Embiid — 16/100
+### Aaron Rodgers' — 17/100
 
-**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
+**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Joel Embiid joel embiid: blazers beat up sixers after joel embiid scratched due to illness filings actually say — line by line — the other side of the fight
+> What the Aaron Rodgers' aaron rodgers': browns' grant delpit trolls steelers' mike mccarthy in video after aaron rodgers' comments filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
