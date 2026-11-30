@@ -1,0 +1,16 @@
+{
+  "runNo": 3314,
+  "at": "2026-11-30T17:20:03.497Z",
+  "rows": [
+    {
+      "event": "story-thomas-reis",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 16,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
