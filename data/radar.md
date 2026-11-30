@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3321 · Updated: 01/12/2026, 03:12:54 (Asia/Kolkata)
+Run #3322 · Updated: 01/12/2026, 04:15:50 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,23 +12,51 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Paul Blackburn — 18/100
+### Jason Witten — 24/100
 
-**Event:** Paul Blackburn: trending now
+**Event:** Jason Witten: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Paul Blackburn paul blackburn: trending now filings actually say — line by line — the other side of the fight
+> What the Jason Witten jason witten: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 16 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
+
+### Cody White — 21/100
+
+**Event:** Cody White: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Cody White cody white: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Justin Bieber — 13/100
+
+**Event:** Justin Bieber: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Justin Bieber justin bieber: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
