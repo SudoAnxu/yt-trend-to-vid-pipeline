@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3334 · Updated: 01/12/2026, 11:29:26 (Asia/Kolkata)
+Run #3335 · Updated: 01/12/2026, 11:47:57 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -15,6 +15,20 @@ Sources this run: trends(40)
 ## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
+
+### Floyd Mayweather — 23/100
+
+**Event:** Floyd Mayweather: finally announces his next two fights including 100 million blockbuster
+
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+13 vs prev run) · spice 20 · risk 86 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Floyd Mayweather floyd mayweather: accused of ordering attack, faces racketeering lawsuit filings actually say — line by line — what happens next
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### Jeremy Latcham — 17/100
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** James Gunn: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Peter Safran's: James Gunn and Peter Safran’s DC Experiment: What’s Working, What Isn’t, and What’s Next
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,21 +72,21 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Dylan Cardwell — 24/100
+### Dylan Cardwell — 18/100
 
 **Event:** Dylan Cardwell: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Dylan Cardwell dylan cardwell: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Bruce Springsteen — 13/100
+### Bruce Springsteen — 14/100
 
 **Event:** Bruce Springsteen: to miss 'Jimmy Kimmel' appearance with Tom Morello
 
@@ -83,20 +97,6 @@ Sources this run: trends(40)
 > What the Bruce Springsteen bruce springsteen: u2 and bruce springsteen pay tribute to former u2 manager paul mcguinness filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Jacob Elordi — 18/100
-
-**Event:** Jacob Elordi: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jacob Elordi jacob elordi: timothée chalamet, jacob elordi spent thanksgiving with the kardashians (exclusive source) filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4h · sources: trends, news
 
 **Status:** ARCHIVED
 
