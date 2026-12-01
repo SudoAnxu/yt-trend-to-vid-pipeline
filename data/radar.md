@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3343 · Updated: 01/12/2026, 14:48:39 (Asia/Kolkata)
+Run #3344 · Updated: 01/12/2026, 14:57:17 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
+
+### Diego County — 16/100
+
+**Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
+
+**Why now:** 1 source lane(s): news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Diego County diego county: orange county coast and san diego county coastal areas under a high surf advisory tuesday and wednesday filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
 
 ### Airways Launches Cyber — 19/100
 
 **Event:** Airways Launches Cyber: Qatar Airways Launches Cyber Sale With Up to 25% Off US Flights
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -30,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### James Heerdegen — 18/100
+### James Heerdegen — 17/100
 
 **Event:** James Heerdegen: Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Ricci Files Request: Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -62,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Harry Styles: Did Harry Styles Just Tell Anna Wintour To 'Go to Bed'? Fans Love Their Cheeky Exchange During Concert
 
-**Why now:** 1 source lane(s): news · momentum 22 (-3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 21 (-1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
