@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3332 · Updated: 01/12/2026, 10:19:30 (Asia/Kolkata)
+Run #3333 · Updated: 01/12/2026, 10:54:53 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,49 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Jordan Poole — 22/100
+### Bruce Springsteen — 13/100
 
-**Event:** Jordan Poole: Will Jordan Poole play vs Warriors as Pelicans come to Chase?
+**Event:** Bruce Springsteen: to miss 'Jimmy Kimmel' appearance with Tom Morello
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 13 (-17 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jordan Poole jordan poole: drops 28 points monday filings actually say — line by line — the part that was not supposed to be public
+> What the Bruce Springsteen bruce springsteen: u2 and bruce springsteen pay tribute to former u2 manager paul mcguinness filings actually say — line by line — the other side of the fight
 
-**Competition:** 14 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Howie Mandel — 22/100
+### Jacob Elordi — 18/100
 
-**Event:** Howie Mandel: Today’s famous birthdays list for November 29, 2026 includes celebrities Anna Faris, Howie Mandel
+**Event:** Jacob Elordi: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Howie Mandel howie mandel: today’s famous birthdays list for november 29, 2026 includes celebrities anna faris, howie mandel filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Adam Driver — 14/100
-
-**Event:** Adam Driver: Says “the Ship Has Sailed” on Playing Kylo Ren: “No More ‘Star Wars'”
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Adam Driver adam driver: ‘lily may b’: adam driver joins jenna ortega in leos carax’s latest filings actually say — line by line — the other side of the fight
+> What the Jacob Elordi jacob elordi: timothée chalamet, jacob elordi spent thanksgiving with the kardashians (exclusive source) filings actually say — line by line — the other side of the fight
 
-**Competition:** 11 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
