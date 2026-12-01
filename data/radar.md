@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3344 · Updated: 01/12/2026, 14:57:17 (Asia/Kolkata)
+Run #3345 · Updated: 01/12/2026, 15:19:28 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
 
-**Why now:** 1 source lane(s): news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Airways Launches Cyber: Qatar Airways Launches Cyber Sale With Up to 25% Off US Flights
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -44,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### James Heerdegen — 17/100
+### James Heerdegen — 18/100
 
 **Event:** James Heerdegen: Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -56,13 +56,13 @@ Sources this run: trends(40)
 
 **Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** KEPT
 
-### Ricci Files Request — 18/100
+### Ricci Files Request — 17/100
 
 **Event:** Ricci Files Request: Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -76,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Harry Styles: Did Harry Styles Just Tell Anna Wintour To 'Go to Bed'? Fans Love Their Cheeky Exchange During Concert
 
-**Why now:** 1 source lane(s): news · momentum 21 (-1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 20 (-1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
