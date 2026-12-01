@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3329 · Updated: 01/12/2026, 09:00:33 (Asia/Kolkata)
+Run #3330 · Updated: 01/12/2026, 09:36:48 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,45 +16,45 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Ryan Rollins — 17/100
+### Aaron Rodgers' — 20/100
 
-**Event:** Ryan Rollins: trending now
+**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ryan Rollins ryan rollins: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Kevin Durant — 19/100
-
-**Event:** Kevin Durant: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-9 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 23 (+4 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Kevin Durant kevin durant: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Joel Embiid — 15/100
-
-**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
-
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Joel Embiid joel embiid: lebron james, joel embiid out for saturday's game against rockets story is actually a money story — the other side of the fight
+> The Aaron Rodgers' aaron rodgers': aj hawk 'felt terrible' for mike mccarthy as friend aaron rodgers blasted his ex-head coach story is actually a money story — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Travis Etienne — 21/100
+
+**Event:** Travis Etienne: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Travis Etienne travis etienne: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 9.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Nate Ament — 15/100
+
+**Event:** Nate Ament: Kyle Kuzma's bleak game should already have Bucks plotting a Nate Ament pivot
+
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Nate Ament nate ament: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
