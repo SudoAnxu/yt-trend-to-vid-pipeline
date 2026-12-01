@@ -1,0 +1,16 @@
+{
+  "runNo": 3353,
+  "at": "2026-12-01T17:08:11.993Z",
+  "rows": [
+    {
+      "event": "story-michelle-yeoh",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
