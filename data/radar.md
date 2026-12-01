@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3336 · Updated: 01/12/2026, 12:39:42 (Asia/Kolkata)
+Run #3337 · Updated: 01/12/2026, 13:05:58 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,33 +16,33 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Kate Flannery — 30/100
+### Will Come — 19/100
+
+**Event:** Will Come: GLP-1 Drugs Will Come With Warnings About Blindness Risk
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Will Come will come: glp-1 drugs will come with warnings about blindness risk filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Kate Flannery — 24/100
 
 **Event:** Kate Flannery: ‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Kate Flannery story is a proxy fight about something bigger — the detail nobody has explained
 
-**Competition:** 6 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** RESEARCH
-
-### Floyd Mayweather — 23/100
-
-**Event:** Floyd Mayweather: finally announces his next two fights including 100 million blockbuster
-
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 20 · risk 86 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Floyd Mayweather floyd mayweather: accused of ordering attack, faces racketeering lawsuit filings actually say — line by line — what happens next
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>

@@ -1,0 +1,23 @@
+{
+  "runNo": 3337,
+  "at": "2026-12-01T07:35:58.214Z",
+  "rows": [
+    {
+      "event": "story-will-come",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-kate-flannery",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 26,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
