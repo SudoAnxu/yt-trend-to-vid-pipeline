@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3328 · Updated: 01/12/2026, 08:20:39 (Asia/Kolkata)
+Run #3329 · Updated: 01/12/2026, 09:00:33 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,63 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Jordan Walsh — 19/100
+### Ryan Rollins — 17/100
 
-**Event:** Jordan Walsh: trending now
+**Event:** Ryan Rollins: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-24 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 11 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jordan Walsh story is a proxy fight about something bigger — the other side of the fight
+> What the Ryan Rollins ryan rollins: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Mark Walter — 32/100
+### Kevin Durant — 19/100
 
-**Event:** Mark Walter: Exclusive | Dodgers owner Mark Walter drops hammer on notion he could sell team: ‘No matter what’
+**Event:** Kevin Durant: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (-7 vs prev run) · spice 15 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-9 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mark Walter mark walter: magic johnson's former insurer put $12.3 billion into businesses tied to dodgers owner mark walter, who is now filings actually say — line by line — the number behind the headline
+> The Kevin Durant kevin durant: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Reed Sheppard — 24/100
+### Joel Embiid — 15/100
 
-**Event:** Reed Sheppard: Why Reed Sheppard Could Win Sixth Man of the Year
+**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
 
-**Why now:** 2 source lane(s): news, trends · momentum 24 (-4 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Reed Sheppard story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Brittany Snow — 16/100
-
-**Event:** Brittany Snow: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Brittany Snow brittany snow: malin akerman and brittany snow take you behind the scenes of the hunting wives filings actually say — line by line — the other side of the fight
+> The Joel Embiid joel embiid: lebron james, joel embiid out for saturday's game against rockets story is actually a money story — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
