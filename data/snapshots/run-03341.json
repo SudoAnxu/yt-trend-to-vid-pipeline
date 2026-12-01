@@ -1,0 +1,23 @@
+{
+  "runNo": 3341,
+  "at": "2026-12-01T08:46:01.311Z",
+  "rows": [
+    {
+      "event": "story-james-heerdegen",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-harry-styles",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 21,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
