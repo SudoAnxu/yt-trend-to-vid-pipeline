@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3350 · Updated: 01/12/2026, 17:30:21 (Asia/Kolkata)
+Run #3351 · Updated: 01/12/2026, 19:58:36 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,47 +16,47 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Brittany Mahomes — 26/100
+### Tracy Letts — 20/100
 
-**Event:** Brittany Mahomes: trending now
+**Event:** Tracy Letts: Carrie Coon shares secret to Tracy Letts marriage a year after ‘open’ relationship rumors: ‘The only way to pr
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (+17 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Brittany Mahomes brittany mahomes: patrick and brittany mahomes share video from son bronze’s 4th birthday party filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Patrick Mahomes' — 15/100
-
-**Event:** Patrick Mahomes': Wife Brittany Gives Fans a Peek at Life Away From the Chiefs
-
-**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 20 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Patrick Mahomes' patrick mahomes': pregnant brittany mahomes, patrick mahomes’ 4th birthday party for son bronze is a total touchdown filings actually say — line by line — the other side of the fight
+> What the Tracy Letts tracy letts: what carrie coon and tracy letts watched, read, and listened to in 2026 filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3h · sources: news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.9h · sources: news
 
 **Status:** ARCHIVED
 
-### Michael Dell — 18/100
+### Aaron Rodgers' — 19/100
 
-**Event:** Michael Dell: trending now
+**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-7 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 24 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Michael Dell michael dell: wants parents to claim their children's trump account money — 90% haven't story is actually a money story — the number behind the headline
+> The Aaron Rodgers' aaron rodgers': aaron rodgers steelers mike mccarthy meeting story is actually a money story — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
+
+### Mike Mccarthy — 17/100
+
+**Event:** Mike Mccarthy: ice cream sandwiches
+
+**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mike Mccarthy mike mccarthy: aaron rodgers steelers mike mccarthy meeting filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** RESEARCH
 
 
 </details>
