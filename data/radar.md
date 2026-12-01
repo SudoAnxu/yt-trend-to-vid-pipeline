@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3342 · Updated: 01/12/2026, 14:31:29 (Asia/Kolkata)
+Run #3343 · Updated: 01/12/2026, 14:48:39 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
+
+### Airways Launches Cyber — 19/100
+
+**Event:** Airways Launches Cyber: Qatar Airways Launches Cyber Sale With Up to 25% Off US Flights
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Airways Launches Cyber airways launches cyber: qatar airways launches cyber sale with up to 25% off us flights story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
 
 ### James Heerdegen — 18/100
 
 **Event:** James Heerdegen: Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Ricci Files Request: Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Harry Styles: Did Harry Styles Just Tell Anna Wintour To 'Go to Bed'? Fans Love Their Cheeky Exchange During Concert
 
-**Why now:** 1 source lane(s): news · momentum 25 (+4 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 22 (-3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
