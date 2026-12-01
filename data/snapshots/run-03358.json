@@ -1,0 +1,16 @@
+{
+  "runNo": 3358,
+  "at": "2026-12-01T21:52:22.637Z",
+  "rows": [
+    {
+      "event": "story-john-wayne",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 22,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
