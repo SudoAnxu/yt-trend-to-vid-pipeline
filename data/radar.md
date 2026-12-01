@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3345 · Updated: 01/12/2026, 15:19:28 (Asia/Kolkata)
+Run #3346 · Updated: 01/12/2026, 15:35:30 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
 
-**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Airways Launches Cyber: Qatar Airways Launches Cyber Sale With Up to 25% Off US Flights
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 64 · external momentum 17 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 4 · risk 64 · external momentum 16 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -43,48 +43,6 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
-
-### James Heerdegen — 18/100
-
-**Event:** James Heerdegen: Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report
-
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The James Heerdegen james heerdegen: christina ricci files request for restraining order against ex-husband james heerdegen: report story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** KEPT
-
-### Ricci Files Request — 17/100
-
-**Event:** Ricci Files Request: Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report
-
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Ricci Files Request ricci files request: christina ricci files request for restraining order against ex-husband james heerdegen: report story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Harry Styles — 21/100
-
-**Event:** Harry Styles: Did Harry Styles Just Tell Anna Wintour To 'Go to Bed'? Fans Love Their Cheeky Exchange During Concert
-
-**Why now:** 1 source lane(s): news · momentum 20 (-1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Harry Styles harry styles: fan injured after falling from balcony at concert filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** ARCHIVED
 
 
 </details>
