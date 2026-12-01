@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3337 · Updated: 01/12/2026, 13:05:58 (Asia/Kolkata)
+Run #3338 · Updated: 01/12/2026, 13:20:44 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Will Come: GLP-1 Drugs Will Come With Warnings About Blindness Risk
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -34,13 +34,27 @@ Sources this run: trends(40)
 
 **Event:** Kate Flannery: ‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Kate Flannery story is a proxy fight about something bigger — the detail nobody has explained
 
-**Competition:** 6 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Flannery Reveals Secret — 24/100
+
+**Event:** Flannery Reveals Secret: Kate Flannery Reveals Secret Romance With 1960s Music Star in New Memoir: ‘He Made Me Giddy’
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 12 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Flannery Reveals Secret story is a proxy fight about something bigger — the detail nobody has explained
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
