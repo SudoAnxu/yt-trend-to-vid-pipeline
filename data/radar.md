@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3346 · Updated: 01/12/2026, 15:35:30 (Asia/Kolkata)
+Run #3347 · Updated: 01/12/2026, 15:52:37 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Airways Launches Cyber: Qatar Airways Launches Cyber Sale With Up to 25% Off US Flights
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 4 · risk 64 · external momentum 16 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 4 · risk 64 · external momentum 16 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -42,7 +42,7 @@ Sources this run: trends(40)
 
 **Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** KEPT
 
 
 </details>
