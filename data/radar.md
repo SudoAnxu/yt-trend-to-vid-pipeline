@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3360 · Updated: 02/12/2026, 04:30:29 (Asia/Kolkata)
+Run #3361 · Updated: 02/12/2026, 04:57:22 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,51 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Marcus Stokes — 29/100
+### Warren Buffett — 23/100
 
-**Event:** Marcus Stokes: trending now
+**Event:** Warren Buffett: Says Buy This Vanguard Index Fund -- It Could Turn $400 Per Month Into $820,000
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Marcus Stokes filing that will matter in six months — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 14h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Warren Sapp — 29/100
-
-**Event:** Warren Sapp: arrested, accused of battery on law enforcement officer
-
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 14 · risk 86 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+9 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Warren Sapp warren sapp: arrested, accused of battery on law enforcement officer filings actually say — line by line — what happens next
+> The Warren Buffett warren buffett: if an artificial intelligence (ai) bubble bursts, here's the 1 move warren buffett would make story is actually a money story — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Jason Pinnock — 29/100
+### Warren Buffett's — 13/100
 
-**Event:** Jason Pinnock: released by Giants after being healthy scratch vs. Colts
+**Event:** Warren Buffett's: classic advice to 99% of investors is still paying off
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jason Pinnock jason pinnock: released by giants after being healthy scratch vs. colts story is actually a money story — the other side of the fight
+> What the Warren Buffett's warren buffett's: "unwavering conclusion" is 4 words long. it's his answer to stock market scares. filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
