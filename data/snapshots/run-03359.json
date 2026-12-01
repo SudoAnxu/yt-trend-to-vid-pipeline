@@ -1,0 +1,23 @@
+{
+  "runNo": 3359,
+  "at": "2026-12-01T22:03:20.742Z",
+  "rows": [
+    {
+      "event": "story-john-wayne",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 13,
+      "window": "closed"
+    },
+    {
+      "event": "story-john-wayne-s",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
