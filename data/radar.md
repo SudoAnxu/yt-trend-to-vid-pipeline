@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3351 · Updated: 01/12/2026, 19:58:36 (Asia/Kolkata)
+Run #3352 · Updated: 01/12/2026, 21:49:30 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(37)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,47 +16,47 @@ Sources this run: trends(37)
 
 <details><summary>show</summary>
 
-### Tracy Letts — 20/100
+### Kyle Kennedy — 23/100
 
-**Event:** Tracy Letts: Carrie Coon shares secret to Tracy Letts marriage a year after ‘open’ relationship rumors: ‘The only way to pr
+**Event:** Kyle Kennedy: trending now
 
-**Why now:** 1 source lane(s): news · momentum 20 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tracy Letts tracy letts: what carrie coon and tracy letts watched, read, and listened to in 2026 filings actually say — line by line — the other side of the fight
+> What the Kyle Kennedy kyle kennedy: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.9h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Aaron Rodgers' — 19/100
+### Kyle Kennedy's — 20/100
 
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
+**Event:** Kyle Kennedy's: Kyle Kennedy’s cause of death revealed as results raise new questions
 
-**Why now:** 2 source lane(s): news, trends · momentum 24 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Aaron Rodgers' aaron rodgers': aaron rodgers steelers mike mccarthy meeting story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Mike Mccarthy — 17/100
-
-**Event:** Mike Mccarthy: ice cream sandwiches
-
-**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Mike Mccarthy mike mccarthy: aaron rodgers steelers mike mccarthy meeting filings actually say — line by line — the other side of the fight
+> The Kyle Kennedy's kyle kennedy's: kyle kennedy’s cause of death revealed as results raise new questions story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
+
+### Christopher Walken — 23/100
+
+**Event:** Christopher Walken: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 26 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Christopher Walken christopher walken: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
