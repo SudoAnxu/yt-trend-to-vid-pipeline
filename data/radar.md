@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3361 · Updated: 02/12/2026, 04:57:22 (Asia/Kolkata)
+Run #3362 · Updated: 02/12/2026, 05:42:55 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,37 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Warren Buffett — 23/100
+### Will Have — 19/100
 
-**Event:** Warren Buffett: Says Buy This Vanguard Index Fund -- It Could Turn $400 Per Month Into $820,000
+**Event:** Will Have: Unpopular Opinion: I Don't Like "Blackout-Themed" Football Games Like Baylor Will Have vs. TCU in Week 7
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (+9 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Warren Buffett warren buffett: if an artificial intelligence (ai) bubble bursts, here's the 1 move warren buffett would make story is actually a money story — the other side of the fight
+> What the Will Have will have: ‘gta 6’ will have ‘sideways’ expansion, not just ‘gta 6 online’ filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Warren Buffett's — 13/100
+### Will Be — 17/100
 
-**Event:** Warren Buffett's: classic advice to 99% of investors is still paying off
+**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
 
-**Why now:** 1 source lane(s): news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Warren Buffett's warren buffett's: "unwavering conclusion" is 4 words long. it's his answer to stock market scares. filings actually say — line by line — the other side of the fight
+> What the Will Be will be: gta 6 will be getting ‘sideways expansion’ dlc sooner than you think filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
+
+### Thomas Noguchi — 24/100
+
+**Event:** Thomas Noguchi: , Hollywood’s ‘Coroner to the Stars,’ Dies at 99
+
+**Why now:** 1 source lane(s): news · momentum 23 (-10 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Thomas Noguchi story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 7 videos in last 6h · TTS ≈ 5.9h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
