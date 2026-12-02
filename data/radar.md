@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3389 · Updated: 02/12/2026, 20:51:07 (Asia/Kolkata)
+Run #3390 · Updated: 02/12/2026, 21:12:31 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -30,11 +30,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Producer Doesn't Hold — 20/100
+### Producer Doesn't Hold — 19/100
 
 **Event:** Producer Doesn't Hold: Ex-60 Minutes Producer Doesn’t Hold Back About One Way Bari Weiss And Co. Have ‘Failed’ The Show
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -44,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Minutes Producer — 20/100
+### Minutes Producer — 19/100
 
 **Event:** Minutes Producer: Ex-60 Minutes Producer Doesn’t Hold Back About One Way Bari Weiss And Co. Have ‘Failed’ The Show
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -58,11 +58,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Producer Doesn't — 20/100
+### Producer Doesn't — 19/100
 
 **Event:** Producer Doesn't: Ex-60 Minutes Producer Doesn’t Hold Back About One Way Bari Weiss And Co. Have ‘Failed’ The Show
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -76,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Kate O'flynn: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · external momentum 11 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -86,11 +86,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### David Henrie — 24/100
+### David Henrie — 23/100
 
 **Event:** David Henrie: Actor David Henrie Reveals How Losing 'The Hunger Games’ Role Led Him to God
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 5 · risk 64 · external momentum 25 below 45 — watching, not striking
 
 **Recommended angle**
 
