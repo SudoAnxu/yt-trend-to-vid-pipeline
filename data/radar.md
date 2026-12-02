@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3385 · Updated: 02/12/2026, 19:52:31 (Asia/Kolkata)
+Run #3386 · Updated: 02/12/2026, 20:03:23 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -44,25 +44,25 @@ Sources this run: trends(40)
 
 **Status:** KEPT
 
-### Marcus Fakatou — 31/100
+### Marcus Fakatou — 24/100
 
 **Event:** Marcus Fakatou: ALERT: Ryan Day FIGHTS Off Notre Dame & Georgia for Marcus Fakatou—INSIDE Buckeyes Recruitment War!
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Marcus Fakatou story is a proxy fight about something bigger — the other side of the fight
+> What the Marcus Fakatou marcus fakatou: alert: ryan day fights off notre dame & georgia for marcus fakatou—inside buckeyes recruitment war! filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Ryan Day — 20/100
+### Ryan Day — 21/100
 
 **Event:** Ryan Day: Dave Portnoy on Fox ‘Big Noon’ Exit: Ryan Day Thinks I ‘Doxxed’ Him
 
-**Why now:** 2 source lane(s): news, trends · momentum 6 (-13 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+1 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -76,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** David Tennant: 'Rivals': David Tennant & EP Break Down Season 2 Finale, Talk Season 3
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
