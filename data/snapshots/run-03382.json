@@ -1,0 +1,23 @@
+{
+  "runNo": 3382,
+  "at": "2026-12-02T13:12:41.864Z",
+  "rows": [
+    {
+      "event": "story-warren-buffett",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 2,
+      "window": "closed"
+    },
+    {
+      "event": "story-bobby-petrino",
+      "alert": "ARCHIVE",
+      "opportunity": 29,
+      "momentum": 31,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3381 · Updated: 02/12/2026, 18:20:14 (Asia/Kolkata)
+Run #3382 · Updated: 02/12/2026, 18:42:42 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,15 +12,15 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Warren Buffett — 15/100
+### Warren Buffett — 16/100
 
 **Event:** Warren Buffett: Says Buy This Vanguard Index Fund -- It Could Turn $400 Per Month Into $820,000
 
-**Why now:** 2 source lane(s): trends, news · momentum 0 (-24 vs prev run) · spice 8 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 2 (+2 vs prev run) · spice 8 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,33 +30,19 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Nathan Fillion's — 19/100
+### Bobby Petrino — 29/100
 
-**Event:** Nathan Fillion's: Nathan Fillion’s The Rookie Spinoff Officially Hits Major Filming Milestone Ahead Of January Release
+**Event:** Bobby Petrino: arkansas state interview
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Nathan Fillion's nathan fillion's: nathan fillion’s 9-part crime series is officially a netflix sensation filings actually say — line by line — the other side of the fight
+> The Bobby Petrino filing that will matter in six months — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 1 videos in last 6h · TTS ≈ 14h · sources: trends, news
 
 **Status:** RESEARCH
-
-### Eric Winter — 18/100
-
-**Event:** Eric Winter: ‘The Rookie’ Star Eric Winter Calls Out “Disrespectful” Fans Who “Blur the Lines” Between Show and Real Life
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-10 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Eric Winter eric winter: celebrates 18th wedding anniversary with wife roselyn sánchez: photos filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
