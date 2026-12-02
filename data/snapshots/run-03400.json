@@ -1,0 +1,16 @@
+{
+  "runNo": 3400,
+  "at": "2026-12-02T21:46:38.020Z",
+  "rows": [
+    {
+      "event": "story-jason-wilcox",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
