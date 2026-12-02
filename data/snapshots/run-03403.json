@@ -1,0 +1,23 @@
+{
+  "runNo": 3403,
+  "at": "2026-12-02T23:39:50.716Z",
+  "rows": [
+    {
+      "event": "story-zach-edey",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 9,
+      "window": "closed"
+    },
+    {
+      "event": "story-joel-embiid",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 13,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
