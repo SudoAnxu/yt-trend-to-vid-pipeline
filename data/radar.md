@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3370 · Updated: 02/12/2026, 12:36:07 (Asia/Kolkata)
+Run #3371 · Updated: 02/12/2026, 13:08:19 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,33 +16,33 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Floyd Mayweather — 24/100
+
+**Event:** Floyd Mayweather: finally announces his next two fights including 100 million blockbuster
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 22 · risk 86 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Floyd Mayweather floyd mayweather: jr. accused of ordering brutal attack on ex-adviser in federal racketeering lawsuit filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Ian Machado — 17/100
 
 **Event:** Ian Machado: Garry Says Yaroslav Amosov Has a Padded Record
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Ian Machado ian machado: garry says yaroslav amosov has a padded record filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: news
 
 **Status:** RESEARCH
-
-### Jim Caviezel — 17/100
-
-**Event:** Jim Caviezel: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jim Caviezel story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 19 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
