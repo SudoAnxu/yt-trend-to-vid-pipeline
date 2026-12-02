@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3371 · Updated: 02/12/2026, 13:08:19 (Asia/Kolkata)
+Run #3372 · Updated: 02/12/2026, 13:37:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,7 +12,7 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(39)
 
 **Event:** Floyd Mayweather: finally announces his next two fights including 100 million blockbuster
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 22 · risk 86 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 22 · risk 86 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,13 +34,41 @@ Sources this run: trends(39)
 
 **Event:** Ian Machado: Garry Says Yaroslav Amosov Has a Padded Record
 
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 23 (-2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Ian Machado ian machado: garry says yaroslav amosov has a padded record filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
+
+**Status:** RESEARCH
+
+### Ian Garry — 19/100
+
+**Event:** Ian Garry: claims UFC didn't want him to ruin Michael Morales' stardom
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Ian Garry story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
+
+### Michael Morales' — 19/100
+
+**Event:** Michael Morales': Ian Garry claims UFC didn't want him to ruin Michael Morales' stardom
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Michael Morales' story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
