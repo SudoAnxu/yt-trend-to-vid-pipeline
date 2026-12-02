@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3396 · Updated: 02/12/2026, 23:13:51 (Asia/Kolkata)
+Run #3397 · Updated: 02/12/2026, 23:29:39 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,9 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (0)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
+
+### Sam Darnold — 14/100
+
+**Event:** Sam Darnold: seahawks sam darnold
+
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Sam Darnold sam darnold: seahawks stick with sam darnold, browns turn to shedeur sanders | rotoworld football show (full) filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
