@@ -1,0 +1,23 @@
+{
+  "runNo": 3393,
+  "at": "2026-12-02T16:41:43.717Z",
+  "rows": [
+    {
+      "event": "story-julia-roberts",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 8,
+      "window": "closed"
+    },
+    {
+      "event": "story-swift-gets-personal",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
