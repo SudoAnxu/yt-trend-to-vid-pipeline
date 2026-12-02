@@ -1,0 +1,30 @@
+{
+  "runNo": 3383,
+  "at": "2026-12-02T13:22:55.512Z",
+  "rows": [
+    {
+      "event": "story-tim-teter",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 12,
+      "window": "unknown"
+    },
+    {
+      "event": "story-warren-buffett",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 3,
+      "window": "closed"
+    },
+    {
+      "event": "story-bobby-petrino",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 26,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
