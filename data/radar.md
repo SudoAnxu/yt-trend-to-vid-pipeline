@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3366 · Updated: 02/12/2026, 10:21:03 (Asia/Kolkata)
+Run #3367 · Updated: 02/12/2026, 10:59:20 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,33 +16,33 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Anthony Edwards' — 18/100
+### Joe Mazzulla — 19/100
 
-**Event:** Anthony Edwards': One of Anthony Edwards’ most trusted voices
+**Event:** Joe Mazzulla: Sends Strong Message About Paul George
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (-3 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Anthony Edwards' anthony edwards': anthony edwards filings actually say — line by line — the other side of the fight
+> What the Joe Mazzulla joe mazzulla: celtics center mitchell robinson’s illness absence has been for covid, according to joe mazzulla filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** KEPT
+
+### Scott Van — 15/100
+
+**Event:** Scott Van: Pelt weighs in on Mike Locksley's firing and what's next for Maryland football
+
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Scott Van scott van: pelt filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
 **Status:** ARCHIVED
-
-### Brandon Lowe — 23/100
-
-**Event:** Brandon Lowe: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Brandon Lowe brandon lowe: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** RESEARCH
 
 
 </details>
