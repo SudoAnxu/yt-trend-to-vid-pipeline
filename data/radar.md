@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3440 · Updated: 04/12/2026, 02:06:43 (Asia/Kolkata)
+Run #3441 · Updated: 04/12/2026, 02:28:09 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,33 +16,33 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Michael James — 19/100
+### Kyle Whittingham — 27/100
 
-**Event:** Michael James: Corbin Obituary | Hoskins Funeral Home | Grand Falls-Windsor, Newfoundland and Labrador
+**Event:** Kyle Whittingham: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Michael James michael james: corbin obituary | hoskins funeral home | grand falls-windsor, newfoundland and labrador filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### James Corbin — 19/100
-
-**Event:** James Corbin: Michael James Corbin Obituary | Hoskins Funeral Home | Grand Falls-Windsor, Newfoundland and Labrador
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 28 (+17 vs prev run) · spice 17 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the James Corbin james corbin: michael james corbin obituary | hoskins funeral home | grand falls-windsor, newfoundland and labrador filings actually say — line by line — the other side of the fight
+> What the Kyle Whittingham kyle whittingham: reportedly expects to be fired by michigan, contract buyout info and top hc targets filings actually say — line by line — the number behind the headline
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 20 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### Marc Marquez — 13/100
+
+**Event:** Marc Marquez: and Marco Bezzecchi disagree on Qatar MotoGP sprint clash
+
+**Why now:** 2 source lane(s): news, trends · momentum 6 (-16 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Marc Marquez marc marquez: motociclismo con la periodista navarra izaskun ruiz tras la retirada de marc marquez filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
 
 
 </details>
