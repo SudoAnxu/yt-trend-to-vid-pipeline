@@ -1,0 +1,16 @@
+{
+  "runNo": 3409,
+  "at": "2026-12-03T04:35:38.520Z",
+  "rows": [
+    {
+      "event": "story-chris-finch",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

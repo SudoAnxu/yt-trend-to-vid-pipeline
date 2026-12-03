@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3408 · Updated: 03/12/2026, 09:41:19 (Asia/Kolkata)
+Run #3409 · Updated: 03/12/2026, 10:05:38 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,17 +16,17 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Rudy Gobert — 21/100
+### Chris Finch — 19/100
 
-**Event:** Rudy Gobert: corrals 15 rebounds vs. Miami
+**Event:** Chris Finch: bluntly calls out Rudy Gobert after Wolves’ loss to Bulls
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+17 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Rudy Gobert rudy gobert: timberwolves provide injury update on rudy gobert story is actually a money story — the other side of the fight
+> What the Chris Finch chris finch: bones hyland's second-half surge for timberwolves due in part to chris finch filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
