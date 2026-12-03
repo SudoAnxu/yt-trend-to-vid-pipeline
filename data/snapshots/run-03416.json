@@ -1,0 +1,23 @@
+{
+  "runNo": 3416,
+  "at": "2026-12-03T10:34:06.519Z",
+  "rows": [
+    {
+      "event": "story-warren-buffett",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 5,
+      "window": "closed"
+    },
+    {
+      "event": "story-michael-spiller",
+      "alert": "ARCHIVE",
+      "opportunity": 32,
+      "momentum": 31,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

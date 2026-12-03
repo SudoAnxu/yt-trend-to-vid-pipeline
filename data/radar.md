@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3415 · Updated: 03/12/2026, 15:24:28 (Asia/Kolkata)
+Run #3416 · Updated: 03/12/2026, 16:04:07 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,23 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Cody Rhodes — 19/100
+### Warren Buffett — 14/100
 
-**Event:** Cody Rhodes: Shares Major Update on WWE Contract and Future
+**Event:** Warren Buffett: Says Buy This Vanguard Index Fund -- It Could Turn $400 Per Month Into $820,000
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 5 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Cody Rhodes cody rhodes: triple h, cody rhodes and wwe stars put kids through fitness test in stamford story is actually a money story — the other side of the fight
+> What the Warren Buffett warren buffett: newsom says californians lost millions after warren buffett took over pilot travel centers filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### Michael Spiller — 32/100
+
+**Event:** Michael Spiller: Authorities Issue Update After ‘The Walking Dead’ Actor Kien Michael Spiller, 15, Was Reported Missing
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Michael Spiller story is a proxy fight about something bigger — the detail nobody has explained
+
+**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** RESEARCH
 
 
 </details>
