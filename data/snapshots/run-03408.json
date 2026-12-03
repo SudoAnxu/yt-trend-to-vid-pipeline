@@ -1,0 +1,16 @@
+{
+  "runNo": 3408,
+  "at": "2026-12-03T04:11:18.922Z",
+  "rows": [
+    {
+      "event": "story-rudy-gobert",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
