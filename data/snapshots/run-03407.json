@@ -1,0 +1,23 @@
+{
+  "runNo": 3407,
+  "at": "2026-12-03T03:18:22.270Z",
+  "rows": [
+    {
+      "event": "story-will-decide",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-jose-earthquakes",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
