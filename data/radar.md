@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3424 · Updated: 03/12/2026, 20:41:55 (Asia/Kolkata)
+Run #3425 · Updated: 03/12/2026, 21:04:27 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Mike Mccarthy — 17/100
+### Kyle Juszczyk — 17/100
 
-**Event:** Mike Mccarthy: ice cream sandwiches
+**Event:** Kyle Juszczyk: Names the Real Culprits Behind the Viral ‘Juice’ Celebration on Travis Kelce’s Podcast
 
-**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Mike Mccarthy mike mccarthy: aaron rodgers draft filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** KEPT
-
-### Aaron Rodgers' — 24/100
-
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
-
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-2 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Aaron Rodgers' story is a proxy fight about something bigger — the detail nobody has explained
+> The Kyle Juszczyk kyle juszczyk: kayvon thibodeaux: kyle juszczyk 'put a target on his back' after seahawks game story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
+**Competition:** 7 videos in last 6h · TTS ≈ 8h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Tim Scott — 20/100
+
+**Event:** Tim Scott: NRSC Chair Tim Scott leaves Georgia, North Carolina off his list of top Senate targets
+
+**Why now:** 2 source lane(s): news, trends · momentum 9 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tim Scott tim scott: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
