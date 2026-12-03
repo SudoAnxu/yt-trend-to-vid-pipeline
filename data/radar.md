@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3414 · Updated: 03/12/2026, 14:48:41 (Asia/Kolkata)
+Run #3415 · Updated: 03/12/2026, 15:24:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,11 +16,11 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Cody Rhodes — 20/100
+### Cody Rhodes — 19/100
 
 **Event:** Cody Rhodes: Shares Major Update on WWE Contract and Future
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-4 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 

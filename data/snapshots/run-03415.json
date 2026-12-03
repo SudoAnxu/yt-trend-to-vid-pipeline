@@ -1,0 +1,16 @@
+{
+  "runNo": 3415,
+  "at": "2026-12-03T09:54:27.763Z",
+  "rows": [
+    {
+      "event": "story-cody-rhodes",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
