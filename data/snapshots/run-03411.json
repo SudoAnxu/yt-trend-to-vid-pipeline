@@ -1,0 +1,16 @@
+{
+  "runNo": 3411,
+  "at": "2026-12-03T06:42:01.801Z",
+  "rows": [
+    {
+      "event": "story-justin-bieber-s",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 26,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
