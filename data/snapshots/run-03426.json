@@ -1,0 +1,23 @@
+{
+  "runNo": 3426,
+  "at": "2026-12-03T16:02:32.527Z",
+  "rows": [
+    {
+      "event": "story-howard-lutnick",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-kyle-juszczyk",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
