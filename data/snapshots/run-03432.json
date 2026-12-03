@@ -1,0 +1,16 @@
+{
+  "runNo": 3432,
+  "at": "2026-12-03T18:22:15.608Z",
+  "rows": [
+    {
+      "event": "story-jim-banks",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 12,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
