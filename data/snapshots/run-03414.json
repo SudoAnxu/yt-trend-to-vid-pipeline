@@ -1,0 +1,16 @@
+{
+  "runNo": 3414,
+  "at": "2026-12-03T09:18:40.833Z",
+  "rows": [
+    {
+      "event": "story-cody-rhodes",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
