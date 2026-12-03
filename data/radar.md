@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3409 · Updated: 03/12/2026, 10:05:38 (Asia/Kolkata)
+Run #3410 · Updated: 03/12/2026, 10:59:25 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,23 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Chris Finch — 19/100
+### Jack Lowden — 16/100
 
-**Event:** Chris Finch: bluntly calls out Rudy Gobert after Wolves’ loss to Bulls
+**Event:** Jack Lowden: james bond
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Chris Finch chris finch: bones hyland's second-half surge for timberwolves due in part to chris finch filings actually say — line by line — the other side of the fight
+> What the Jack Lowden jack lowden: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 12 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### David Benavidez — 28/100
+
+**Event:** David Benavidez: signs new multi-fight PBC deal, targeting Oleksandr Usyk and Jai Opetaia mega-fights
+
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 19 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The David Benavidez david benavidez: signs new multi-fight pbc deal, targeting oleksandr usyk and jai opetaia mega-fights story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** RESEARCH
 
 
 </details>
