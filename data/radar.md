@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3426 · Updated: 03/12/2026, 21:32:33 (Asia/Kolkata)
+Run #3427 · Updated: 03/12/2026, 21:43:53 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Howard Lutnick — 21/100
+### Mike Elko's — 22/100
 
-**Event:** Howard Lutnick: is one big problem for the Trump administration
+**Event:** Mike Elko's: Mike Elko’s Texas A&M overhaul grows: 3 offensive assistants out as Mike Norvell arrives
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 56 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Howard Lutnick howard lutnick: gop sen. tom tillis says panel should subpoena howard lutnick filings actually say — line by line — what happens next
+> What the Mike Elko's mike elko's: mike elko’s texas a&m overhaul grows: 3 offensive assistants out as mike norvell arrives filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Kyle Juszczyk — 17/100
+### Mike Norvell — 20/100
 
-**Event:** Kyle Juszczyk: Names the Real Culprits Behind the Viral ‘Juice’ Celebration on Travis Kelce’s Podcast
+**Event:** Mike Norvell: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Kyle Juszczyk kyle juszczyk: kayvon thibodeaux: kyle juszczyk 'put a target on his back' after seahawks game story is actually a money story — the other side of the fight
+> What the Mike Norvell mike norvell: mike elko’s texas a&m overhaul grows: 3 offensive assistants out as mike norvell arrives filings actually say — line by line — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 8h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
