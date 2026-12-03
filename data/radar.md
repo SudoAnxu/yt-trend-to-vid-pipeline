@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3403 · Updated: 03/12/2026, 05:09:50 (Asia/Kolkata)
+Run #3404 · Updated: 03/12/2026, 06:26:11 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,35 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Zach Edey — 20/100
+### Nick Nurse's — 18/100
 
-**Event:** Zach Edey: trending now
+**Event:** Nick Nurse's: Bonus Sixers mailbag: Could Tacko Fall actually stick in Nick Nurse's rotation?
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-21 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Zach Edey zach edey: grizzlies vs pistons updates, zach edey returns, highlights, tv channel filings actually say — line by line — the other side of the fight
+> The Nick Nurse's nick nurse's: bonus sixers mailbag: could tacko fall actually stick in nick nurse's rotation? story is actually a money story — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
+
+### Justin Edwards — 28/100
+
+**Event:** Justin Edwards: 76ers Make Justin Edwards Move Before Facing Nuggets
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Justin Edwards justin edwards: 76ers make justin edwards move before facing nuggets filings actually say — line by line — what happens next
+
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Mario Lopez — 20/100
+
+**Event:** Mario Lopez: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 30 (+9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mario Lopez mario lopez: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+
+**Status:** BOOSTED
+
+### Ashley Judd — 24/100
+
+**Event:** Ashley Judd: accuses UK of being silent over student sexual assaults
+
+**Why now:** 2 source lane(s): trends, news · momentum 28 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ashley Judd ashley judd: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Joel Embiid — 15/100
+### Dylan Harper — 16/100
 
-**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
+**Event:** Dylan Harper: NBA All-Breakout Team, starring Cooper Flagg, Dylan Harper and … Leonard Miller?
 
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Joel Embiid joel embiid: sixers' joel embiid, jaylen brown out, lebron james doubtful against nuggets story is actually a money story — the other side of the fight
+> The Dylan Harper story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
