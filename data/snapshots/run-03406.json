@@ -1,0 +1,16 @@
+{
+  "runNo": 3406,
+  "at": "2026-12-03T02:58:35.873Z",
+  "rows": [
+    {
+      "event": "story-jose-earthquakes",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

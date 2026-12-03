@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3405 · Updated: 03/12/2026, 06:46:03 (Asia/Kolkata)
+Run #3406 · Updated: 03/12/2026, 08:28:36 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,37 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Ruben Amorim — 19/100
+### Jose Earthquakes — 19/100
 
-**Event:** Ruben Amorim: has touchline meltdown as AC Milan keeper is given bizarre red card against Bournemouth
+**Event:** Jose Earthquakes: Know Before You Go: MNUFC vs. San Jose Earthquakes | November 7, 2026
 
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ruben Amorim ruben amorim: « le catenaccio n'existe plus » : ruben amorim annonce la fin de l'ère défensive en italie après la victoire a filings actually say — line by line — the other side of the fight
+> The Jose Earthquakes situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
 
 **Status:** ARCHIVED
-
-### Nick Nurse's — 18/100
-
-**Event:** Nick Nurse's: Bonus Sixers mailbag: Could Tacko Fall actually stick in Nick Nurse's rotation?
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Nick Nurse's nick nurse's: bonus sixers mailbag: could tacko fall actually stick in nick nurse's rotation? story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
