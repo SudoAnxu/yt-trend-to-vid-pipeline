@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3423 · Updated: 03/12/2026, 19:35:49 (Asia/Kolkata)
+Run #3424 · Updated: 03/12/2026, 20:41:55 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
 
-**Why now:** 2 source lane(s): news, trends · momentum 22 (+11 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 20 (-2 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
