@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3436 · Updated: 04/12/2026, 01:23:13 (Asia/Kolkata)
+Run #3437 · Updated: 04/12/2026, 01:30:49 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Justin Hartley's: Milo Ventimiglia Reveals Whether He’ll Appear on Justin Hartley’s ‘Tracker’ After ‘This Is Us’
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,17 +30,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### David Mirkovic — 25/100
+### David Mirkovic — 22/100
 
 **Event:** David Mirkovic: Brad Underwood’s update on David Mirkovic injury shows he is inching closer to an Illinois basketball return
 
-**Why now:** 2 source lane(s): trends, news · momentum 29 (+17 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The David Mirkovic filing that will matter in six months — the other side of the fight
+> What the David Mirkovic david mirkovic: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 16h · sources: trends, news
+**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -48,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Joe Milton: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
