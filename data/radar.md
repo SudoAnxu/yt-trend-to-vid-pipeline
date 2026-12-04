@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3460 · Updated: 04/12/2026, 16:15:51 (Asia/Kolkata)
+Run #3461 · Updated: 04/12/2026, 16:24:33 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
+
+### Victor Robles — 16/100
+
+**Event:** Victor Robles: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Victor Robles victor robles: former mariners of victor robles finds his new team in free agency filings actually say — line by line — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
 
 ### Jr Makes New — 19/100
 
 **Event:** Jr Makes New: Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout News
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** James Bond: jack lowden james bond
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -58,29 +72,29 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Josh Hart — 18/100
+### Port Developer — 22/100
 
-**Event:** Josh Hart: Predicting Knicks' Starting Lineup vs. Bulls With Josh Hart Out
+**Event:** Port Developer: GTA 6 PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Josh Hart story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 8 videos in last 6h · TTS ≈ 7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Brian Windhorst — 19/100
-
-**Event:** Brian Windhorst: points to a mysterious injury behind Nikola Jokic's shooting slump: "He's been dealing with it for 5 years"
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 8 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Brian Windhorst brian windhorst: makes major announcement on lebron james filings actually say — line by line — the other side of the fight
+> What the Port Developer port developer: gta 6 pc port developer reportedly arrested over alleged $600,000 claude ai exploit filings actually say — line by line — what happens next
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Developer Reportedly — 22/100
+
+**Event:** Developer Reportedly: GTA 6 PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 8 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Developer Reportedly developer reportedly: gta 6 pc port developer reportedly arrested over alleged $600,000 claude ai exploit filings actually say — line by line — what happens next
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
