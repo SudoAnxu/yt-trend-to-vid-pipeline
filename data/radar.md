@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3453 · Updated: 04/12/2026, 09:12:12 (Asia/Kolkata)
+Run #3454 · Updated: 04/12/2026, 10:13:59 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,45 +16,45 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Robert Downey — 20/100
+### Nick Mullens — 20/100
 
-**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
+**Event:** Nick Mullens: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+5 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Robert Downey robert downey: ‘avengers: doomsday’: robert downey jr. and cast amp up crowd with new footage at brazil event filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Victor Robles — 19/100
-
-**Event:** Victor Robles: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Victor Robles victor robles: trending now filings actually say — line by line — the other side of the fight
+> What the Nick Mullens nick mullens: seahawks place drew lock on injured reserve, add nick mullens from jags for depth behind sam darnold filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Matt Nagy — 19/100
+### Sam Darnold — 15/100
 
-**Event:** Matt Nagy: john harbaugh matt nagy giants hire
+**Event:** Sam Darnold: seahawks sam darnold
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Matt Nagy matt nagy: trending now filings actually say — line by line — the other side of the fight
+> What the Sam Darnold sam darnold: seahawks place drew lock on injured reserve, add nick mullens from jags for depth behind sam darnold filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Diego County — 16/100
+
+**Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
+
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 4 · risk 86 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Diego County diego county: san diego county da sues ocean beach smoke shop over illegal nitrous oxide sales filings actually say — line by line — what happens next
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
