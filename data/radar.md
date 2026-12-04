@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3479 · Updated: 05/12/2026, 02:34:32 (Asia/Kolkata)
+Run #3480 · Updated: 05/12/2026, 02:50:35 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,11 +16,11 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Nick Saban — 21/100
+### Nick Saban — 20/100
 
 **Event:** Nick Saban: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
