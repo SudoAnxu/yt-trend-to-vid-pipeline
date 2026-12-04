@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3473 · Updated: 04/12/2026, 23:42:14 (Asia/Kolkata)
+Run #3474 · Updated: 05/12/2026, 00:18:43 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,33 +16,33 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Andrew Marsh — 21/100
+### Mark Your — 17/100
 
-**Event:** Andrew Marsh: Michigan football’s Andrew Marsh charged with indecent exposure
+**Event:** Mark Your: Dear UnitedHealth Stock Fans, Mark Your Calendars for October 13
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (-12 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Andrew Marsh andrew marsh: as michigan wr andrew marsh faces an indecent exposure charge, police say they're investigating a second alleg filings actually say — line by line — what happens next
+> What the Mark Your mark your: dear oracle stock fans, mark your calendars for december 14 filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Tim Cunningham — 22/100
+### Andrew Marsh — 19/100
 
-**Event:** Tim Cunningham: cheers actor tim cunningham
+**Event:** Andrew Marsh: Michigan football’s Andrew Marsh charged with indecent exposure
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 5 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Tim Cunningham story is a proxy fight about something bigger — the other side of the fight
+> What the Andrew Marsh andrew marsh: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 21 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
