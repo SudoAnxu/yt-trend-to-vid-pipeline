@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3461 · Updated: 04/12/2026, 16:24:33 (Asia/Kolkata)
+Run #3462 · Updated: 04/12/2026, 16:41:50 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Victor Robles: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,11 +30,25 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
+### Greg Jones — 21/100
+
+**Event:** Greg Jones: Yankees, Greg Jones Agree To Minor League Deal
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 6 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Greg Jones greg jones: yankees, greg jones agree to minor league deal filings actually say — line by line — the number behind the headline
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
 ### Jr Makes New — 19/100
 
 **Event:** Jr Makes New: Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout News
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -57,48 +71,6 @@ Sources this run: trends(40)
 **Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
-
-### James Bond — 18/100
-
-**Event:** James Bond: jack lowden james bond
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the James Bond james bond: rosamund pike recalls ‘terrifying’ wardrobe experience at james bond premiere filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Port Developer — 22/100
-
-**Event:** Port Developer: GTA 6 PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 8 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Port Developer port developer: gta 6 pc port developer reportedly arrested over alleged $600,000 claude ai exploit filings actually say — line by line — what happens next
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Developer Reportedly — 22/100
-
-**Event:** Developer Reportedly: GTA 6 PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 8 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Developer Reportedly developer reportedly: gta 6 pc port developer reportedly arrested over alleged $600,000 claude ai exploit filings actually say — line by line — what happens next
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
