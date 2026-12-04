@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3463 · Updated: 04/12/2026, 16:56:20 (Asia/Kolkata)
+Run #3464 · Updated: 04/12/2026, 17:07:43 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,33 +16,33 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Victor Robles — 20/100
+### Chris Hemsworth — 18/100
+
+**Event:** Chris Hemsworth: ‘Thor’ Meets ‘The Iron Man’: Chris Hemsworth Gets Surprise Visit From Rodtang While Filming In Thailand
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Chris Hemsworth chris hemsworth: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Victor Robles — 19/100
 
 **Event:** Victor Robles: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (+9 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 22 (-2 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Victor Robles story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 11 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
+**Competition:** 11 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
 
 **Status:** BOOSTED
-
-### Jr Makes New — 19/100
-
-**Event:** Jr Makes New: Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout News
-
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Jr Makes New story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** KEPT
 
 
 </details>
