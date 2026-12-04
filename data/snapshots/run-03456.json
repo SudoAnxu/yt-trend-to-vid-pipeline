@@ -1,0 +1,16 @@
+{
+  "runNo": 3456,
+  "at": "2026-12-04T05:30:34.531Z",
+  "rows": [
+    {
+      "event": "story-diego-prediction",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
