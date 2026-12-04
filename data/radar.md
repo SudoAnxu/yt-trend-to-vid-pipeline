@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3470 · Updated: 04/12/2026, 22:11:57 (Asia/Kolkata)
+Run #3471 · Updated: 04/12/2026, 22:47:19 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,9 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (0)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
+
+### Tim Cunningham — 28/100
+
+**Event:** Tim Cunningham: cheers actor tim cunningham
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 5 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tim Cunningham story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 21 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** RESEARCH
 
 
 </details>

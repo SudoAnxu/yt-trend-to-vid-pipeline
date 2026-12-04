@@ -1,0 +1,16 @@
+{
+  "runNo": 3471,
+  "at": "2026-12-04T17:17:18.682Z",
+  "rows": [
+    {
+      "event": "story-tim-cunningham",
+      "alert": "ARCHIVE",
+      "opportunity": 28,
+      "momentum": 31,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
