@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3467 · Updated: 04/12/2026, 20:43:15 (Asia/Kolkata)
+Run #3468 · Updated: 04/12/2026, 21:04:50 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,11 +16,11 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Kirk Cousins — 23/100
+### Kirk Cousins — 22/100
 
 **Event:** Kirk Cousins: Fantasy football free agent pickups: Kirk Cousins, Keon Coleman lead top options
 
-**Why now:** 2 source lane(s): news, trends · momentum 15 (+14 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 15 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
