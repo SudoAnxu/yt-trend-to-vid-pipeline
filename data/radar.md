@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3448 · Updated: 04/12/2026, 06:46:36 (Asia/Kolkata)
+Run #3449 · Updated: 04/12/2026, 07:20:49 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,91 +12,119 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Ryan Fitzpatrick — 27/100
+### Chris Jones — 14/100
 
-**Event:** Ryan Fitzpatrick: trending now
+**Event:** Chris Jones: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 34 · external momentum 31 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Ryan Fitzpatrick ryan fitzpatrick: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Xavier Worthy — 21/100
-
-**Event:** Xavier Worthy: Injury Update: Chiefs WR Hurt in Fourth Quarter vs. Jets
-
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-13 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Xavier Worthy story is a proxy fight about something bigger — the other side of the fight
+> What the Chris Jones chris jones: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 7h · sources: trends, news
+**Competition:** 10 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Eli Stowers — 20/100
+### Travis Kelce — 23/100
 
-**Event:** Eli Stowers: trending now
+**Event:** Travis Kelce: Taylor Swift Ponzi
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 23 (+13 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Eli Stowers story is a proxy fight about something bigger — the other side of the fight
+> What the Travis Kelce travis kelce: patrick mahomes, travis kelce arrive in style for week 13 tilt vs rams filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Pedro Pascal — 22/100
+### Josh Downs' — 16/100
 
-**Event:** Pedro Pascal: We’re Dangerously Close to Another #OscarsSoWhite Year. Can Zendaya, Colman Domingo, Pedro Pascal and More Pre
+**Event:** Josh Downs': 5 Colts Things: Josh Downs' chemistry with Daniel Jones shines, DeForest Buckner dominates, Cowboys-Ravens gam
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (+16 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Pedro Pascal pedro pascal: ‘behemoth!’ review: pedro pascal at a charming, restless tempo filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Ryan Day — 16/100
-
-**Event:** Ryan Day: Dave Portnoy on Fox ‘Big Noon’ Exit: Ryan Day Thinks I ‘Doxxed’ Him
-
-**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 1 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ryan Day ryan day: will ohio state play in a bowl game? ryan day says buckeyes are undecided filings actually say — line by line — the other side of the fight
+> What the Josh Downs' josh downs': josh downs filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Jon Watts — 15/100
+### Chris Shula — 19/100
 
-**Event:** Jon Watts: ‘Star Wars’: Jon Watts to Direct Next Movie for Lucasfilm
+**Event:** Chris Shula: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-23 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jon Watts jon watts: trending now filings actually say — line by line — the other side of the fight
+> What the Chris Shula chris shula: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 11 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** ARCHIVED
+
+### Travis Kelce's — 16/100
+
+**Event:** Travis Kelce's: sister-in-law issues public invitation to Princess of Wales
+
+**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Travis Kelce's story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** ARCHIVED
+
+### Patrick Mahomes — 17/100
+
+**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+
+**Why now:** 2 source lane(s): news, trends · momentum 2 (-8 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Patrick Mahomes patrick mahomes: , travis kelce arrive in style for week 13 tilt vs rams filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Simon Edvinsson — 23/100
+
+**Event:** Simon Edvinsson: Red Wings GM 'didn't expect' Simon Edvinsson to return to Sweden
+
+**Why now:** 2 source lane(s): news, trends · momentum 24 (+13 vs prev run) · spice 6 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Simon Edvinsson simon edvinsson: calls red wings contract offer slap in face filings actually say — line by line — the number behind the headline
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Aaron Donald — 16/100
+
+**Event:** Aaron Donald: Giants vs. Rams score, live updates: Puka Nacua out, while Aaron Donald makes his return on Monday Night Footb
+
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Aaron Donald aaron donald: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
