@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3454 · Updated: 04/12/2026, 10:13:59 (Asia/Kolkata)
+Run #3455 · Updated: 04/12/2026, 10:24:13 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,45 +16,45 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Nick Mullens — 20/100
+### Alan Ritchson — 18/100
 
-**Event:** Nick Mullens: trending now
+**Event:** Alan Ritchson: Keanu Reeves to Star in Netflix Action Movie ‘Maelstrom’ After Alan Ritchson Drops Out
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Nick Mullens nick mullens: seahawks place drew lock on injured reserve, add nick mullens from jags for depth behind sam darnold filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Sam Darnold — 15/100
-
-**Event:** Sam Darnold: seahawks sam darnold
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 7 (-9 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Sam Darnold sam darnold: seahawks place drew lock on injured reserve, add nick mullens from jags for depth behind sam darnold filings actually say — line by line — the other side of the fight
+> What the Alan Ritchson alan ritchson: muscles and merriment: a talk with arnold schwarzenegger and alan ritchson filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
-### Diego County — 16/100
+### Stephen Curry — 15/100
 
-**Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
 
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 4 · risk 86 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Diego County diego county: san diego county da sues ocean beach smoke shop over illegal nitrous oxide sales filings actually say — line by line — what happens next
+> What the Stephen Curry stephen curry: sees something special in jazz rookie darryn peterson filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Thomas Massie — 12/100
+
+**Event:** Thomas Massie: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Thomas Massie thomas massie: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
