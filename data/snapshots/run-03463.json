@@ -1,0 +1,23 @@
+{
+  "runNo": 3463,
+  "at": "2026-12-04T11:26:19.812Z",
+  "rows": [
+    {
+      "event": "story-victor-robles",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 24,
+      "window": "closed"
+    },
+    {
+      "event": "story-jr-makes-new",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 16,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
