@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3472 · Updated: 04/12/2026, 22:58:56 (Asia/Kolkata)
+Run #3473 · Updated: 04/12/2026, 23:42:14 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Andrew Marsh — 21/100
+
+**Event:** Andrew Marsh: Michigan football’s Andrew Marsh charged with indecent exposure
+
+**Why now:** 2 source lane(s): trends, news · momentum 24 (-12 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Andrew Marsh andrew marsh: as michigan wr andrew marsh faces an indecent exposure charge, police say they're investigating a second alleg filings actually say — line by line — what happens next
+
+**Competition:** 5 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Tim Cunningham — 22/100
 
 **Event:** Tim Cunningham: cheers actor tim cunningham
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 5 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 5 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Tim Cunningham story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 21 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Ted Scott — 19/100
-
-**Event:** Ted Scott: Scottie Scheffler to play Hero World Challenge without longtime caddie Ted Scott
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Ted Scott ted scott: scottie scheffler to play hero world challenge without longtime caddie ted scott filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 21 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** RESEARCH
 
