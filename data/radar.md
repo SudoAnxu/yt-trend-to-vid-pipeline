@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3465 · Updated: 04/12/2026, 18:34:32 (Asia/Kolkata)
+Run #3466 · Updated: 04/12/2026, 20:03:31 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,17 +16,17 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Bobby Flay — 19/100
+### Robert Downey — 22/100
 
-**Event:** Bobby Flay: Shares How a Mystery Movie Star Helped Him Win Over Brooke Williamson
+**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
 
-**Why now:** 1 source lane(s): news · momentum 23 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+5 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Bobby Flay bobby flay: shares his father’s ‘foundational advice’ that he passes down to daughter sophie ‘all the time’ story is actually a money story — the other side of the fight
+> What the Robert Downey robert downey: ‘avengers: doomsday’: robert downey jr. and cast amp up crowd with new footage at brazil event filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 7.3h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
