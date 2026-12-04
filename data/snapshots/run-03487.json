@@ -1,0 +1,23 @@
+{
+  "runNo": 3487,
+  "at": "2026-12-04T23:26:42.596Z",
+  "rows": [
+    {
+      "event": "story-andrew-scott",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-william-shatner",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 30,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
