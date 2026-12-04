@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3474 · Updated: 05/12/2026, 00:18:43 (Asia/Kolkata)
+Run #3475 · Updated: 05/12/2026, 00:46:31 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,35 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Mark Your — 17/100
+### Luis Enrique — 16/100
 
-**Event:** Mark Your: Dear UnitedHealth Stock Fans, Mark Your Calendars for October 13
+**Event:** Luis Enrique: PSG: Problème confirmé pour un cadre de Luis Enrique
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mark Your mark your: dear oracle stock fans, mark your calendars for december 14 filings actually say — line by line — the other side of the fight
+> What the Luis Enrique luis enrique: has a double date with psg history filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Andrew Marsh — 19/100
+### Kevin Stefanski — 18/100
 
-**Event:** Andrew Marsh: Michigan football’s Andrew Marsh charged with indecent exposure
+**Event:** Kevin Stefanski: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Andrew Marsh andrew marsh: trending now filings actually say — line by line — the other side of the fight
+> What the Kevin Stefanski kevin stefanski: falcons' kevin stefanski maps out qb plan for michael penix jr., daniel jones filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Michael Penix — 18/100
+
+**Event:** Michael Penix: Falcons to start QB Michael Penix on Thursday vs. Packers
+
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Michael Penix filing that will matter in six months — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Daniel Jones — 15/100
+
+**Event:** Daniel Jones: drops 4 spots in NFL QB rankings entering Week 4
+
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Daniel Jones daniel jones: falcons' kevin stefanski maps out qb plan for michael penix jr., daniel jones filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
