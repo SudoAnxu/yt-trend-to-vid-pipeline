@@ -1,0 +1,16 @@
+{
+  "runNo": 3488,
+  "at": "2026-12-04T23:44:45.152Z",
+  "rows": [
+    {
+      "event": "story-michael-jackson",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 22,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
