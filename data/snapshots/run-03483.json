@@ -1,0 +1,23 @@
+{
+  "runNo": 3483,
+  "at": "2026-12-04T22:04:26.343Z",
+  "rows": [
+    {
+      "event": "story-british-actress",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-actress-lisa",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
