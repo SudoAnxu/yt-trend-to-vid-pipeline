@@ -1,0 +1,23 @@
+{
+  "runNo": 3509,
+  "at": "2026-12-05T12:29:50.082Z",
+  "rows": [
+    {
+      "event": "story-mark-cuban",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 19,
+      "window": "closed"
+    },
+    {
+      "event": "story-jesse-eisenberg",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 30,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
