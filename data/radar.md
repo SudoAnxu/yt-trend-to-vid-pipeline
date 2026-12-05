@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3500 · Updated: 05/12/2026, 09:33:42 (Asia/Kolkata)
+Run #3501 · Updated: 05/12/2026, 10:07:19 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,93 +12,79 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Dylan Riley — 27/100
+### Mike Waltz — 22/100
 
-**Event:** Dylan Riley: trending now
+**Event:** Mike Waltz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Dylan Riley dylan riley: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Justin Thomas — 27/100
-
-**Event:** Justin Thomas: Tiger Woods and Justin Thomas react to unexpected snake encounter in the Bahamas
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 30 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Justin Thomas justin thomas: tiger woods and justin thomas react to unexpected snake encounter in the bahamas filings actually say — line by line — the part that was not supposed to be public
+> What the Mike Waltz mike waltz: trump names mike waltz as next white house press secretary filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Tobias Harris — 21/100
-
-**Event:** Tobias Harris: (calf) out Tuesday vs. Oklahoma City
-
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Tobias Harris tobias harris: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 6 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Max Christie — 20/100
+### Nick Saban — 16/100
 
-**Event:** Max Christie: reminds Mavericks why they can't keep him at the end of the bench
+**Event:** Nick Saban: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 3 (-17 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Max Christie max christie: trending now filings actually say — line by line — the other side of the fight
+> What the Nick Saban nick saban: what nick saban is expecting from the texas tech-utah big 12 title game filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 21 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Victor Wembanyama's — 23/100
+### Seth Rogen — 19/100
 
-**Event:** Victor Wembanyama's: Mavs' Rebounding Struggles Before Facing Victor Wembanyama's Spurs
+**Event:** Seth Rogen: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-12 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Victor Wembanyama's victor wembanyama's: mavs' rebounding struggles before facing victor wembanyama's spurs filings actually say — line by line — what happens next
+> What the Seth Rogen seth rogen: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 16 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Amanda Seyfried — 23/100
+
+**Event:** Amanda Seyfried: Is Jump-Scared by 9-Year-Old Daughter Nina Wearing Scream Mask in Hilarious Video
+
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+15 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Amanda Seyfried amanda seyfried: ‘i had stepped too far in’: amanda seyfried tells all to seth rogen about elizabeth holmes, ‘you can see every filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Billy Evans' — 22/100
+
+**Event:** Billy Evans': ‘I Had Stepped Too Far In’: Amanda Seyfried Tells All to Seth Rogen About Elizabeth Holmes, ‘You Can See Every
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Billy Evans' billy evans': ‘i had stepped too far in’: amanda seyfried tells all to seth rogen about elizabeth holmes, ‘you can see every filings actually say — line by line — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** RESEARCH
-
-### Josh Giddey — 19/100
-
-**Event:** Josh Giddey: Is Josh Giddey playing? Bulls vs Bucks injury report
-
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Josh Giddey josh giddey: (ankle) available tuesday vs. knicks story is actually a money story — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
