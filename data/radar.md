@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3505 · Updated: 05/12/2026, 14:47:36 (Asia/Kolkata)
+Run #3506 · Updated: 05/12/2026, 15:30:52 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Will Smith — 13/100
+### Diego Weather — 19/100
+
+**Event:** Diego Weather: San Diego Weather Forecast Sunny Weekend Dangerous Surf
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Diego Weather diego weather: san diego weather forecast sunny weekend dangerous surf filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Will Smith — 14/100
 
 **Event:** Will Smith: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,11 +44,25 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
+### James Gray's — 22/100
+
+**Event:** James Gray's: Paper Tiger and the Mystery of James Gray’s Career
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 7 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the James Gray's james gray's: paper tiger and the mystery of james gray’s career filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
 ### James Gray — 17/100
 
 **Event:** James Gray: Is Now Writing Julia Roberts Thriller ‘Kill Your Darlings,’ Says ‘The Sun Also Rises' Would Cost $180 Million
 
-**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,11 +72,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Adam Driver — 14/100
+### Adam Driver — 15/100
 
 **Event:** Adam Driver: Says “the Ship Has Sailed” on Playing Kylo Ren: “No More ‘Star Wars'”
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -57,48 +85,6 @@ Sources this run: trends(40)
 **Competition:** 11 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Matthew Mayich — 18/100
-
-**Event:** Matthew Mayich: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Matthew Mayich matthew mayich: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Matthew Mayich's — 18/100
-
-**Event:** Matthew Mayich's: ASU hockey coach Greg Powers ditched phone after Matthew Mayich's collapse
-
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Matthew Mayich's matthew mayich's: parents file notice to sue arizona state, whose hockey team's military-style workout left him on life support filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** ARCHIVED
-
-### Diego Lopes — 19/100
-
-**Event:** Diego Lopes: Do Amazonas para o UFC: Modestino Rodrigues busca seguir os passos de Aldo e Diego Lopes
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Diego Lopes story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
