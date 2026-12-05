@@ -1,0 +1,23 @@
+{
+  "runNo": 3515,
+  "at": "2026-12-05T15:51:50.098Z",
+  "rows": [
+    {
+      "event": "story-harry-meghan",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-rachel-maddow",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
