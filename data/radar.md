@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3494 · Updated: 05/12/2026, 07:49:56 (Asia/Kolkata)
+Run #3495 · Updated: 05/12/2026, 08:02:51 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,11 +16,67 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Joel Embiid — 16/100
+
+**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-17 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Joel Embiid joel embiid: won in big way in 76ers' last game without even playing filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Cody Rhodes — 16/100
+
+**Event:** Cody Rhodes: Shares Major Update on WWE Contract and Future
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Cody Rhodes cody rhodes: smackdown preview, dec. 4, 2026: cody rhodes to address the turbulent events from survivor series filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Michael Caine — 20/100
+
+**Event:** Michael Caine: Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-1 vs prev run) · spice 5 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Michael Caine story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Andrew Wiggins — 22/100
+
+**Event:** Andrew Wiggins: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Andrew Wiggins andrew wiggins: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Alan Ritchson — 17/100
 
 **Event:** Alan Ritchson: Keanu Reeves to Star in Netflix Action Movie ‘Maelstrom’ After Alan Ritchson Drops Out
 
-**Why now:** 1 source lane(s): news · momentum 8 (+1 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 9 (+1 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,11 +86,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Jason Statham — 17/100
+### Jason Statham — 14/100
 
 **Event:** Jason Statham: scott eastwood action movie
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,73 +100,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Jason Statham's — 13/100
+### Jason Statham's — 14/100
 
 **Event:** Jason Statham's: 107-Minute "John Wick Meets Man on Fire" Action Thriller Is Being Pulled From Streaming
 
-**Why now:** 1 source lane(s): news · momentum 10 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Jason Statham's jason statham's: 'john wick meets taken' action thriller sequel unleashes new look ahead of 2027 debut filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** ARCHIVED
-
-### Emma Watson — 18/100
-
-**Event:** Emma Watson: ‘Beauty and the Beast’ Star Emma Watson Resurfaces at Armani’s Star-Packed Chateau Marmont Bash
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-9 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Emma Watson emma watson: tears up thanking 'harry potter' director in rare speech filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Christopher Columbus — 20/100
-
-**Event:** Christopher Columbus: Emma Watson honors director Chris Columbus at Walk of Fame ceremony
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Christopher Columbus christopher columbus: emma watson honors director chris columbus at walk of fame ceremony filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** RESEARCH
-
-### Harry Potter — 18/100
-
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (+4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Harry Potter filing that will matter in six months — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Be — 20/100
-
-**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
-
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Will Be will be: 'dunesday': denis villeneuve hopes 'dune: part three' & 'avengers: doomsday' releases "will be a celebration o filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
