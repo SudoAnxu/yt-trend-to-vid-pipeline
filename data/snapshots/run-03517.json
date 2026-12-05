@@ -1,0 +1,16 @@
+{
+  "runNo": 3517,
+  "at": "2026-12-05T16:29:25.490Z",
+  "rows": [
+    {
+      "event": "story-harry-meghan",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 9,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
