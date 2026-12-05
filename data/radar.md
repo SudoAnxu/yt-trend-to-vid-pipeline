@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3530 · Updated: 06/12/2026, 03:11:21 (Asia/Kolkata)
+Run #3531 · Updated: 06/12/2026, 03:28:02 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,37 +12,51 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Eli Manning — 20/100
+### Alex Pereira — 21/100
 
-**Event:** Eli Manning: trending now
+**Event:** Alex Pereira: UFC 335’s Alex Pereira reveals why he approached Josh Hokit after ugly mom trash talk — ‘I just want peace’
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Eli Manning eli manning: trending now story is actually a money story — the other side of the fight
+> The Alex Pereira alex pereira: ufc 335’s alex pereira reveals why he approached josh hokit after ugly mom trash talk — ‘i just want peace’ story is actually a money story — the detail nobody has explained
 
-**Competition:** 4 videos in last 6h · TTS ≈ 9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Josh Hokit — 19/100
+
+**Event:** Josh Hokit: Video: Josh Hokit drops new rap song targeting Ciryl Gane, Jon Jones, and more ahead of UFC 334 title fight
+
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+5 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Josh Hokit josh hokit: ufc 335’s alex pereira reveals why he approached josh hokit after ugly mom trash talk — ‘i just want peace’ story is actually a money story — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Will Miss — 23/100
+### Kirk Herbstreit — 18/100
 
-**Event:** Will Miss: Bill Self Has Heart Procedure, Will Miss Kansas vs. Missouri 'Out of an Abundance of Caution'
+**Event:** Kirk Herbstreit: ESPN's Kirk Herbstreit rips Texas’ Colin Simmons for urination celebration vs. Tennessee
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Will Miss will miss: bill self has heart procedure, will miss kansas vs. missouri 'out of an abundance of caution' filings actually say — line by line — the other side of the fight
+> What the Kirk Herbstreit kirk herbstreit: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 7 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>

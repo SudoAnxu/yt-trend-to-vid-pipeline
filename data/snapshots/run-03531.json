@@ -1,0 +1,30 @@
+{
+  "runNo": 3531,
+  "at": "2026-12-05T21:58:01.185Z",
+  "rows": [
+    {
+      "event": "story-alex-pereira",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 36,
+      "window": "closed"
+    },
+    {
+      "event": "story-josh-hokit",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 22,
+      "window": "closed"
+    },
+    {
+      "event": "story-kirk-herbstreit",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 11,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
