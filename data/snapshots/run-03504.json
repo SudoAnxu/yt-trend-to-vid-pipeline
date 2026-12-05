@@ -1,0 +1,30 @@
+{
+  "runNo": 3504,
+  "at": "2026-12-05T08:52:19.302Z",
+  "rows": [
+    {
+      "event": "story-matthew-mayich",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 25,
+      "window": "closed"
+    },
+    {
+      "event": "story-matthew-mayich-s",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-christopher-columbus",
+      "alert": "ARCHIVE",
+      "opportunity": 12,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
