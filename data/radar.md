@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3523 · Updated: 06/12/2026, 00:20:57 (Asia/Kolkata)
+Run #3524 · Updated: 06/12/2026, 00:37:18 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,23 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Oscar Robertson — 19/100
+### Nathan Fillion's — 19/100
 
-**Event:** Oscar Robertson: Jake Hall Named USBWA Oscar Robertson Trophy Mid-Major National Player of the Month
+**Event:** Nathan Fillion's: Nathan Fillion’s The Rookie Spinoff Officially Hits Major Filming Milestone Ahead Of January Release
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Oscar Robertson oscar robertson: jake hall named usbwa oscar robertson trophy mid-major national player of the month filings actually say — line by line — the other side of the fight
+> What the Nathan Fillion's nathan fillion's: nathan fillion’s role in the rookie spinoff & crossover plans fully revealed filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
+
+### James Hagens — 20/100
+
+**Event:** James Hagens: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> The James Hagens james hagens: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 8.4h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
