@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3499 · Updated: 05/12/2026, 09:14:26 (Asia/Kolkata)
+Run #3500 · Updated: 05/12/2026, 09:33:42 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,11 +16,81 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Dylan Riley — 27/100
+
+**Event:** Dylan Riley: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Dylan Riley dylan riley: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Justin Thomas — 27/100
+
+**Event:** Justin Thomas: Tiger Woods and Justin Thomas react to unexpected snake encounter in the Bahamas
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Justin Thomas justin thomas: tiger woods and justin thomas react to unexpected snake encounter in the bahamas filings actually say — line by line — the part that was not supposed to be public
+
+**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Tobias Harris — 21/100
+
+**Event:** Tobias Harris: (calf) out Tuesday vs. Oklahoma City
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tobias Harris tobias harris: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Max Christie — 20/100
+
+**Event:** Max Christie: reminds Mavericks why they can't keep him at the end of the bench
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Max Christie max christie: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Victor Wembanyama's — 23/100
+
+**Event:** Victor Wembanyama's: Mavs' Rebounding Struggles Before Facing Victor Wembanyama's Spurs
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Victor Wembanyama's victor wembanyama's: mavs' rebounding struggles before facing victor wembanyama's spurs filings actually say — line by line — what happens next
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
 ### Josh Giddey — 19/100
 
 **Event:** Josh Giddey: Is Josh Giddey playing? Bulls vs Bucks injury report
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+6 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -29,76 +99,6 @@ Sources this run: trends(40)
 **Competition:** 3 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Victor Wembanyama — 21/100
-
-**Event:** Victor Wembanyama: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+20 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Victor Wembanyama victor wembanyama: delivering historic two-way impact for spurs story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jennifer Aniston — 17/100
-
-**Event:** Jennifer Aniston: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jennifer Aniston jennifer aniston: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 24 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jim Curtis — 26/100
-
-**Event:** Jim Curtis: Reacts to Being Called a ‘Hypnotist’ in Headlines and Reveals What He Prefers
-
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Jim Curtis jim curtis: reacts to being called a ‘hypnotist’ in headlines and reveals what he prefers filings actually say — line by line — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** RESEARCH
-
-### Jennifer Aniston's — 19/100
-
-**Event:** Jennifer Aniston's: Your Expert Guide to Recreating Jennifer Aniston’s Iconic “Rachel” Haircut
-
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jennifer Aniston's jennifer aniston's: boyfriend jim curtis reveals what he is addicted to filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Ian Machado — 16/100
-
-**Event:** Ian Machado: Garry Says Yaroslav Amosov Has a Padded Record
-
-**Why now:** 1 source lane(s): news · momentum 19 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Ian Machado story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
