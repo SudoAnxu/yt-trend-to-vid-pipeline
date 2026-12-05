@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3531 · Updated: 06/12/2026, 03:28:02 (Asia/Kolkata)
+Run #3532 · Updated: 06/12/2026, 03:37:44 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,47 +16,47 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Alex Pereira — 21/100
+### Ashley Sanchez — 19/100
 
-**Event:** Alex Pereira: UFC 335’s Alex Pereira reveals why he approached Josh Hokit after ugly mom trash talk — ‘I just want peace’
+**Event:** Ashley Sanchez: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-21 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Alex Pereira alex pereira: ufc 335’s alex pereira reveals why he approached josh hokit after ugly mom trash talk — ‘i just want peace’ story is actually a money story — the detail nobody has explained
+> What the Ashley Sanchez ashley sanchez: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Charles III — 12/100
+
+**Event:** Charles III: How King Charles III Plans to Bring Prince Harry and Prince William Back Together
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Charles III charles iii: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Will Muschamp — 20/100
+
+**Event:** Will Muschamp: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Will Muschamp will muschamp: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
-
-### Josh Hokit — 19/100
-
-**Event:** Josh Hokit: Video: Josh Hokit drops new rap song targeting Ciryl Gane, Jon Jones, and more ahead of UFC 334 title fight
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+5 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Josh Hokit josh hokit: ufc 335’s alex pereira reveals why he approached josh hokit after ugly mom trash talk — ‘i just want peace’ story is actually a money story — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Kirk Herbstreit — 18/100
-
-**Event:** Kirk Herbstreit: ESPN's Kirk Herbstreit rips Texas’ Colin Simmons for urination celebration vs. Tennessee
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Kirk Herbstreit kirk herbstreit: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
-
-**Status:** ARCHIVED
 
 
 </details>
