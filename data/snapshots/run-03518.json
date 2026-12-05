@@ -1,0 +1,23 @@
+{
+  "runNo": 3518,
+  "at": "2026-12-05T16:51:55.970Z",
+  "rows": [
+    {
+      "event": "story-ron-nagle",
+      "alert": "ARCHIVE",
+      "opportunity": 28,
+      "momentum": 33,
+      "window": "unknown"
+    },
+    {
+      "event": "story-daniel-cormier",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

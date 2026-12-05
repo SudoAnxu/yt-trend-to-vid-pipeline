@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3517 · Updated: 05/12/2026, 21:59:25 (Asia/Kolkata)
+Run #3518 · Updated: 05/12/2026, 22:21:56 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,23 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Harry Meghan — 17/100
+### Ron Nagle — 28/100
 
-**Event:** Harry Meghan: prince harry meghan nottingham visit
+**Event:** Ron Nagle: , Whose Tiny Ceramics Had a Large Impact, Dies at 87
 
-**Why now:** 1 source lane(s): trends · momentum 9 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 0 · risk 64 · external momentum 33 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Harry Meghan harry meghan: prince harry meghan markle filings actually say — line by line — the other side of the fight
+> What the Ron Nagle ron nagle: , whose tiny ceramics had a large impact, dies at 87 filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
+
+### Daniel Cormier — 18/100
+
+**Event:** Daniel Cormier: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Daniel Cormier daniel cormier: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 8 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
 
 
 </details>
