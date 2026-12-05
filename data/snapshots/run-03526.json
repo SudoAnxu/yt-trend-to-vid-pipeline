@@ -1,0 +1,16 @@
+{
+  "runNo": 3526,
+  "at": "2026-12-05T19:40:19.225Z",
+  "rows": [
+    {
+      "event": "story-kevin-stacom",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
