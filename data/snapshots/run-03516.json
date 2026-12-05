@@ -1,0 +1,23 @@
+{
+  "runNo": 3516,
+  "at": "2026-12-05T16:02:16.410Z",
+  "rows": [
+    {
+      "event": "story-rachel-maddow",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 24,
+      "window": "closed"
+    },
+    {
+      "event": "story-maddow-reveals-correct",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
