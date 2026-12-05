@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3511 · Updated: 05/12/2026, 19:09:36 (Asia/Kolkata)
+Run #3512 · Updated: 05/12/2026, 19:29:56 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(37)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,35 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Mark Harmon — 18/100
+### Stephen Gillett — 31/100
 
-**Event:** Mark Harmon: What To Watch Tuesday: Mark Harmon, Michael Weatherly, And LL COOL J Return To The NCIS Franchise
+**Event:** Stephen Gillett: Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO
 
-**Why now:** 2 source lane(s): news, trends · momentum 14 (-1 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Mark Harmon mark harmon: ‘ncis’ star mark harmon recalls working 22-hour days on set for nearly 4 years straight: ‘you don’t sleep much story is actually a money story — the other side of the fight
-
-**Competition:** 15 videos in last 6h · TTS ≈ 7.3h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Tom Selleck — 22/100
-
-**Event:** Tom Selleck: Donnie Wahlberg Teases Potential Tom Selleck Return on Boston Blue : ‘I Know What It Will Require’ (Exclusive)
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 9 · risk 19 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Tom Selleck story is a proxy fight about something bigger — the other side of the fight
+> The Stephen Gillett situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 3 videos in last 6h · TTS ≈ 3.7h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Max Verstappen — 16/100
+### Anthony Joshua — 19/100
 
-**Event:** Max Verstappen: pips George Russell in closing stages of Azerbaijan GP final practice
+**Event:** Anthony Joshua: Lennox Lewis has made his Tyson Fury vs Anthony Joshua prediction: "He's leading the way"
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-10 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 9 · risk 26 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Max Verstappen max verstappen: abu dhabi grand prix: lando norris heads max verstappen in friday practice story is actually a money story — the other side of the fight
+> The Anthony Joshua anthony joshua: tyson fury vs. anthony joshua is finally happening. better late than never? story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
