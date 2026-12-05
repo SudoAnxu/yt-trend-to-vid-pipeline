@@ -1,0 +1,16 @@
+{
+  "runNo": 3510,
+  "at": "2026-12-05T12:47:10.274Z",
+  "rows": [
+    {
+      "event": "story-joe-espada",
+      "alert": "ARCHIVE",
+      "opportunity": 27,
+      "momentum": 20,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
