@@ -1,0 +1,16 @@
+{
+  "runNo": 3489,
+  "at": "2026-12-05T00:00:43.753Z",
+  "rows": [
+    {
+      "event": "story-michael-jackson",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 13,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

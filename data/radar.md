@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3488 · Updated: 05/12/2026, 05:14:45 (Asia/Kolkata)
+Run #3489 · Updated: 05/12/2026, 05:30:44 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,15 +16,15 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Michael Jackson — 22/100
+### Michael Jackson — 19/100
 
 **Event:** Michael Jackson: super bowl
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+2 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 13 (-9 vs prev run) · spice 6 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Michael Jackson michael jackson: estate ordered to pay daughter paris over $1m in legal fees: court docs story is actually a money story — the number behind the headline
+> The Michael Jackson michael jackson: paris jackson gets big-money win over michael jackson estate; praised by judge story is actually a money story — the number behind the headline
 
 **Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
