@@ -1,0 +1,23 @@
+{
+  "runNo": 3514,
+  "at": "2026-12-05T15:24:36.154Z",
+  "rows": [
+    {
+      "event": "story-rachel-maddow",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 36,
+      "window": "closed"
+    },
+    {
+      "event": "story-james-cook",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 16,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
