@@ -1,0 +1,30 @@
+{
+  "runNo": 3513,
+  "at": "2026-12-05T14:39:26.304Z",
+  "rows": [
+    {
+      "event": "story-cody-gakpo",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-julie-nelson",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 31,
+      "window": "unknown"
+    },
+    {
+      "event": "story-gordon-ramsay",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 22,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
