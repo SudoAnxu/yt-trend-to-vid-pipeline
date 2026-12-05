@@ -1,0 +1,51 @@
+{
+  "runNo": 3534,
+  "at": "2026-12-05T22:32:06.268Z",
+  "rows": [
+    {
+      "event": "story-anthony-gordon",
+      "alert": "ARCHIVE",
+      "opportunity": 12,
+      "momentum": 7,
+      "window": "closed"
+    },
+    {
+      "event": "story-uncle-nearest-founder",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 28,
+      "window": "unknown"
+    },
+    {
+      "event": "story-nearest-founder",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 28,
+      "window": "unknown"
+    },
+    {
+      "event": "story-founder-fawn",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 28,
+      "window": "unknown"
+    },
+    {
+      "event": "story-diego-state",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-charles-iii",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 8,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
