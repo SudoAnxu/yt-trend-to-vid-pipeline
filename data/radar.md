@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3491 · Updated: 05/12/2026, 06:45:52 (Asia/Kolkata)
+Run #3492 · Updated: 05/12/2026, 06:56:51 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,23 +12,9 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (0)
 
 <details><summary>show</summary>
-
-### Jason Eck — 21/100
-
-**Event:** Jason Eck: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (+6 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jason Eck jason eck: new mexico's jason eck reaches deal to become tcu football coach filings actually say — line by line — the number behind the headline
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** BOOSTED
 
 
 </details>
