@@ -1,0 +1,23 @@
+{
+  "runNo": 3525,
+  "at": "2026-12-05T19:26:09.773Z",
+  "rows": [
+    {
+      "event": "story-bobby-petrino",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-sean-strickland",
+      "alert": "ARCHIVE",
+      "opportunity": 28,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
