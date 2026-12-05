@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3536 · Updated: 06/12/2026, 04:29:58 (Asia/Kolkata)
+Run #3537 · Updated: 06/12/2026, 04:52:48 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,77 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Chris Cole — 23/100
+### Hawkeyes Host — 19/100
 
-**Event:** Chris Cole: Georgia’s Chris Cole on Stacking NIL Deals and Balancing Pre-Med
+**Event:** Hawkeyes Host: Three Keys And A Pick: Hawkeyes Host Huskers In Top-25 Matchup
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (-12 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Chris Cole story is a proxy fight about something bigger — the number behind the headline
+> What the Hawkeyes Host hawkeyes host: three keys and a pick: hawkeyes host huskers in top-25 matchup filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Tyler Shough — 24/100
+
+**Event:** Tyler Shough: Watch Jeff Brohm breaks down transfer quarterbacks Tyler Shough and Lincoln Kienholz - Wake Up Barstool
+
+**Why now:** 2 source lane(s): news, trends · momentum 16 (-5 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tyler Shough tyler shough: nfl fines saints qb tyler shough for delaying game after he suffered injury vs. bengals story is actually a money story — the other side of the fight
+
+**Competition:** 24 videos in last 6h · TTS ≈ 5.3h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### David Benavidez — 21/100
+### Tim Tebow — 18/100
 
-**Event:** David Benavidez: signs new multi-fight PBC deal, targeting Oleksandr Usyk and Jai Opetaia mega-fights
+**Event:** Tim Tebow: Life Surge Financial Courses Under Fire For Allegedly Charging Up to $50K
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-1 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The David Benavidez story is a proxy fight about something bigger — the other side of the fight
+> What the Tim Tebow tim tebow: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Uncle Nearest Founder — 20/100
+### Alex Ovechkin — 14/100
 
-**Event:** Uncle Nearest Founder: Fawn Weaver Booked Into Texas Jail, Reason Behind Detention Remains Unclear
+**Event:** Alex Ovechkin: Washington Capitals star Alex Ovechkin announces this will be his last NHL season
 
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 9 · risk 64 · external momentum 15 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Uncle Nearest Founder uncle nearest founder: faces detention in texas jail story is actually a money story — what happens next
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Nearest Founder — 20/100
-
-**Event:** Nearest Founder: Uncle Nearest Founder Fawn Weaver Booked Into Texas Jail, Reason Behind Detention Remains Unclear
-
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 9 · risk 64 · external momentum 15 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.8h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Nearest Founder nearest founder: uncle nearest founder faces detention in texas jail story is actually a money story — what happens next
+> What the Alex Ovechkin alex ovechkin: alexander ovechkin filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Diego State — 20/100
-
-**Event:** Diego State: San Diego State vs. Fresno State live stream, where to watch online, CBS Sports Network channel finder, odds
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Diego State diego state: no matter the conference, unlv-san diego state remains a rivalry story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.8h · sources: trends, news
 
 **Status:** ARCHIVED
 
