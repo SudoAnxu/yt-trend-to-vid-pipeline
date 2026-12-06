@@ -1,0 +1,23 @@
+{
+  "runNo": 3561,
+  "at": "2026-12-06T14:38:43.285Z",
+  "rows": [
+    {
+      "event": "story-oscar-piastri",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-todd-blanche",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 9,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}

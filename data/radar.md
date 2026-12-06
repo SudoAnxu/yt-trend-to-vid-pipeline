@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3560 · Updated: 06/12/2026, 19:40:15 (Asia/Kolkata)
+Run #3561 · Updated: 06/12/2026, 20:08:43 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Josh Jacobs — 19/100
+### Oscar Piastri — 25/100
 
-**Event:** Josh Jacobs: news
+**Event:** Oscar Piastri: Zak Brown gives stern warning to Lando Norris and Oscar Piastri after Singapore collision
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Josh Jacobs josh jacobs: is josh jacobs playing today for packers? filings actually say — line by line — the other side of the fight
+> What the Oscar Piastri oscar piastri: spent 2026 relearning his f1 car. qatar and vegas show it might be working filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Josh Jacobs' — 22/100
+### Todd Blanche — 17/100
 
-**Event:** Josh Jacobs': Packers get good news on Josh Jacobs' pending suspension
+**Event:** Todd Blanche: trending now
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Josh Jacobs' josh jacobs': is this josh jacobs' final chance to fix packers' run game? filings actually say — line by line — the other side of the fight
+> What the Todd Blanche todd blanche: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
