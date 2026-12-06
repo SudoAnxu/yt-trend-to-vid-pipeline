@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3562 · Updated: 06/12/2026, 20:56:59 (Asia/Kolkata)
+Run #3563 · Updated: 06/12/2026, 21:23:24 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,49 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Jack Nicklaus — 20/100
+### Matthew Golden — 28/100
 
-**Event:** Jack Nicklaus: In 2025, After $50 Million Defamation Verdict, Jack Nicklaus Buys Back His Namesake Company
+**Event:** Matthew Golden: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 30 (+16 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jack Nicklaus jack nicklaus: trending now filings actually say — line by line — the other side of the fight
+> What the Matthew Golden matthew golden: fantasy football: green bay's matthew golden vs. christian watson paradox filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 8 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Luke Grimes — 24/100
+### Luke Grimes — 22/100
 
 **Event:** Luke Grimes: 'Marshals' Season 2 premiere ends in shocking death, star Luke Grimes explains | Exclusive
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 20 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Luke Grimes luke grimes: paleyfest marshals panel story is actually a money story — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 8.3h · sources: news, trends
+**Competition:** 12 videos in last 6h · TTS ≈ 9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Will Be — 17/100
+### Kyle Whittingham's — 19/100
 
-**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
+**Event:** Kyle Whittingham's: Briggs: Yes, Kyle Whittingham's seat is already warming after Michigan's sad-sack start
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Will Be will be: prediction: nvidia stock will be worth this much by the end of 2026 filings actually say — line by line — the other side of the fight
+> What the Kyle Whittingham's kyle whittingham's: michigan football skipping bowl season following kyle whittingham’s firing filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
+
+### Kyle Whittingham — 15/100
+
+**Event:** Kyle Whittingham: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-20 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Kyle Whittingham kyle whittingham: michigan withdraws from 2026 bowl game consideration after firing hc kyle whittingham filings actually say — line by line — the other side of the fight
+
+**Competition:** 20 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
