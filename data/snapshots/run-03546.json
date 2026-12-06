@@ -1,0 +1,16 @@
+{
+  "runNo": 3546,
+  "at": "2026-12-06T02:57:35.224Z",
+  "rows": [
+    {
+      "event": "story-mark-ingram",
+      "alert": "ARCHIVE",
+      "opportunity": 27,
+      "momentum": 32,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

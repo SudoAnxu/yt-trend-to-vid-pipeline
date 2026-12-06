@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3545 · Updated: 06/12/2026, 08:04:20 (Asia/Kolkata)
+Run #3546 · Updated: 06/12/2026, 08:27:35 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,37 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Andrew Marsh — 14/100
+### Mark Ingram — 27/100
 
-**Event:** Andrew Marsh: Michigan football’s Andrew Marsh charged with indecent exposure
+**Event:** Mark Ingram: Brought to Tears by Surprise ‘Big Noon Kickoff’ Tribute
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Andrew Marsh andrew marsh: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jeremy Renner — 18/100
-
-**Event:** Jeremy Renner: Hawkeye star Jeremy Renner insists he is not in Avengers: Doomsday, saying "The Avengers will probably lose" w
-
-**Why now:** 2 source lane(s): news, trends · momentum 9 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 32 (+7 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jeremy Renner jeremy renner: ‘selling sunset’: all about sonni pacheco’s jeremy renner split, her kids & more filings actually say — line by line — the other side of the fight
+> What the Mark Ingram mark ingram: defends his behavior during the ohio state vs. michigan game filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 3h · sources: news, trends
+**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** BOOSTED
 
 
 </details>
