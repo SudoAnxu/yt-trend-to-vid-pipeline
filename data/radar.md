@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3544 · Updated: 06/12/2026, 07:43:11 (Asia/Kolkata)
+Run #3545 · Updated: 06/12/2026, 08:04:20 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,49 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Joel Klatt — 18/100
+### Andrew Marsh — 14/100
 
-**Event:** Joel Klatt: Why Gus Johnson & Joel Klatt Won’t Be Calling Ohio State vs. Northwestern ‘Big Noon Kickoff’
+**Event:** Andrew Marsh: Michigan football’s Andrew Marsh charged with indecent exposure
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Joel Klatt joel klatt: trending now filings actually say — line by line — the other side of the fight
+> What the Andrew Marsh andrew marsh: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Michael Caine — 24/100
+### Jeremy Renner — 18/100
 
-**Event:** Michael Caine: Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.
+**Event:** Jeremy Renner: Hawkeye star Jeremy Renner insists he is not in Avengers: Doomsday, saying "The Avengers will probably lose" w
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 11 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Michael Caine story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Olivia Wilde — 22/100
-
-**Event:** Olivia Wilde: Jason Sudeikis reflects on 'complicated' truth behind Olivia Wilde split
-
-**Why now:** 2 source lane(s): news, trends · momentum 21 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 9 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Olivia Wilde story is a proxy fight about something bigger — the other side of the fight
+> What the Jeremy Renner jeremy renner: ‘selling sunset’: all about sonni pacheco’s jeremy renner split, her kids & more filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 7.1h · sources: news, trends
+**Competition:** 10 videos in last 6h · TTS ≈ 3h · sources: news, trends
 
 **Status:** ARCHIVED
 
