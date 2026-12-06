@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3568 · Updated: 06/12/2026, 23:00:48 (Asia/Kolkata)
+Run #3569 · Updated: 06/12/2026, 23:32:21 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -16,47 +16,47 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Patrick Mahomes — 14/100
+### Kirk Herbstreit — 21/100
 
-**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+**Event:** Kirk Herbstreit: ESPN's Kirk Herbstreit rips Texas’ Colin Simmons for urination celebration vs. Tennessee
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 22 (+7 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Patrick Mahomes story is a proxy fight about something bigger — the other side of the fight
+> The Kirk Herbstreit kirk herbstreit: gets roasted after fans instantly notice something unusual about his appearance during sec championship game [ story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 8 videos in last 6h · TTS ≈ 9.6h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Todd Golden — 23/100
+### Spencer Danielson — 19/100
 
-**Event:** Todd Golden: discusses Gators 'not playing to our maximum potential' ahead of UF's upcoming contest vs. Vermont
+**Event:** Spencer Danielson: trending now
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Todd Golden todd golden: discusses gators 'not playing to our maximum potential' ahead of uf's upcoming contest vs. vermont filings actually say — line by line — the other side of the fight
+> What the Spencer Danielson spencer danielson: talks after a 28-17 win in the pac-12 championship game filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Rose Bowl — 22/100
+
+**Event:** Rose Bowl: or Fiesta Bowl? Here’s where Devon Dampier wants Utah to open the College Football Playoff.
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Rose Bowl rose bowl: or fiesta bowl? here’s where devon dampier wants utah to open the college football playoff. filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
-
-### Justin Herbert — 24/100
-
-**Event:** Justin Herbert: could pass to his brother as Chargers elevate tight end Patrick Herbert
-
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Justin Herbert story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
-
-**Status:** ARCHIVED
 
 
 </details>
