@@ -1,0 +1,23 @@
+{
+  "runNo": 3552,
+  "at": "2026-12-06T08:37:50.701Z",
+  "rows": [
+    {
+      "event": "story-david-jonsson",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-jennifer-aniston",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}

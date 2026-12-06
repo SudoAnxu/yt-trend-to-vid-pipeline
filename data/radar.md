@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3551 · Updated: 06/12/2026, 13:23:40 (Asia/Kolkata)
+Run #3552 · Updated: 06/12/2026, 14:07:51 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,11 +16,25 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### David Jonsson — 24/100
+
+**Event:** David Jonsson: Shares First Look at His Physical Training Since He Was Named Next Black Panther Star
+
+**Why now:** 1 source lane(s): news · momentum 11 (-10 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The David Jonsson story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: news
+
+**Status:** ARCHIVED
+
 ### Jennifer Aniston — 19/100
 
 **Event:** Jennifer Aniston: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -29,20 +43,6 @@ Sources this run: trends(40)
 **Competition:** 24 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Diego Weather — 19/100
-
-**Event:** Diego Weather: San Diego Weather Forecast Sunny Weekend Dangerous Surf
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Diego Weather diego weather: san diego weather forecast sunny saturday and warmer week ahead filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
