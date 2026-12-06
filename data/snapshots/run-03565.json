@@ -1,0 +1,23 @@
+{
+  "runNo": 3565,
+  "at": "2026-12-06T16:30:54.807Z",
+  "rows": [
+    {
+      "event": "story-mark-warner",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-joe-buck",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 9,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
