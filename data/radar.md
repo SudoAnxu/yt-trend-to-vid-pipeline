@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3572 · Updated: 07/12/2026, 00:34:16 (Asia/Kolkata)
+Run #3573 · Updated: 07/12/2026, 00:56:20 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,63 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Chris Jones — 16/100
+### Joe Burrow's — 19/100
 
-**Event:** Chris Jones: trending now
+**Event:** Joe Burrow's: “I’ve Barely Been Sleeping”: Bengals QB Joe Burrow’s Girlfriend Olivia Ponton Opens Up on Physical Toll Amid H
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 20 (+10 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Chris Jones chris jones: engulfs matthew stafford for key sack to induce a turnover on downs filings actually say — line by line — the other side of the fight
+> The Joe Burrow's joe burrow's: cross-field rainbow to ja'marr chase goes for 28-yard gain vs. browns story is actually a money story — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 20 videos in last 6h · TTS ≈ 5.3h · sources: news
 
 **Status:** ARCHIVED
 
-### Matthew Stafford — 15/100
+### Malik Nabers — 21/100
 
-**Event:** Matthew Stafford: makes cameo in Taylor Swift's 'Patient Zero' music video
+**Event:** Malik Nabers: Giants vs. Commanders live updates: Malik Nabers TD forces overtime
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-20 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Matthew Stafford matthew stafford: chris jones engulfs matthew stafford for key sack to induce a turnover on downs filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Travis Etienne — 17/100
-
-**Event:** Travis Etienne: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 2 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+11 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Travis Etienne travis etienne: trending now filings actually say — line by line — the other side of the fight
+> What the Malik Nabers malik nabers: giants' malik nabers expected to play vs. 49ers despite heel injury filings actually say — line by line — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Sam Darnold — 15/100
-
-**Event:** Sam Darnold: seahawks sam darnold
-
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Sam Darnold story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
