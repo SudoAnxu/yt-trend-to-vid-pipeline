@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3567 · Updated: 06/12/2026, 22:54:24 (Asia/Kolkata)
+Run #3568 · Updated: 06/12/2026, 23:00:48 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
 
-**Why now:** 2 source lane(s): news, trends · momentum 3 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 5 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Todd Golden: discusses Gators 'not playing to our maximum potential' ahead of UF's upcoming contest vs. Vermont
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -44,17 +44,17 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Justin Herbert — 23/100
+### Justin Herbert — 24/100
 
 **Event:** Justin Herbert: could pass to his brother as Chargers elevate tight end Patrick Herbert
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+16 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 20 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Justin Herbert justin herbert: sources: chargers qb justin herbert ready for return, to start vs. buccaneers story is actually a money story — the other side of the fight
+> The Justin Herbert story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
