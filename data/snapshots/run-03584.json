@@ -1,0 +1,16 @@
+{
+  "runNo": 3584,
+  "at": "2026-12-06T23:11:21.865Z",
+  "rows": [
+    {
+      "event": "story-robert-kraft",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 20,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
