@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3581 · Updated: 07/12/2026, 03:57:03 (Asia/Kolkata)
+Run #3582 · Updated: 07/12/2026, 04:01:58 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(38)
 
@@ -30,17 +30,17 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Jacob Rodriguez — 18/100
+### Jacob Rodriguez — 19/100
 
 **Event:** Jacob Rodriguez: is Defensive Rookie of the Year favorite after big game vs. Chiefs
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Jacob Rodriguez jacob rodriguez: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 10 videos in last 6h · TTS ≈ 4h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -48,7 +48,7 @@ Sources this run: trends(38)
 
 **Event:** Eli Stowers: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,11 +58,11 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Mike Vrabel — 27/100
+### Mike Vrabel — 26/100
 
 **Event:** Mike Vrabel: offers blunt review of Drake Maye’s fourth interception
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+13 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 19 (-2 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
 
 **Recommended angle**
 
