@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3574 · Updated: 07/12/2026, 01:08:50 (Asia/Kolkata)
+Run #3575 · Updated: 07/12/2026, 02:17:46 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(36)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,105 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Michael Jordan — 19/100
+### Jack Campbell — 24/100
 
-**Event:** Michael Jordan: "Isn't that wild?!" – Michael Jordan explained why Clyde Drexler was an easier opponent than Reggie Miller and
+**Event:** Jack Campbell: Lions provide update on Jack Campbell
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (+5 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-4 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Michael Jordan michael jordan: surviving physical beatings from pistons is why dennis rodman can’t compare anyone to him filings actually say — line by line — the detail nobody has explained
+> What the Jack Campbell jack campbell: lions’ jahmyr gibbs reveals candid jack campbell injury update filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Michael Jordan's — 15/100
+### Watson Makes Rare — 28/100
 
-**Event:** Michael Jordan's: Ferrari 550 Maranello Sets Auction Record At $2.7 Million
+**Event:** Watson Makes Rare: Emma Watson Makes Rare Appearance at GQ Men of the Year Party in Chic Little Black Dress
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 19 · risk 34 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Michael Jordan's michael jordan's: agent on how media scrutiny changed his approach to philanthropy: "they raised a ton of money" story is actually a money story — the number behind the headline
+> The Watson Makes Rare watson makes rare: emma watson makes rare public appearance to honor original ‘harry potter’ director and fights back tears: ‘i a story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Dennis Rodman — 19/100
+### Emma Watson — 25/100
 
-**Event:** Dennis Rodman: NBA legend, former Spurs star Dennis Rodman returning to San Antonio for fan meet-and-greet
+**Event:** Emma Watson: ‘Beauty and the Beast’ Star Emma Watson Resurfaces at Armani’s Star-Packed Chateau Marmont Bash
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (-4 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 19 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Dennis Rodman dennis rodman: michael jordan surviving physical beatings from pistons is why dennis rodman can’t compare anyone to him filings actually say — line by line — the detail nobody has explained
+> The Emma Watson emma watson: makes rare public appearance to honor original ‘harry potter’ director and fights back tears: ‘i am who i am a story is actually a money story — the other side of the fight
 
-**Competition:** 15 videos in last 6h · TTS ≈ 3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Joe Burrow's — 16/100
+### Christopher Columbus — 14/100
 
-**Event:** Joe Burrow's: “I’ve Barely Been Sleeping”: Bengals QB Joe Burrow’s Girlfriend Olivia Ponton Opens Up on Physical Toll Amid H
+**Event:** Christopher Columbus: Emma Watson honors director Chris Columbus at Walk of Fame ceremony
 
-**Why now:** 1 source lane(s): news · momentum 10 (-10 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Joe Burrow's joe burrow's: cross-field rainbow to ja'marr chase goes for 28-yard gain vs. browns story is actually a money story — the other side of the fight
+> What the Christopher Columbus christopher columbus: emma watson honors director chris columbus at walk of fame ceremony filings actually say — line by line — the other side of the fight
 
-**Competition:** 20 videos in last 6h · TTS ≈ 5.3h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
+
+### Jordan Davis — 18/100
+
+**Event:** Jordan Davis: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Jordan Davis jordan davis: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Howie Roseman — 18/100
+
+**Event:** Howie Roseman: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Howie Roseman howie roseman: first carson wentz, then a.j. brown, now jordan davis: howie roseman wins big again | opinion story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jerry Jeudy — 22/100
+
+**Event:** Jerry Jeudy: has disappeared from Browns offense: Five teams that could trade for WR
+
+**Why now:** 2 source lane(s): trends, news · momentum 26 (+21 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jerry Jeudy jerry jeudy: browns injury update: is jerry jeudy playing in week 13? filings actually say — line by line — the other side of the fight
+
+**Competition:** 14 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 

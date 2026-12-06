@@ -1,0 +1,58 @@
+{
+  "runNo": 3575,
+  "at": "2026-12-06T20:47:45.156Z",
+  "rows": [
+    {
+      "event": "story-jack-campbell",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 17,
+      "window": "closed"
+    },
+    {
+      "event": "story-watson-makes-rare",
+      "alert": "ARCHIVE",
+      "opportunity": 28,
+      "momentum": 17,
+      "window": "closed"
+    },
+    {
+      "event": "story-emma-watson",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 12,
+      "window": "closed"
+    },
+    {
+      "event": "story-christopher-columbus",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 15,
+      "window": "closed"
+    },
+    {
+      "event": "story-jordan-davis",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 25,
+      "window": "closed"
+    },
+    {
+      "event": "story-howie-roseman",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 17,
+      "window": "closed"
+    },
+    {
+      "event": "story-jerry-jeudy",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 26,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
