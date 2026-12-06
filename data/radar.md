@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3578 · Updated: 07/12/2026, 03:06:08 (Asia/Kolkata)
+Run #3579 · Updated: 07/12/2026, 03:29:16 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,91 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Joe Burrow — 23/100
+### Kevin Harlan — 23/100
 
-**Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
+**Event:** Kevin Harlan: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-6 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Joe Burrow joe burrow: loses his mind on sideline after bengals botch goal-line sequence vs. browns filings actually say — line by line — the other side of the fight
+> What the Kevin Harlan kevin harlan: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Patrick Mahomes — 14/100
+### Michael Jordan — 14/100
 
-**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+**Event:** Michael Jordan: "Isn't that wild?!" – Michael Jordan explained why Clyde Drexler was an easier opponent than Reggie Miller and
 
-**Why now:** 2 source lane(s): news, trends · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 12 (-7 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Patrick Mahomes story is a proxy fight about something bigger — the other side of the fight
+> What the Michael Jordan michael jordan: "it was kind of like he was floating" – kevin harlan on what made michael jordan so different filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Tom Brady — 14/100
+### Jayden Daniels — 15/100
 
-**Event:** Tom Brady: ‘looked like a cancer patient’ during last NFL mistake
+**Event:** Jayden Daniels: What's next for Jayden Daniels, Commanders after elbow injury?
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 8 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tom Brady tom brady: espn says tom brady should have won just one of his five super bowl mvps filings actually say — line by line — the other side of the fight
+> The Jayden Daniels story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6.4h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Michael Penix — 15/100
+
+**Event:** Michael Penix: Falcons to start QB Michael Penix on Thursday vs. Packers
+
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Michael Penix story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Eli Raridon — 19/100
+
+**Event:** Eli Raridon: family news
+
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+17 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Eli Raridon filing that will matter in six months — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 13.8h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Sam Roush — 18/100
+
+**Event:** Sam Roush: CATCH-22: Bears TE Sam Roush hoping to make a world of difference
+
+**Why now:** 1 source lane(s): news · momentum 14 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 16h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Sam Roush filing that will matter in six months — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 16h · sources: news
 
 **Status:** ARCHIVED
 
