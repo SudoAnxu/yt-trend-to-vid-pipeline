@@ -1,0 +1,23 @@
+{
+  "runNo": 3549,
+  "at": "2026-12-06T04:10:12.125Z",
+  "rows": [
+    {
+      "event": "story-jim-mora",
+      "alert": "ARCHIVE",
+      "opportunity": 32,
+      "momentum": 26,
+      "window": "closed"
+    },
+    {
+      "event": "story-jonathan-bennett",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
