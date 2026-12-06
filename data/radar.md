@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3547 · Updated: 06/12/2026, 08:54:12 (Asia/Kolkata)
+Run #3548 · Updated: 06/12/2026, 09:11:25 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,15 +12,15 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### John Mulaney — 20/100
+### John Mulaney — 17/100
 
 **Event:** John Mulaney: Druski, Inde Navarrette & John Mulaney Set As ‘SNL’ Hosts For Season 52
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 6 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,61 +30,33 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Olivia Munn — 22/100
+### Olivia Munn — 20/100
 
 **Event:** Olivia Munn: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Olivia Munn olivia munn: shares the 1 question she asked every doctor during breast cancer treatment filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Mark Ingram — 15/100
+### Brian Mendoza — 20/100
 
-**Event:** Mark Ingram: Brought to Tears by Surprise ‘Big Noon Kickoff’ Tribute
+**Event:** Brian Mendoza: New Mexico boxer Brian Mendoza is looking to capitalize on a short notice fight
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-26 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Mark Ingram mark ingram: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Joel Klatt — 16/100
-
-**Event:** Joel Klatt: Why Gus Johnson & Joel Klatt Won’t Be Calling Ohio State vs. Northwestern ‘Big Noon Kickoff’
-
-**Why now:** 2 source lane(s): news, trends · momentum 13 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Joel Klatt joel klatt: trending now filings actually say — line by line — the other side of the fight
+> What the Brian Mendoza brian mendoza: new mexico boxer brian mendoza is looking to capitalize on a short notice fight filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** ARCHIVED
-
-### Paul Finebaum — 18/100
-
-**Event:** Paul Finebaum: deion sanders colorado
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Paul Finebaum paul finebaum: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
