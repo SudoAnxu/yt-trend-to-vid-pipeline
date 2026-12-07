@@ -1,0 +1,37 @@
+{
+  "runNo": 3615,
+  "at": "2026-12-07T22:03:58.307Z",
+  "rows": [
+    {
+      "event": "story-austin-simmons",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-joe-buck",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 4,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-smith",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 15,
+      "window": "closed"
+    },
+    {
+      "event": "story-smith-wins-fashion",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

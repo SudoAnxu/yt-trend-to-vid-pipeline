@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3614 · Updated: 08/12/2026, 02:59:07 (Asia/Kolkata)
+Run #3615 · Updated: 08/12/2026, 03:33:59 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,51 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Will Smith — 18/100
+### Austin Simmons — 21/100
 
-**Event:** Will Smith: trending now
+**Event:** Austin Simmons: Reportedly Returning to Missouri on New Contract, Will Skip 2027 NFL Draft
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Will Smith story is a proxy fight about something bigger — the other side of the fight
+> The Austin Simmons story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Smith Says He's — 19/100
+### Joe Buck — 20/100
 
-**Event:** Smith Says He's: Will Smith Says He’s a ‘Proud Dad’ After Son Jaden Wins Fashion Award
+**Event:** Joe Buck: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-5 vs prev run) · spice 12 · risk 64 · forecast window elapsed (TTS 8.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Joe Buck joe buck: got a $100 million-plus deal. troy aikman now faces a workplace dilemma many americans know well story is actually a money story — the number behind the headline
+
+**Competition:** 23 videos in last 6h · TTS ≈ 8.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Will Smith — 16/100
+
+**Event:** Will Smith: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Will Smith will smith: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Smith Wins Fashion — 19/100
+
+**Event:** Smith Wins Fashion: Jaden Smith Wins Fashion Award Following Release Of 'Lettuce Loafers' And 'Claw Feet' Shoes For Christian Loub
 
 **Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Smith Says He's story is a proxy fight about something bigger — the other side of the fight
+> The Smith Wins Fashion story is a proxy fight about something bigger — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
-
-### Austin Mack — 23/100
-
-**Event:** Austin Mack: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+3 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Austin Mack filing that will matter in six months — the detail nobody has explained
-
-**Competition:** 6 videos in last 6h · TTS ≈ 12h · sources: trends, news
-
-**Status:** KEPT
 
 
 </details>
