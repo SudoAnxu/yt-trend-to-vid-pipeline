@@ -1,0 +1,16 @@
+{
+  "runNo": 3608,
+  "at": "2026-12-07T16:38:54.682Z",
+  "rows": [
+    {
+      "event": "story-joe-brady",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
