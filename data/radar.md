@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3596 · Updated: 07/12/2026, 09:30:05 (Asia/Kolkata)
+Run #3597 · Updated: 07/12/2026, 09:55:39 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,105 +12,91 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Bobby Petrino — 20/100
+### David Adelman — 24/100
 
-**Event:** Bobby Petrino: arkansas state interview
+**Event:** David Adelman: Admits Nuggets Stars Might Rest for Pistons Game
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Bobby Petrino bobby petrino: trending now story is actually a money story — the other side of the fight
+> The David Adelman story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 6.5h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
+
+### Aaron Gordon — 18/100
+
+**Event:** Aaron Gordon: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Aaron Gordon aaron gordon: news: not playing monday filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Age' Hits Series — 24/100
+### Russell Westbrook — 22/100
 
-**Event:** Age' Hits Series: ‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days
+**Event:** Russell Westbrook: DeMar DeRozan is making Nuggets regret passing on Russell Westbrook
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 6 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Age' Hits Series age' hits series: ‘the gilded age’ hits series high of 5.2 million viewers in three days filings actually say — line by line — the number behind the headline
+> What the Russell Westbrook russell westbrook: demar derozan is making nuggets regret passing on russell westbrook filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Jeremy Renner's — 21/100
+### Michael Pittman — 17/100
 
-**Event:** Jeremy Renner's: Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10
+**Event:** Michael Pittman: trending now
 
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Jeremy Renner's jeremy renner's: who is sonni pacheco? meet jeremy renner’s ex-wife who joined ‘selling sunset’ season 10 filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 2.6h · sources: news
-
-**Status:** RESEARCH
-
-### Jeremy Renner — 16/100
-
-**Event:** Jeremy Renner: Hawkeye star Jeremy Renner insists he is not in Avengers: Doomsday, saying "The Avengers will probably lose" w
-
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jeremy Renner jeremy renner: every time ‘selling sunset’ mentioned jeremy renner after his ex-wife sonni pacheco joined the show filings actually say — line by line — the other side of the fight
+> What the Michael Pittman michael pittman: sunday night football: michael pittman, marvin harrison jr. both active for steelers-texans filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 3h · sources: news, trends
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Lee Ho-jae — 22/100
+### Marvin Harrison — 20/100
 
-**Event:** Lee Ho-jae: Veteran actor Lee Ho-jae dies at 85
+**Event:** Marvin Harrison: Where is Marvin Harrison Jr. headed? Inside the mystery surrounding Cardinals' unfinished trade
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (-8 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Lee Ho-jae story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Ben Roethlisberger — 17/100
-
-**Event:** Ben Roethlisberger: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ben Roethlisberger ben roethlisberger: trending now filings actually say — line by line — the other side of the fight
+> What the Marvin Harrison marvin harrison: sunday night football: michael pittman, marvin harrison jr. both active for steelers-texans filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
 
-**Status:** KEPT
+**Status:** ARCHIVED
 
-### Patrick Mahomes — 16/100
+### Josh Allen — 23/100
 
-**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+**Event:** Josh Allen: injury
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (+15 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Patrick Mahomes patrick mahomes: ‘we chose not to do it’: patrick mahomes was almost ben roethlisberger’s replacement story is actually a money story — the other side of the fight
+> The Josh Allen josh allen: ‘what happened to the game we love?’ ‘horrible’ — terrell owens, ex-nfl players rip controversial call benefit story is actually a money story — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
