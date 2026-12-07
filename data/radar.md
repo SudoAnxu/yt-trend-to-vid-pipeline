@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3598 · Updated: 07/12/2026, 11:55:54 (Asia/Kolkata)
+Run #3599 · Updated: 07/12/2026, 14:10:41 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,47 +16,47 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Olivia Wilde's — 22/100
+### Amanda Seyfried — 21/100
 
-**Event:** Olivia Wilde's: R-Rated 107-Minute Comedy Is Officially HBO Max's Biggest Streaming Hit
+**Event:** Amanda Seyfried: Is Jump-Scared by 9-Year-Old Daughter Nina Wearing Scream Mask in Hilarious Video
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+11 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Olivia Wilde's situation is weirder than the clips suggest — the other side of the fight
+> What the Amanda Seyfried amanda seyfried: on ‘s.n.l.’: bowen yang, kate mckinnon return, joining amanda seyfried filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Josh Hart — 15/100
+### Sam Altman — 22/100
 
-**Event:** Josh Hart: Predicting Knicks' Starting Lineup vs. Bulls With Josh Hart Out
+**Event:** Sam Altman: to Decoded: ‘The world should accept some bad things happening’ for the benefits of AI
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+19 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Josh Hart josh hart: (calf) upgraded to probable wednesday filings actually say — line by line — the other side of the fight
+> The Sam Altman sam altman: says startups with '3 founders and a fleet of ai agents' offer a glimpse of the future economy story is actually a money story — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Shane Winnings — 29/100
+### John Wick — 16/100
 
-**Event:** Shane Winnings: ‘This Failure Is Mine Alone’—Former Promise Keepers CEO, TPUSA Contributor Shane Winnings Confesses to Adulter
+**Event:** John Wick: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Shane Winnings shane winnings: ‘this failure is mine alone’—former promise keepers ceo, tpusa contributor shane winnings confesses to adulter story is actually a money story — the other side of the fight
+> The John Wick story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
