@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3589 · Updated: 07/12/2026, 06:51:06 (Asia/Kolkata)
+Run #3590 · Updated: 07/12/2026, 07:17:41 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,91 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Michael Porter — 22/100
+### Nathan Fillion — 23/100
 
-**Event:** Michael Porter: trending now
+**Event:** Nathan Fillion: ‘The Rookie’ Star Nathan Fillion Finally Speaks Out About Jenna Dewan’s ‘DWTS’ Run
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-6 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-14 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Michael Porter story is a proxy fight about something bigger — the detail nobody has explained
+> What the Nathan Fillion nathan fillion: shares ‘firefly’ animated reboot update: “still moving forward” filings actually say — line by line — the other side of the fight
 
-**Competition:** 13 videos in last 6h · TTS ≈ 7.1h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Tom Cotton — 19/100
+### Nathan Fillion's — 19/100
 
-**Event:** Tom Cotton: trending now
+**Event:** Nathan Fillion's: Nathan Fillion’s The Rookie Spinoff Officially Hits Major Filming Milestone Ahead Of January Release
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tom Cotton tom cotton: trending now filings actually say — line by line — the other side of the fight
+> What the Nathan Fillion's nathan fillion's: new firefly series is coming to save sci-fi westerns filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** KEPT
+
+### Aaron Rodgers' — 24/100
+
+**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
+
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+17 vs prev run) · spice 11 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Aaron Rodgers' aaron rodgers': why steelers players were unhappy with aaron rodgers before mcafee interview even aired story is actually a money story — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Malik Nabers — 15/100
+### Will Anderson — 20/100
 
-**Event:** Malik Nabers: Giants vs. Commanders live updates: Malik Nabers TD forces overtime
+**Event:** Will Anderson: Jr.'s strip-sack on Jones results in Indy turnover
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 18 (+9 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Malik Nabers story is a proxy fight about something bigger — the other side of the fight
+> The Will Anderson story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Justin Herbert — 14/100
+### Max Iheanachor — 21/100
 
-**Event:** Justin Herbert: could pass to his brother as Chargers elevate tight end Patrick Herbert
+**Event:** Max Iheanachor: An alternate reality where Max Iheanachor is on the Eagles, and everything else to know about Eagles-Steelers
 
-**Why now:** 2 source lane(s): news, trends · momentum 3 (-19 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Justin Herbert story is a proxy fight about something bigger — the other side of the fight
+> The Max Iheanachor story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
+
+### Marvin Harrison — 20/100
+
+**Event:** Marvin Harrison: Where is Marvin Harrison Jr. headed? Inside the mystery surrounding Cardinals' unfinished trade
+
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Marvin Harrison marvin harrison: (hamstring) downgrades on thurs. filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
 
 **Status:** ARCHIVED
 
