@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3612 · Updated: 08/12/2026, 01:55:05 (Asia/Kolkata)
+Run #3613 · Updated: 08/12/2026, 02:26:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,35 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Leo Conlon — 16/100
+### Will Smith — 18/100
 
-**Event:** Leo Conlon: The disappearance of Leo Conlon: Here's what we know about missing Savannah firefighter
+**Event:** Will Smith: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (+6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Leo Conlon leo conlon: cruise ship circled for over 18 hours after georgia firefighter leo conlon went overboard, passengers claim story is actually a money story — the other side of the fight
+> The Will Smith story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Austin Mack — 20/100
+
+**Event:** Austin Mack: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Austin Mack austin mack: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Luis Garc — 19/100
+### Luis Miguel — 20/100
 
-**Event:** Luis Garc: ía: “Necesitábamos gente nueva, fresca”
+**Event:** Luis Miguel: trending now
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 24 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Luis Garc luis garc: así es el milagro de luis garcía filings actually say — line by line — the other side of the fight
+> What the Luis Miguel luis miguel: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
