@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3616 · Updated: 08/12/2026, 03:40:59 (Asia/Kolkata)
+Run #3617 · Updated: 08/12/2026, 04:35:33 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,65 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Austin Simmons — 19/100
+### Chris Rodriguez — 13/100
 
-**Event:** Austin Simmons: Reportedly Returning to Missouri on New Contract, Will Skip 2027 NFL Draft
+**Event:** Chris Rodriguez: Why Chris Rodriguez Jr. is Getting Carries Over Bhayshul Tuten for Jaguars
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Austin Simmons story is a proxy fight about something bigger — the other side of the fight
+> What the Chris Rodriguez chris rodriguez: christopher rodriguez filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Joe Buck — 20/100
+### Alex Pretti — 23/100
 
-**Event:** Joe Buck: trending now
+**Event:** Alex Pretti: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+2 vs prev run) · spice 12 · risk 64 · forecast window elapsed (TTS 8.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-8 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Joe Buck joe buck: got a $100 million-plus deal. troy aikman now faces a workplace dilemma many americans know well story is actually a money story — the number behind the headline
+> What the Alex Pretti alex pretti: ice agent pretended to be outraged over killing of alex pretti to join activist group, audio reveals filings actually say — line by line — the other side of the fight
 
-**Competition:** 23 videos in last 6h · TTS ≈ 8.9h · sources: trends, news
+**Competition:** 7 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Will Smith — 16/100
-
-**Event:** Will Smith: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Will Smith will smith: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Smith Wins Fashion — 19/100
-
-**Event:** Smith Wins Fashion: Jaden Smith Wins Fashion Award Following Release Of 'Lettuce Loafers' And 'Claw Feet' Shoes For Christian Loub
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Smith Wins Fashion story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
