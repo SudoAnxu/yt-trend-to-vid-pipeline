@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3591 · Updated: 07/12/2026, 07:27:53 (Asia/Kolkata)
+Run #3592 · Updated: 07/12/2026, 07:55:08 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,77 +12,105 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Brandon Ingram — 17/100
+### Michael Pittman — 16/100
 
-**Event:** Brandon Ingram: All-Star Brandon Ingram has partially torn Achilles, will miss start of Clippers' season
+**Event:** Michael Pittman: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Brandon Ingram brandon ingram: trending now filings actually say — line by line — the other side of the fight
+> What the Michael Pittman michael pittman: sunday night football: michael pittman, marvin harrison jr. both active for steelers-texans filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Nathan Fillion — 24/100
+### Marvin Harrison — 20/100
 
-**Event:** Nathan Fillion: ‘The Rookie’ Star Nathan Fillion Finally Speaks Out About Jenna Dewan’s ‘DWTS’ Run
+**Event:** Marvin Harrison: Where is Marvin Harrison Jr. headed? Inside the mystery surrounding Cardinals' unfinished trade
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Nathan Fillion nathan fillion: shares ‘firefly’ animated reboot update: “still moving forward” filings actually say — line by line — the other side of the fight
+> What the Marvin Harrison marvin harrison: sunday night football: michael pittman, marvin harrison jr. both active for steelers-texans filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Nathan Fillion's — 19/100
+### Mark Daigneault — 26/100
 
-**Event:** Nathan Fillion's: Nathan Fillion’s The Rookie Spinoff Officially Hits Major Filming Milestone Ahead Of January Release
+**Event:** Mark Daigneault: How Mark Daigneault doubled down on his concern level for Thunder
 
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Nathan Fillion's nathan fillion's: new firefly series is coming to save sci-fi westerns filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** KEPT
-
-### Mark Madden's — 19/100
-
-**Event:** Mark Madden's: Mark Madden’s Hot Take: What’s left to like about these Steelers?
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mark Madden's mark madden's: mark madden’s hot take: what’s left to like about these steelers? filings actually say — line by line — the other side of the fight
+> The Mark Daigneault mark daigneault: how mark daigneault doubled down on his concern level for thunder story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: news
 
 **Status:** RESEARCH
 
-### Aaron Rodgers' — 16/100
+### Xavier Hutchinson — 18/100
 
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
+**Event:** Xavier Hutchinson: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 4 (-15 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 13 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Aaron Rodgers' aaron rodgers': why steelers players were unhappy with aaron rodgers before mcafee interview even aired story is actually a money story — the detail nobody has explained
+> What the Xavier Hutchinson xavier hutchinson: jaquan brisker lowers the boom on xavier hutchinson for hit-stick pbu filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 2 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Greg Rousseau — 17/100
+
+**Event:** Greg Rousseau: 2026 NFL midseason awards: Joe Burrow, Greg Rousseau and David Bailey among my selections
+
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-20 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Greg Rousseau greg rousseau: on loss to patriots filings actually say — line by line — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Anthony Davis — 14/100
+
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+
+**Why now:** 2 source lane(s): trends, news · momentum 3 (-6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Anthony Davis anthony davis: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Josh Hart — 15/100
+
+**Event:** Josh Hart: Predicting Knicks' Starting Lineup vs. Bulls With Josh Hart Out
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Josh Hart josh hart: hits three triples, scores 15 points filings actually say — line by line — the other side of the fight
+
+**Competition:** 8 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
