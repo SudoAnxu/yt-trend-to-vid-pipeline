@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3594 · Updated: 07/12/2026, 08:29:21 (Asia/Kolkata)
+Run #3595 · Updated: 07/12/2026, 09:13:57 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,119 +12,105 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (8)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Chris Boswell — 27/100
+### Age' Hits Series — 24/100
+
+**Event:** Age' Hits Series: ‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 6 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Age' Hits Series age' hits series: ‘the gilded age’ hits series high of 5.2 million viewers in three days filings actually say — line by line — the number behind the headline
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Jeremy Renner's — 21/100
+
+**Event:** Jeremy Renner's: Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Jeremy Renner's jeremy renner's: who is sonni pacheco? meet jeremy renner’s ex-wife who joined ‘selling sunset’ season 10 filings actually say — line by line — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** RESEARCH
+
+### Jeremy Renner — 16/100
+
+**Event:** Jeremy Renner: Hawkeye star Jeremy Renner insists he is not in Avengers: Doomsday, saying "The Avengers will probably lose" w
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jeremy Renner jeremy renner: every time ‘selling sunset’ mentioned jeremy renner after his ex-wife sonni pacheco joined the show filings actually say — line by line — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 3h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Lee Ho-jae — 28/100
+
+**Event:** Lee Ho-jae: Veteran actor Lee Ho-jae dies at 85
+
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Lee Ho-jae story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Ben Roethlisberger — 17/100
+
+**Event:** Ben Roethlisberger: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ben Roethlisberger ben roethlisberger: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** BOOSTED
+
+### Patrick Mahomes — 16/100
+
+**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+
+**Why now:** 2 source lane(s): news, trends · momentum 16 (+3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Patrick Mahomes patrick mahomes: ‘we chose not to do it’: patrick mahomes was almost ben roethlisberger’s replacement story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Chris Boswell — 17/100
 
 **Event:** Chris Boswell: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Chris Boswell chris boswell: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Aaron Rodgers' — 19/100
-
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
-
-**Why now:** 2 source lane(s): news, trends · momentum 15 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Aaron Rodgers' aaron rodgers': steelers wr jokes about joint custody of aaron rodgers’ final td ball filings actually say — line by line — what happens next
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Max Hurleman — 20/100
-
-**Event:** Max Hurleman: Steelers activate Michael Pittman Jr. off IR, sign Max Hurleman to active roster
-
-**Why now:** 1 source lane(s): news · momentum 23 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Max Hurleman max hurleman: 'i owe so much to aaron': max hurleman doesn't think he would have ever gotten a shot without rodgers filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** BOOSTED
-
-### Jonathan Kuminga — 19/100
-
-**Event:** Jonathan Kuminga: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 27 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jonathan Kuminga jonathan kuminga: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 17 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Austin Reaves — 17/100
-
-**Event:** Austin Reaves: Matisse Thybulle Knows Guarding Luka Doncic & Austin Reaves In Practice Will Make Him Better
-
-**Why now:** 2 source lane(s): news, trends · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Austin Reaves austin reaves: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Patrick Mahomes — 17/100
-
-**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
-
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Patrick Mahomes patrick mahomes: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Brittany Mahomes — 22/100
-
-**Event:** Brittany Mahomes: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Brittany Mahomes brittany mahomes: stuns in all-red outfit during patrick mahomes’ foundation gala filings actually say — line by line — the part that was not supposed to be public
-
-**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Patrick Mahomes' — 19/100
-
-**Event:** Patrick Mahomes': Wife Brittany Gives Fans a Peek at Life Away From the Chiefs
-
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Patrick Mahomes' patrick mahomes': brittany mahomes stuns in all-red outfit during patrick mahomes’ foundation gala filings actually say — line by line — the part that was not supposed to be public
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3h · sources: news
+**Competition:** 7 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
