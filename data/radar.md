@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3615 · Updated: 08/12/2026, 03:33:59 (Asia/Kolkata)
+Run #3616 · Updated: 08/12/2026, 03:40:59 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,17 +16,17 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Austin Simmons — 21/100
+### Austin Simmons — 19/100
 
 **Event:** Austin Simmons: Reportedly Returning to Missouri on New Contract, Will Skip 2027 NFL Draft
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Austin Simmons story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Joe Buck: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-5 vs prev run) · spice 12 · risk 64 · forecast window elapsed (TTS 8.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+2 vs prev run) · spice 12 · risk 64 · forecast window elapsed (TTS 8.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -48,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Will Smith: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -62,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Smith Wins Fashion: Jaden Smith Wins Fashion Award Following Release Of 'Lettuce Loafers' And 'Claw Feet' Shoes For Christian Loub
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
