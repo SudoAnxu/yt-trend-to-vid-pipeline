@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3605 · Updated: 07/12/2026, 19:32:55 (Asia/Kolkata)
+Run #3606 · Updated: 07/12/2026, 19:56:15 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,47 +16,47 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Chris Evans — 11/100
+### Emily Blunt — 22/100
 
-**Event:** Chris Evans: Avengers: Doomsday Star Chris Evans On The Steve Rogers Pitches He Rejected And His Doctor Doom Rematch
+**Event:** Emily Blunt: ‘Sicario 3‘: Emily Blunt, Benicio Del Toro, Josh Brolin to Star
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-19 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Chris Evans chris evans: trending now filings actually say — line by line — the other side of the fight
+> What the Emily Blunt emily blunt: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 16 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Chris Hemsworth — 14/100
+### Matt Damon — 16/100
 
-**Event:** Chris Hemsworth: ‘Thor’ Meets ‘The Iron Man’: Chris Hemsworth Gets Surprise Visit From Rodtang While Filming In Thailand
+**Event:** Matt Damon: Casey Affleck on Matt Damon Rivalry, a Chris Nolan Phone Call and Being a Proud “Hollywood Outsider”
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 2 (+2 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Chris Hemsworth chris hemsworth: teases meeting with k-pop artist in korea filings actually say — line by line — the other side of the fight
+> What the Matt Damon matt damon: does odysseus love prada? matt damon and emily blunt ‘fangirl’ over christopher nolan, steven spielberg, anne  filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Kevin Feige — 15/100
+### Chris Nolan — 22/100
 
-**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
+**Event:** Chris Nolan: Prince William Says He’s A Christopher Nolan & ‘The Celebrity Traitors’ Super Fan
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 15 (+5 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kevin Feige kevin feige: [photo] kevin feige and the expanding marvel universe filings actually say — line by line — the other side of the fight
+> What the Chris Nolan chris nolan: does odysseus love prada? matt damon and emily blunt ‘fangirl’ over christopher nolan, steven spielberg, anne  filings actually say — line by line — the other side of the fight
 
-**Competition:** 17 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
-**Status:** KEPT
+**Status:** ARCHIVED
 
 
 </details>
