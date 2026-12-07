@@ -1,0 +1,30 @@
+{
+  "runNo": 3601,
+  "at": "2026-12-07T10:00:06.410Z",
+  "rows": [
+    {
+      "event": "story-megan-fox",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 2,
+      "window": "closed"
+    },
+    {
+      "event": "story-ryan-cornelius",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 21,
+      "window": "closed"
+    },
+    {
+      "event": "story-charles-ridley",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

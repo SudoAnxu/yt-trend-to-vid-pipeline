@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3600 · Updated: 07/12/2026, 15:04:44 (Asia/Kolkata)
+Run #3601 · Updated: 07/12/2026, 15:30:06 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
+
+### Megan Fox — 15/100
+
+**Event:** Megan Fox: Stars in Cheeky Ad for Erectile Dysfunction Drug: ‘Maybe I Was Born for This’ (Exclusive)
+
+**Why now:** 2 source lane(s): trends, news · momentum 2 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Megan Fox megan fox: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### Ryan Cornelius — 22/100
 
 **Event:** Ryan Cornelius: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,19 +44,19 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Pedro Pascal — 21/100
+### Charles Ridley — 21/100
 
-**Event:** Pedro Pascal: We’re Dangerously Close to Another #OscarsSoWhite Year. Can Zendaya, Colman Domingo, Pedro Pascal and More Pre
+**Event:** Charles Ridley: UK businessmen Ryan Cornelius and Charles Ridley freed after 18 year in Dubai prison
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Pedro Pascal pedro pascal: recalls margot robbie telling him she’d overheard an ‘awful’ cello player practice — not knowing it was him filings actually say — line by line — the other side of the fight
+> The Charles Ridley charles ridley: uk businessmen ryan cornelius and charles ridley freed after 18 year in dubai prison story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
