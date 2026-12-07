@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3617 · Updated: 08/12/2026, 04:35:33 (Asia/Kolkata)
+Run #3618 · Updated: 08/12/2026, 05:09:51 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,35 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Chris Rodriguez — 13/100
+### Sam Darnold — 14/100
 
-**Event:** Chris Rodriguez: Why Chris Rodriguez Jr. is Getting Carries Over Bhayshul Tuten for Jaguars
+**Event:** Sam Darnold: seahawks sam darnold
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Chris Rodriguez chris rodriguez: christopher rodriguez filings actually say — line by line — the other side of the fight
+> The Sam Darnold sam darnold: nfl monday night football preview: seahawks qb sam darnold tries to rebound against a shoddy cowboys defense story is actually a money story — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Alex Pretti — 23/100
+### Jack Hughes — 21/100
 
-**Event:** Alex Pretti: trending now
+**Event:** Jack Hughes: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-8 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Alex Pretti alex pretti: ice agent pretended to be outraged over killing of alex pretti to join activist group, audio reveals filings actually say — line by line — the other side of the fight
+> What the Jack Hughes jack hughes: mike sullivan speaks highly of jack hughes, connor hellebuyck ahead of devils-rangers matchup filings actually say — line by line — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Connor Hellebuyck — 16/100
+
+**Event:** Connor Hellebuyck: 3-Way Trade Ideas for Connor Hellebuyck and Alexander Nikishin Amid NHL Rumors
+
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Connor Hellebuyck connor hellebuyck: mike sullivan speaks highly of jack hughes, connor hellebuyck ahead of devils-rangers matchup filings actually say — line by line — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 4.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
