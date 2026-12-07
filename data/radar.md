@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3595 · Updated: 07/12/2026, 09:13:57 (Asia/Kolkata)
+Run #3596 · Updated: 07/12/2026, 09:30:05 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,11 +16,25 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Bobby Petrino — 20/100
+
+**Event:** Bobby Petrino: arkansas state interview
+
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Bobby Petrino bobby petrino: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 6.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Age' Hits Series — 24/100
 
 **Event:** Age' Hits Series: ‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 6 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 6 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -34,13 +48,13 @@ Sources this run: trends(40)
 
 **Event:** Jeremy Renner's: Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Jeremy Renner's jeremy renner's: who is sonni pacheco? meet jeremy renner’s ex-wife who joined ‘selling sunset’ season 10 filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 3 videos in last 6h · TTS ≈ 2.6h · sources: news
 
 **Status:** RESEARCH
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Jeremy Renner: Hawkeye star Jeremy Renner insists he is not in Avengers: Doomsday, saying "The Avengers will probably lose" w
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,17 +72,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Lee Ho-jae — 28/100
+### Lee Ho-jae — 22/100
 
 **Event:** Lee Ho-jae: Veteran actor Lee Ho-jae dies at 85
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 28 (-8 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Lee Ho-jae story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** RESEARCH
 
@@ -76,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Ben Roethlisberger: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -84,33 +98,19 @@ Sources this run: trends(40)
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
-**Status:** BOOSTED
+**Status:** KEPT
 
 ### Patrick Mahomes — 16/100
 
 **Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Patrick Mahomes patrick mahomes: ‘we chose not to do it’: patrick mahomes was almost ben roethlisberger’s replacement story is actually a money story — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Chris Boswell — 17/100
-
-**Event:** Chris Boswell: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Chris Boswell chris boswell: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
