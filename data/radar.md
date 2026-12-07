@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3603 · Updated: 07/12/2026, 17:27:23 (Asia/Kolkata)
+Run #3604 · Updated: 07/12/2026, 17:50:22 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,23 +12,9 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (0)
 
 <details><summary>show</summary>
-
-### Mike Colter — 22/100
-
-**Event:** Mike Colter: Ella Stiller on her first big Cupertino episode and dad Ben’s online support: ‘Oh my gosh, does he love Mike C
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Mike Colter mike colter: cara delevingne and mike colter to present nominees in all categories for the 84th annual golden globes filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
 
 
 </details>
