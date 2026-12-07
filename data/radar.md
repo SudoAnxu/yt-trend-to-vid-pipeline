@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3597 · Updated: 07/12/2026, 09:55:39 (Asia/Kolkata)
+Run #3598 · Updated: 07/12/2026, 11:55:54 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,93 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### David Adelman — 24/100
+### Olivia Wilde's — 22/100
 
-**Event:** David Adelman: Admits Nuggets Stars Might Rest for Pistons Game
+**Event:** Olivia Wilde's: R-Rated 107-Minute Comedy Is Officially HBO Max's Biggest Streaming Hit
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The David Adelman story is a proxy fight about something bigger — the other side of the fight
+> The Olivia Wilde's situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
+
+**Status:** ARCHIVED
+
+### Josh Hart — 15/100
+
+**Event:** Josh Hart: Predicting Knicks' Starting Lineup vs. Bulls With Josh Hart Out
+
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Josh Hart josh hart: (calf) upgraded to probable wednesday filings actually say — line by line — the other side of the fight
+
+**Competition:** 8 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Shane Winnings — 29/100
+
+**Event:** Shane Winnings: ‘This Failure Is Mine Alone’—Former Promise Keepers CEO, TPUSA Contributor Shane Winnings Confesses to Adulter
+
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Shane Winnings shane winnings: ‘this failure is mine alone’—former promise keepers ceo, tpusa contributor shane winnings confesses to adulter story is actually a money story — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** RESEARCH
-
-### Aaron Gordon — 18/100
-
-**Event:** Aaron Gordon: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Aaron Gordon aaron gordon: news: not playing monday filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Russell Westbrook — 22/100
-
-**Event:** Russell Westbrook: DeMar DeRozan is making Nuggets regret passing on Russell Westbrook
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Russell Westbrook russell westbrook: demar derozan is making nuggets regret passing on russell westbrook filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Michael Pittman — 17/100
-
-**Event:** Michael Pittman: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Michael Pittman michael pittman: sunday night football: michael pittman, marvin harrison jr. both active for steelers-texans filings actually say — line by line — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Marvin Harrison — 20/100
-
-**Event:** Marvin Harrison: Where is Marvin Harrison Jr. headed? Inside the mystery surrounding Cardinals' unfinished trade
-
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Marvin Harrison marvin harrison: sunday night football: michael pittman, marvin harrison jr. both active for steelers-texans filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Josh Allen — 23/100
-
-**Event:** Josh Allen: injury
-
-**Why now:** 2 source lane(s): trends, news · momentum 26 (+15 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Josh Allen josh allen: ‘what happened to the game we love?’ ‘horrible’ — terrell owens, ex-nfl players rip controversial call benefit story is actually a money story — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
