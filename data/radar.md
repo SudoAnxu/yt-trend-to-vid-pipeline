@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3606 · Updated: 07/12/2026, 19:56:15 (Asia/Kolkata)
+Run #3607 · Updated: 07/12/2026, 21:32:29 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,47 +16,47 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Emily Blunt — 22/100
+### Gary Hall — 25/100
 
-**Event:** Emily Blunt: ‘Sicario 3‘: Emily Blunt, Benicio Del Toro, Josh Brolin to Star
+**Event:** Gary Hall: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Emily Blunt emily blunt: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 16 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Matt Damon — 16/100
-
-**Event:** Matt Damon: Casey Affleck on Matt Damon Rivalry, a Chris Nolan Phone Call and Being a Proud “Hollywood Outsider”
-
-**Why now:** 2 source lane(s): news, trends · momentum 2 (+2 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Matt Damon matt damon: does odysseus love prada? matt damon and emily blunt ‘fangirl’ over christopher nolan, steven spielberg, anne  filings actually say — line by line — the other side of the fight
+> The Gary Hall gary hall: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 3 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Chris Nolan — 22/100
+### Gavin Newsom — 18/100
 
-**Event:** Chris Nolan: Prince William Says He’s A Christopher Nolan & ‘The Celebrity Traitors’ Super Fan
+**Event:** Gavin Newsom: backs measure to kill the billionaire tax and ban future wealth taxes
 
-**Why now:** 2 source lane(s): news, trends · momentum 15 (+5 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Chris Nolan chris nolan: does odysseus love prada? matt damon and emily blunt ‘fangirl’ over christopher nolan, steven spielberg, anne  filings actually say — line by line — the other side of the fight
+> The Gavin Newsom gavin newsom: ‘this has been a disaster’: olympic legend rips gavin newsom after losing home in la fires story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
+
+### Ron Nagle — 21/100
+
+**Event:** Ron Nagle: , Whose Tiny Ceramics Had a Large Impact, Dies at 87
+
+**Why now:** 1 source lane(s): news · momentum 23 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ron Nagle ron nagle: , whose tiny ceramics had a large impact, dies at 87 filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
