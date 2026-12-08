@@ -1,0 +1,16 @@
+{
+  "runNo": 3664,
+  "at": "2026-12-08T20:58:12.957Z",
+  "rows": [
+    {
+      "event": "story-vincent-kompany",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

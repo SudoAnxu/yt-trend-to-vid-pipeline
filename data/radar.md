@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3663 · Updated: 09/12/2026, 02:15:33 (Asia/Kolkata)
+Run #3664 · Updated: 09/12/2026, 02:28:13 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,11 +12,11 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Vincent Kompany — 15/100
+### Vincent Kompany — 16/100
 
 **Event:** Vincent Kompany: trending now
 
@@ -29,20 +29,6 @@ Sources this run: trends(40)
 **Competition:** 20 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Sean Murray — 32/100
-
-**Event:** Sean Murray: ‘NCIS’ Star Sean Murray Admits He’s Considered Leaving the Show and Reveals Why He’s Stayed for 500 Episodes (
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 12 · risk 64 · external momentum 31 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Sean Murray story is a proxy fight about something bigger — the detail nobody has explained
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: trends, news
-
-**Status:** RESEARCH
 
 
 </details>
