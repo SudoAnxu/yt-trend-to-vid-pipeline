@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3669 · Updated: 09/12/2026, 04:00:43 (Asia/Kolkata)
+Run #3670 · Updated: 09/12/2026, 04:16:02 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,9 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
+
+### Tony Stewart — 18/100
+
+**Event:** Tony Stewart: says he would fire everyone at NASCAR (Video)
+
+**Why now:** 2 source lane(s): trends, news · momentum 13 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tony Stewart tony stewart: racing jegs partnership filings actually say — line by line — the other side of the fight
+
+**Competition:** 7 videos in last 6h · TTS ≈ 3h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### Will Stein — 14/100
 
@@ -30,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Will Replace — 24/100
+### Will Replace — 21/100
 
 **Event:** Will Replace: ‘My Spidey Senses Tell Me’ — Former NFL QB Predicts Hall-of-Fame Quarterback Will Replace Troy Aikman on ESPN’
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,59 +58,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Haaland Reveals Reason — 19/100
+### Isaac Yiadom — 16/100
 
-**Event:** Haaland Reveals Reason: ‘Honestly’—Erling Haaland Reveals Reason Behind Viral Preseason Haircut
+**Event:** Isaac Yiadom: trending now
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 64 · external momentum 18 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Haaland Reveals Reason haaland reveals reason: ‘honestly’—erling haaland reveals reason behind viral preseason haircut story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Luis Su — 14/100
-
-**Event:** Luis Su: árez y su mensaje ante la despedida de Lionel Messi
-
-**Why now:** 1 source lane(s): news · momentum 12 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-23 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Luis Su luis su: con luis suárez como goleador del torneo: así jugarán los colombianos la sexta fecha de la champions este mart filings actually say — line by line — the other side of the fight
+> What the Isaac Yiadom isaac yiadom: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Joe Mixon — 20/100
-
-**Event:** Joe Mixon: Seahawks GM describes Jadarian Price’s injury prognosis--and looks at Joe Mixon
-
-**Why now:** 2 source lane(s): news, trends · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Joe Mixon joe mixon: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Jose Mourinho — 14/100
-
-**Event:** Jose Mourinho: Finally Changes His Tune on Vinicius Junior With Brutal Warning
-
-**Why now:** 1 source lane(s): news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Jose Mourinho jose mourinho: addresses vinicius junior status with real madrid: "not everything is under my control" filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
