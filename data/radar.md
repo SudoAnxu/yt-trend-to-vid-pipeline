@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3626 · Updated: 08/12/2026, 08:49:02 (Asia/Kolkata)
+Run #3627 · Updated: 08/12/2026, 09:10:49 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,79 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Jesse Lee — 25/100
+### Kevin Hart — 16/100
 
-**Event:** Jesse Lee: ‘Sheriff Country’ Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS
+**Event:** Kevin Hart: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Jesse Lee situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** RESEARCH
-
-### Luke Grimes — 17/100
-
-**Event:** Luke Grimes: 'Marshals' Season 2 premiere ends in shocking death, star Luke Grimes explains | Exclusive
-
-**Why now:** 2 source lane(s): news, trends · momentum 2 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Luke Grimes luke grimes: 'marshals' kayce dutton (luke grimes) first kiss since monica's death filings actually say — line by line — the other side of the fight
+> The Kevin Hart kevin hart: dwayne “the rock” johnson reveals he's a "mama's boy" and shares the fun of embracing his feminine side in "ju story is actually a money story — the detail nobody has explained
 
-**Competition:** 12 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jason Kelce — 29/100
+### Jack Black — 22/100
 
-**Event:** Jason Kelce: trending now
+**Event:** Jack Black: Dwayne Johnson, Jack Black and Danny DeVito in Final ‘Jumanji’ Photos (Exclusive)
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+16 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 11 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jason Kelce story is a proxy fight about something bigger — the other side of the fight
+> The Jack Black jack black: dwayne “the rock” johnson reveals he's a "mama's boy" and shares the fun of embracing his feminine side in "ju story is actually a money story — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
+
+### Tyler Herro — 20/100
+
+**Event:** Tyler Herro: NBA Star Tyler Herro Slams Baby Mama Over Claim He Sent 'Inappropriate' Texts
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (+4 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Tyler Herro tyler herro: could tyler herro be the missing piece for the dallas mavericks? story is actually a money story — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Kate Beckinsale — 20/100
-
-**Event:** Kate Beckinsale: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Kate Beckinsale situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Ryan Phillippe's — 22/100
-
-**Event:** Ryan Phillippe's: THE PATIENT - - Ryan Phillippe's Stuck in Bed
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Ryan Phillippe's situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.7h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
