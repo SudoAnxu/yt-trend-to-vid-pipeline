@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3629 · Updated: 08/12/2026, 10:03:35 (Asia/Kolkata)
+Run #3630 · Updated: 08/12/2026, 10:13:31 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(39)
 
@@ -12,49 +12,63 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Roger Denny — 30/100
+### Joe Brady's — 19/100
 
-**Event:** Roger Denny: Oklahoma AD Roger Denny Bowl Presser: Citrus Bowl, NIL Contracts, Schedules, Porter Moser & More
+**Event:** Joe Brady's: NFL Week 13 Sunday aftermath: Analyzing Joe Brady's 4th-down decision; Shedeur Sanders wows
 
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 6 · risk 64 · external momentum 33 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Roger Denny story is a proxy fight about something bigger — the number behind the headline
+> The Joe Brady's story is a proxy fight about something bigger — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
-### Jennifer Garner — 21/100
+### Larry David — 17/100
 
-**Event:** Jennifer Garner: Ben Affleck Explains Shared Custody Arrangement With Ex-Wife Jennifer Garner Over Their 3 Kids
+**Event:** Larry David: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 2 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jennifer Garner jennifer garner: opens up about paparazzi frenzy and the challenges of sudden fame that came with ‘alias’ story is actually a money story — the part that was not supposed to be public
+> What the Larry David larry david: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 13 videos in last 6h · TTS ≈ 8h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Sam Darnold — 15/100
+### Larry David's — 24/100
 
-**Event:** Sam Darnold: seahawks sam darnold
+**Event:** Larry David's: Larry David’s daughter expects dad won’t be thrilled that she posed for Playboy
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Sam Darnold sam darnold: who’s the backup? seahawks coach details qb situation behind sam darnold story is actually a money story — the other side of the fight
+> What the Larry David's larry david's: larry david’s daughter expects dad won’t be thrilled that she posed for playboy filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** RESEARCH
+
+### Aaron Rodgers' — 15/100
+
+**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
+
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Aaron Rodgers' story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
 
 **Status:** ARCHIVED
 
