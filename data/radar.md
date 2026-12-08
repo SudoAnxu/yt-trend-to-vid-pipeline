@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3652 · Updated: 08/12/2026, 19:16:44 (Asia/Kolkata)
+Run #3653 · Updated: 08/12/2026, 20:19:11 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Alan Ritchson — 18/100
+### Tom Blyth — 23/100
 
-**Event:** Alan Ritchson: Keanu Reeves to Star in Netflix Action Movie ‘Maelstrom’ After Alan Ritchson Drops Out
+**Event:** Tom Blyth: trending now
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Alan Ritchson alan ritchson: reveals how arnold schwarzenegger proves an old mantra of heroes wrong filings actually say — line by line — the other side of the fight
+> What the Tom Blyth tom blyth: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Alan Ritchson's — 15/100
+### Paul Newman — 25/100
 
-**Event:** Alan Ritchson's: Alan Ritchson’s ‘Motor City’ Just Hit a Major Streaming Milestone a Month After Its VOD Debut
+**Event:** Paul Newman: 12 Family Photos of Paul Newman with His Wife, Joanne Woodward, and 6 Kids
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Alan Ritchson's alan ritchson's: alan ritchson’s ‘reacher’ replacement is officially hulu’s action masterclass filings actually say — line by line — the other side of the fight
+> What the Paul Newman paul newman: 12 family photos of paul newman with his wife, joanne woodward, and 6 kids filings actually say — line by line — the other side of the fight
 
-**Competition:** 18 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 13 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Kate Middleton — 19/100
+
+**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
+
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+3 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kate Middleton kate middleton: steps out for rare late night appearance at remembrance garden days after emotional revelations story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Anthony Ippolito — 18/100
+### Jon Ossoff — 13/100
 
-**Event:** Anthony Ippolito: I Play Rocky review – Anthony Ippolito adds knockout sweetness to the story of Stallone’s Hollywood triumph
+**Event:** Jon Ossoff: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 14 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Anthony Ippolito anthony ippolito: receives first golden globe nomination for ‘i play rocky’ 50 years after sylvester stallone was nominated for  filings actually say — line by line — the other side of the fight
+> What the Jon Ossoff jon ossoff: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 13 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
