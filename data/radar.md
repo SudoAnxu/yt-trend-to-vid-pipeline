@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3632 · Updated: 08/12/2026, 11:06:05 (Asia/Kolkata)
+Run #3633 · Updated: 08/12/2026, 11:15:12 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,15 +12,71 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Jon Stewart — 29/100
+### Jimmy Kimmel — 18/100
+
+**Event:** Jimmy Kimmel: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+7 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Jimmy Kimmel jimmy kimmel: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Matt Damon — 19/100
+
+**Event:** Matt Damon: Casey Affleck on Matt Damon Rivalry, a Chris Nolan Phone Call and Being a Proud “Hollywood Outsider”
+
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+10 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Matt Damon matt damon: does odysseus love prada? matt damon and emily blunt ‘fangirl’ over christopher nolan, steven spielberg, anne  filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Emily Blunt — 22/100
+
+**Event:** Emily Blunt: ‘Sicario 3‘: Emily Blunt, Benicio Del Toro, Josh Brolin to Star
+
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+8 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Emily Blunt emily blunt: does odysseus love prada? matt damon and emily blunt ‘fangirl’ over christopher nolan, steven spielberg, anne  filings actually say — line by line — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Chris Nolan — 22/100
+
+**Event:** Chris Nolan: Prince William Says He’s A Christopher Nolan & ‘The Celebrity Traitors’ Super Fan
+
+**Why now:** 2 source lane(s): news, trends · momentum 15 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Chris Nolan chris nolan: does odysseus love prada? matt damon and emily blunt ‘fangirl’ over christopher nolan, steven spielberg, anne  filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Jon Stewart — 28/100
 
 **Event:** Jon Stewart: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 27 (+17 vs prev run) · spice 18 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-4 vs prev run) · spice 18 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,47 +86,33 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Dylan Sprouse — 26/100
+### Dylan Sprouse — 21/100
 
 **Event:** Dylan Sprouse: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Dylan Sprouse dylan sprouse: ‘i’m not your guy’: dylan sprouse slams bizarre messages after incest revelation filings actually say — line by line — the other side of the fight
+> The Dylan Sprouse dylan sprouse: breaks down the ‘weirdest fallout’ from incest headlines: ‘i’m not your guy’ story is actually a money story — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+**Competition:** 8 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Ryan Reynolds' — 16/100
+### Leo Horoscope — 19/100
 
-**Event:** Ryan Reynolds': 106-Minute Sci-Fi Action Film Is Officially One of the Biggest Streaming Hits in History
+**Event:** Leo Horoscope: for December 8, 2026
 
-**Why now:** 1 source lane(s): news · momentum 22 (-2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Ryan Reynolds' ryan reynolds': blake lively and ryan reynolds’ anti-minimalist pendants are a lesson in using sculptural glass to warm a dini filings actually say — line by line — the other side of the fight
+> What the Leo Horoscope leo horoscope: for december 8, 2026 filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
-
-### Ryan Reynolds — 20/100
-
-**Event:** Ryan Reynolds: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ryan Reynolds ryan reynolds: signs with power publicist kelly bush novak, joining blake lively filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
