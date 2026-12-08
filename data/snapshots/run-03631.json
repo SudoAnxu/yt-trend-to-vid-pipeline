@@ -1,0 +1,44 @@
+{
+  "runNo": 3631,
+  "at": "2026-12-08T05:18:55.538Z",
+  "rows": [
+    {
+      "event": "story-dylan-sprouse",
+      "alert": "ARCHIVE",
+      "opportunity": 29,
+      "momentum": 24,
+      "window": "closed"
+    },
+    {
+      "event": "story-ryan-reynolds-",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 24,
+      "window": "closed"
+    },
+    {
+      "event": "story-ryan-reynolds",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-larry-david",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 3,
+      "window": "closed"
+    },
+    {
+      "event": "story-larry-david-s",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
