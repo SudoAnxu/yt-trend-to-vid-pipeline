@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3650 · Updated: 08/12/2026, 18:10:59 (Asia/Kolkata)
+Run #3651 · Updated: 08/12/2026, 19:06:11 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,77 +12,63 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Aaron Rodgers' — 15/100
+### Alan Ritchson's — 14/100
 
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
+**Event:** Alan Ritchson's: Alan Ritchson’s ‘Motor City’ Just Hit a Major Streaming Milestone a Month After Its VOD Debut
 
-**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Aaron Rodgers' story is a proxy fight about something bigger — the other side of the fight
+> What the Alan Ritchson's alan ritchson's: alan ritchson’s ‘reacher’ replacement is officially hulu’s action masterclass filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
+**Competition:** 18 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
-### Sam Altman — 18/100
+### Alan Ritchson — 18/100
 
-**Event:** Sam Altman: to Decoded: ‘The world should accept some bad things happening’ for the benefits of AI
+**Event:** Alan Ritchson: Keanu Reeves to Star in Netflix Action Movie ‘Maelstrom’ After Alan Ritchson Drops Out
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-3 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Sam Altman sam altman: openai ceo sam altman says humanity ‘on the eve of the singularity’ story is actually a money story — the other side of the fight
+> What the Alan Ritchson alan ritchson: makes the case as hollywood’s next arnold schwarzenegger after reacher and comedy filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
-### Stanley Tucci — 18/100
+### Anthony Ippolito — 18/100
 
-**Event:** Stanley Tucci: The 2009 co-star Stanley Tucci wanted to work with forever: “We would be so happy”
+**Event:** Anthony Ippolito: I Play Rocky review – Anthony Ippolito adds knockout sweetness to the story of Stallone’s Hollywood triumph
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-10 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 15 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Stanley Tucci stanley tucci: ‘mobland’ adds stanley tucci as series regular, confirms season 3 returning cast filings actually say — line by line — the other side of the fight
+> What the Anthony Ippolito anthony ippolito: receives first golden globe nomination for ‘i play rocky’ 50 years after sylvester stallone was nominated for  filings actually say — line by line — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Tom Hardy's — 19/100
+### Will Nvidia — 19/100
 
-**Event:** Tom Hardy's: MobLand Season 3 Officially Confirms Tom Hardy’s Best Rival With New Update
+**Event:** Will Nvidia: Where Will Nvidia Stock Be in 5 Years?
 
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Tom Hardy's tom hardy's: tom hardy’s ‘mobland’ officially casts ‘hunger games’ star as the series’ biggest villain yet story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** KEPT
-
-### Ian Somerhalder — 27/100
-
-**Event:** Ian Somerhalder: Responds to Nina Dobrev Question at Salvatore Con, Fans React
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Ian Somerhalder situation is weirder than the clips suggest — the other side of the fight
+> What the Will Nvidia will nvidia: where will nvidia stock be in 5 years? filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
