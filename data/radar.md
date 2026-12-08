@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3622 · Updated: 08/12/2026, 06:27:16 (Asia/Kolkata)
+Run #3623 · Updated: 08/12/2026, 07:55:43 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,91 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Will Come — 19/100
+### Robert Downey — 19/100
 
-**Event:** Will Come: GLP-1 Drugs Will Come With Warnings About Blindness Risk
+**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Will Come will come: tyrese haliburton ramp up will come as pacers play busy, odd schedule filings actually say — line by line — the other side of the fight
+> What the Robert Downey robert downey: ‘avengers: doomsday’ london premiere: see pics of florence pugh, robert downey jr. and more on the red carpet filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Mike Macdonald — 19/100
+
+**Event:** Mike Macdonald: Zach Charbonnet Ruled Out & Other Seahawks Injury Updates From Mike Macdonald
+
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mike Macdonald mike macdonald: seahawks coach mike macdonald clears up cooper kupp’s status before cowboys game filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Stephen Curry — 18/100
+### Sam Darnold — 15/100
 
-**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
+**Event:** Sam Darnold: seahawks sam darnold
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Stephen Curry stephen curry: (oblique) available monday vs. pels story is actually a money story — the other side of the fight
+> The Sam Darnold sam darnold: who’s the backup? seahawks coach details qb situation behind sam darnold story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Liam Coen — 20/100
+### Brandon Miller — 26/100
 
-**Event:** Liam Coen: caleb williams liam coen postgame response
+**Event:** Brandon Miller: NBA rumors, news roundup: Brandon Miller a $200 million man? No Anthony Black extension.
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Liam Coen liam coen: caleb williams liam coen postgame response filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Bobby Portis — 26/100
-
-**Event:** Bobby Portis: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · external momentum 31 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+17 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Bobby Portis story is a proxy fight about something bigger — the other side of the fight
+> What the Brandon Miller brandon miller: fires back at hornets fan over $209m contract filings actually say — line by line — the number behind the headline
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Aaron Rodgers' — 14/100
-
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
-
-**Why now:** 2 source lane(s): news, trends · momentum 6 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Aaron Rodgers' aaron rodgers': cowboys reveal 5 roster moves: aaron rodgers pal up, wild ownership admission down filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 10 videos in last 6h · TTS ≈ 3.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Will Stein — 16/100
+### Joey Porter — 20/100
 
-**Event:** Will Stein: kentucky wildcats football
+**Event:** Joey Porter: Steelers' Joey Porter Jr. is inactive vs Bengals as trade rumors swirl
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-23 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Will Stein will stein: trending now filings actually say — line by line — the other side of the fight
+> The Joey Porter story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
