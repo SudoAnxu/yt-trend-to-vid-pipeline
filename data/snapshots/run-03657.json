@@ -1,0 +1,23 @@
+{
+  "runNo": 3657,
+  "at": "2026-12-08T17:03:57.160Z",
+  "rows": [
+    {
+      "event": "story-fox-news-host",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 17,
+      "window": "closed"
+    },
+    {
+      "event": "story-andrew-van",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 32,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
