@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3624 · Updated: 08/12/2026, 08:15:42 (Asia/Kolkata)
+Run #3625 · Updated: 08/12/2026, 08:38:17 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
+
+### Jim Mora — 24/100
+
+**Event:** Jim Mora: Did Jim Mora, CSU make an in-game change at defensive coordinator?
+
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-8 vs prev run) · spice 18 · risk 86 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jim Mora jim mora: keeler: jim mora lawsuit makes csu rams football job look radioactive. tony frank explains why he blew it up. filings actually say — line by line — what happens next
+
+**Competition:** 4 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
 
 ### Joe Burrow — 14/100
 
 **Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,89 +44,47 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Dennis Schr — 22/100
+### Aaron Rodgers' — 18/100
 
-**Event:** Dennis Schr: "Finally back": Dennis Schröder set for Charlotte Hornets comeback
+**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 16 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Dennis Schr dennis schr: "finally back": dennis schröder set for charlotte hornets comeback filings actually say — line by line — the other side of the fight
+> The Aaron Rodgers' situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Mike Tomlin — 14/100
+
+**Event:** Mike Tomlin: Shows Off Minecraft City in New Video After Former Steelers HC's Viral Comments
+
+**Why now:** 2 source lane(s): trends, news · momentum 3 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Mike Tomlin situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Luke Evangelista — 25/100
+
+**Event:** Luke Evangelista: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Luke Evangelista luke evangelista: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
-
-### Brian Fleury — 28/100
-
-**Event:** Brian Fleury: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · external momentum 36 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Brian Fleury filing that will matter in six months — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 16h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Jerry Jones — 15/100
-
-**Event:** Jerry Jones: won't give George Pickens the contract he wants, and his future may lie outside the Cowboys
-
-**Why now:** 2 source lane(s): news, trends · momentum 7 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Jerry Jones jerry jones: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Joe Buck — 21/100
-
-**Event:** Joe Buck: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 12 · risk 64 · forecast window elapsed (TTS 8.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Joe Buck joe buck: got a $100 million-plus deal. troy aikman now faces a workplace dilemma many americans know well story is actually a money story — the number behind the headline
-
-**Competition:** 23 videos in last 6h · TTS ≈ 8.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Alex Pretti — 20/100
-
-**Event:** Alex Pretti: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Alex Pretti alex pretti: ice agent pretended to be outraged over killing of alex pretti to join activist group, audio reveals filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Glenn Schumann — 17/100
-
-**Event:** Glenn Schumann: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Glenn Schumann glenn schumann: what glenn schumann is saying about his new fsu hires filings actually say — line by line — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
