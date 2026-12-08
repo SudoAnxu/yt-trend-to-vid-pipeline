@@ -1,0 +1,44 @@
+{
+  "runNo": 3626,
+  "at": "2026-12-08T03:19:01.572Z",
+  "rows": [
+    {
+      "event": "story-jesse-lee",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-luke-grimes",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 2,
+      "window": "closed"
+    },
+    {
+      "event": "story-jason-kelce",
+      "alert": "ARCHIVE",
+      "opportunity": 29,
+      "momentum": 28,
+      "window": "closed"
+    },
+    {
+      "event": "story-kate-beckinsale",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 25,
+      "window": "closed"
+    },
+    {
+      "event": "story-ryan-phillippe-s",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

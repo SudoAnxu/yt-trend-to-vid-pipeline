@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3625 · Updated: 08/12/2026, 08:38:17 (Asia/Kolkata)
+Run #3626 · Updated: 08/12/2026, 08:49:02 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,73 +16,73 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Jim Mora — 24/100
+### Jesse Lee — 25/100
 
-**Event:** Jim Mora: Did Jim Mora, CSU make an in-game change at defensive coordinator?
+**Event:** Jesse Lee: ‘Sheriff Country’ Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-8 vs prev run) · spice 18 · risk 86 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Jim Mora jim mora: keeler: jim mora lawsuit makes csu rams football job look radioactive. tony frank explains why he blew it up. filings actually say — line by line — what happens next
+> The Jesse Lee situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
+
+**Status:** RESEARCH
+
+### Luke Grimes — 17/100
+
+**Event:** Luke Grimes: 'Marshals' Season 2 premiere ends in shocking death, star Luke Grimes explains | Exclusive
+
+**Why now:** 2 source lane(s): news, trends · momentum 2 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Luke Grimes luke grimes: 'marshals' kayce dutton (luke grimes) first kiss since monica's death filings actually say — line by line — the other side of the fight
+
+**Competition:** 12 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Joe Burrow — 14/100
+### Jason Kelce — 29/100
 
-**Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
+**Event:** Jason Kelce: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 28 (+16 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Joe Burrow joe burrow: little steven just realized bengals’ joe burrow and macaulay culkin look alike filings actually say — line by line — the other side of the fight
+> The Jason Kelce story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Aaron Rodgers' — 18/100
+### Kate Beckinsale — 20/100
 
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
+**Event:** Kate Beckinsale: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Aaron Rodgers' situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Mike Tomlin — 14/100
-
-**Event:** Mike Tomlin: Shows Off Minecraft City in New Video After Former Steelers HC's Viral Comments
-
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Mike Tomlin situation is weirder than the clips suggest — the other side of the fight
+> The Kate Beckinsale situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.4h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Luke Evangelista — 25/100
+### Ryan Phillippe's — 22/100
 
-**Event:** Luke Evangelista: trending now
+**Event:** Ryan Phillippe's: THE PATIENT - - Ryan Phillippe's Stuck in Bed
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Luke Evangelista luke evangelista: trending now filings actually say — line by line — the other side of the fight
+> The Ryan Phillippe's situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.7h · sources: news
 
 **Status:** RESEARCH
 
