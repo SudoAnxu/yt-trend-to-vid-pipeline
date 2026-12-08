@@ -1,0 +1,16 @@
+{
+  "runNo": 3659,
+  "at": "2026-12-08T18:56:01.350Z",
+  "rows": [
+    {
+      "event": "story-amy-coney",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 12,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
