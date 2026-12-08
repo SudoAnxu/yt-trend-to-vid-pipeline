@@ -1,0 +1,16 @@
+{
+  "runNo": 3672,
+  "at": "2026-12-08T23:54:01.314Z",
+  "rows": [
+    {
+      "event": "story-jim-toth",
+      "alert": "ARCHIVE",
+      "opportunity": 27,
+      "momentum": 33,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

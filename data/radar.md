@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3671 · Updated: 09/12/2026, 05:11:51 (Asia/Kolkata)
+Run #3672 · Updated: 09/12/2026, 05:24:01 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,19 +16,19 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Kate Middleton — 22/100
+### Jim Toth — 27/100
 
-**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
+**Event:** Jim Toth: Reese Witherspoon Reveals Where She Stands With Ex Jim Toth 3 Years After Divorce
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+2 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Kate Middleton kate middleton: tell me about kate middleton's new haircut and surprise hospital visit in london story is actually a money story — the part that was not supposed to be public
+> What the Jim Toth jim toth: reese witherspoon reveals where she stands with ex jim toth 3 years after divorce filings actually say — line by line — what happens next
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
