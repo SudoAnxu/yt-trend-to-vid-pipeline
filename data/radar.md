@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3662 · Updated: 09/12/2026, 01:34:59 (Asia/Kolkata)
+Run #3663 · Updated: 09/12/2026, 02:15:33 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(37)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,51 +12,37 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Walter Camp — 26/100
+### Vincent Kompany — 15/100
 
-**Event:** Walter Camp: award
+**Event:** Vincent Kompany: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Walter Camp walter camp: award story is actually a money story — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Colin Simmons — 14/100
-
-**Event:** Colin Simmons: gets penalty for 'simulating using restroom' vs Tennessee football
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Colin Simmons colin simmons: longhorns daily news: texas’ colin simmons named among finalist for the walter camp player of the year finalis story is actually a money story — the other side of the fight
+> What the Vincent Kompany vincent kompany: gives injury update ahead of slavia prague filings actually say — line by line — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 8.4h · sources: trends, news
+**Competition:** 20 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Dylan Rourke — 23/100
+### Sean Murray — 32/100
 
-**Event:** Dylan Rourke: Meet Dylan Rourke and Manni L. Perez aka Jason and Lucia in Grand Theft Auto VI
+**Event:** Sean Murray: ‘NCIS’ Star Sean Murray Admits He’s Considered Leaving the Show and Reveals Why He’s Stayed for 500 Episodes (
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-3 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 12 · risk 64 · external momentum 31 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Dylan Rourke story is a proxy fight about something bigger — the other side of the fight
+> The Sean Murray story is a proxy fight about something bigger — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: trends, news
 
-**Status:** KEPT
+**Status:** RESEARCH
 
 
 </details>
