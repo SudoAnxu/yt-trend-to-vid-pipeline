@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3670 · Updated: 09/12/2026, 04:16:02 (Asia/Kolkata)
+Run #3671 · Updated: 09/12/2026, 05:11:51 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,21 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Tony Stewart — 18/100
+### Kate Middleton — 22/100
 
-**Event:** Tony Stewart: says he would fire everyone at NASCAR (Video)
+**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Tony Stewart tony stewart: racing jegs partnership filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Stein — 14/100
-
-**Event:** Will Stein: kentucky wildcats football
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 21 (+2 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Will Stein will stein: trending now filings actually say — line by line — the other side of the fight
+> The Kate Middleton kate middleton: tell me about kate middleton's new haircut and surprise hospital visit in london story is actually a money story — the part that was not supposed to be public
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Replace — 21/100
-
-**Event:** Will Replace: ‘My Spidey Senses Tell Me’ — Former NFL QB Predicts Hall-of-Fame Quarterback Will Replace Troy Aikman on ESPN’
-
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Will Replace will replace: michigan coaching rumors: who will replace kyle whittingham? filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Isaac Yiadom — 16/100
-
-**Event:** Isaac Yiadom: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-23 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Isaac Yiadom isaac yiadom: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
