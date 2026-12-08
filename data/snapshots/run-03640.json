@@ -1,0 +1,16 @@
+{
+  "runNo": 3640,
+  "at": "2026-12-08T07:03:27.537Z",
+  "rows": [
+    {
+      "event": "story-ron-perlman",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 26,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
