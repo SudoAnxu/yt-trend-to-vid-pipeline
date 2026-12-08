@@ -1,0 +1,16 @@
+{
+  "runNo": 3661,
+  "at": "2026-12-08T19:40:54.383Z",
+  "rows": [
+    {
+      "event": "story-dylan-rourke",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 23,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
