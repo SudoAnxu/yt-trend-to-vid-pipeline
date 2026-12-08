@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3637 · Updated: 08/12/2026, 11:59:28 (Asia/Kolkata)
+Run #3638 · Updated: 08/12/2026, 12:11:51 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(38)
 
@@ -20,7 +20,7 @@ Sources this run: trends(38)
 
 **Event:** Sam Altman: to Decoded: ‘The world should accept some bad things happening’ for the benefits of AI
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-6 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(38)
 
 **Event:** Matt Damon: Casey Affleck on Matt Damon Rivalry, a Chris Nolan Phone Call and Being a Proud “Hollywood Outsider”
 
-**Why now:** 2 source lane(s): news, trends · momentum 17 (+3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 16 (-1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -48,7 +48,7 @@ Sources this run: trends(38)
 
 **Event:** Emily Blunt: ‘Sicario 3‘: Emily Blunt, Benicio Del Toro, Josh Brolin to Star
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,11 +58,11 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Chris Nolan — 17/100
+### Chris Nolan — 18/100
 
 **Event:** Chris Nolan: Prince William Says He’s A Christopher Nolan & ‘The Celebrity Traitors’ Super Fan
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -76,7 +76,7 @@ Sources this run: trends(38)
 
 **Event:** Jimmy Kimmel: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -90,7 +90,7 @@ Sources this run: trends(38)
 
 **Event:** Rob Nelson: Why did Rockstar Games make empathy a key mechanic in GTA 6? "Because it's fun" says head of development Rob N
 
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -100,17 +100,17 @@ Sources this run: trends(38)
 
 **Status:** KEPT
 
-### Jon Stewart — 14/100
+### Jon Stewart — 28/100
 
 **Event:** Jon Stewart: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 2 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+19 vs prev run) · spice 18 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jon Stewart jon stewart: trending now filings actually say — line by line — the other side of the fight
+> The Jon Stewart jon stewart: slams jensen huang’s return to nvidia: ‘has the fate of so many ever rested on the dicks of so few?’ story is actually a money story — the other side of the fight
 
-**Competition:** 14 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 15 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
