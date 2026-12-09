@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3683 · Updated: 09/12/2026, 09:24:18 (Asia/Kolkata)
+Run #3684 · Updated: 09/12/2026, 09:27:47 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,11 +16,11 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Dylan Harper — 27/100
+### Dylan Harper — 26/100
 
 **Event:** Dylan Harper: NBA All-Breakout Team, starring Cooper Flagg, Dylan Harper and … Leonard Miller?
 
-**Why now:** 2 source lane(s): news, trends · momentum 28 (+13 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 24 (-4 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Simon Edvinsson: Red Wings GM 'didn't expect' Simon Edvinsson to return to Sweden
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-6 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-1 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -48,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Alex Ovechkin: Washington Capitals star Alex Ovechkin announces this will be his last NHL season
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+4 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 2.8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 2.8h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,13 +62,13 @@ Sources this run: trends(40)
 
 **Event:** Tobias Harris: (calf) out Tuesday vs. Oklahoma City
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-8 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Tobias Harris story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 7h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -76,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Diego Prediction: Texas Southern vs UC San Diego Prediction, Odds & Best Bets Today – NCAAB, Nov. 16
 
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
