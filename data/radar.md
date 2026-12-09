@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3709 · Updated: 10/12/2026, 04:10:35 (Asia/Kolkata)
+Run #3710 · Updated: 10/12/2026, 04:39:02 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,33 +16,33 @@ Sources this run: trends(38)
 
 <details><summary>show</summary>
 
-### Billy Ray — 11/100
+### Dylan Larkin — 17/100
 
-**Event:** Billy Ray: Cyrus Fuels Engagement Rumors After Elizabeth Hurley Flashes Diamond Ring
+**Event:** Dylan Larkin: to debut for Red Wings despite demanding trade
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Billy Ray billy ray: cyrus praises girlfriend elizabeth hurley’s son damian after he makes appearance at london fundraising event story is actually a money story — the other side of the fight
-
-**Competition:** 22 videos in last 6h · TTS ≈ 5.1h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Ray Cyrus — 11/100
-
-**Event:** Ray Cyrus: Billy Ray Cyrus Fuels Engagement Rumors After Elizabeth Hurley Flashes Diamond Ring
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Ray Cyrus ray cyrus: billy ray cyrus praises girlfriend elizabeth hurley’s son damian after he makes appearance at london fundraisi story is actually a money story — the other side of the fight
+> What the Dylan Larkin dylan larkin: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
+
+### Jesse Lee — 22/100
+
+**Event:** Jesse Lee: ‘Sheriff Country’ Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jesse Lee situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
