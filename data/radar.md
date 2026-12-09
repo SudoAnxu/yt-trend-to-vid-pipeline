@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3700 · Updated: 09/12/2026, 21:11:52 (Asia/Kolkata)
+Run #3701 · Updated: 09/12/2026, 22:44:15 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,19 +16,19 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Michael Bishop — 20/100
+### David Montgomery — 21/100
 
-**Event:** Michael Bishop: , brother of comedian Des Bishop, killed by train in New York
+**Event:** David Montgomery: Will David Montgomery bets be refunded after injury during Texans vs. Titans NFL Week 5?
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Michael Bishop michael bishop: , brother of comedian des bishop, killed by train in new york story is actually a money story — the other side of the fight
+> What the David Montgomery david montgomery: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: news
+**Competition:** 4 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
