@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3680 · Updated: 09/12/2026, 07:56:00 (Asia/Kolkata)
+Run #3681 · Updated: 09/12/2026, 08:21:07 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,75 +12,117 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Chris Rock — 20/100
+### Colin Farrell's — 19/100
 
-**Event:** Chris Rock: Rob Lowe explains why he was ‘the only person happy’ when Will Smith slapped Chris Rock at the Oscars
+**Event:** Colin Farrell's: Colin Farrell’s Forgotten A24 Sci-Fi Gem Officially Sets Free Streaming Release
 
-**Why now:** 2 source lane(s): news, trends · momentum 23 (+17 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Chris Rock chris rock: trending now story is actually a money story — the other side of the fight
+> What the Colin Farrell's colin farrell's: colin farrell’s ‘miami vice’ officially emerges as the perfect ‘gta vi’ replacement filings actually say — line by line — the other side of the fight
 
-**Competition:** 21 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Connor Mcdavid — 17/100
+
+**Event:** Connor Mcdavid: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Connor Mcdavid connor mcdavid: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** ARCHIVED
 
-### Aaron Sorkin — 23/100
+### Ryan Fitzpatrick — 18/100
 
-**Event:** Aaron Sorkin: Officially Confirms ‘The Social Reckoning’ Was Changed Over Legal Concerns
+**Event:** Ryan Fitzpatrick: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 7 (-20 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Aaron Sorkin aaron sorkin: , chris rock, rashida jones and more talk writing for genders not their own, and starting out: “when you’re yo story is actually a money story — the other side of the fight
+> What the Ryan Fitzpatrick ryan fitzpatrick: , vince wilfork take on buffalo classics and a 36-inch pizza in discovery channel’s ‘men v. food’ filings actually say — line by line — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 8h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Paul George — 17/100
+### Scott Caan — 23/100
 
-**Event:** Paul George: trending now
+**Event:** Scott Caan: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+5 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Paul George paul george: trending now filings actually say — line by line — the other side of the fight
+> The Scott Caan scott caan: has looked forward to making a movie like ‘cliff booth’ his whole life — but clarifies fincher’s ai claim story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jason Statham — 20/100
+### David Fincher's — 23/100
 
-**Event:** Jason Statham: scott eastwood action movie
+**Event:** David Fincher's: ‘The Further Mis-Adventures of Cliff Booth’ Review: David Fincher’s Breezy Tarantino Spinoff Is a Disappointin
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+2 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jason Statham situation is weirder than the clips suggest — the other side of the fight
+> What the David Fincher's david fincher's: quentin tarantino calls out david fincher’s ‘giant piece of inauthenticity’ in the further mis-adventures of c filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Jason Statham's — 16/100
+### David Fincher — 20/100
 
-**Event:** Jason Statham's: 107-Minute "John Wick Meets Man on Fire" Action Thriller Is Being Pulled From Streaming
+**Event:** David Fincher: Aaron Sorkin Was His Own ‘Second Choice’ to Direct ‘The Social Reckoning’ — David Fincher Was His First
 
-**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 11 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jason Statham's jason statham's: jason statham’s ‘home alone’ meets ‘die hard’ thriller officially sets prime video release date filings actually say — line by line — the other side of the fight
+> The David Fincher david fincher: ‘why are people’s bowels in an uproar?’ david fincher defends using ai in the further mis-adventures of cliff  story is actually a money story — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: news
+
+**Status:** ARCHIVED
+
+### Harry Potter — 14/100
+
+**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
+
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Harry Potter harry potter: tv series story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Christopher Columbus — 17/100
+
+**Event:** Christopher Columbus: Emma Watson honors director Chris Columbus at Walk of Fame ceremony
+
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Christopher Columbus christopher columbus: 'harry potter' chiefs respond to chris columbus concern about hbo show filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
 
