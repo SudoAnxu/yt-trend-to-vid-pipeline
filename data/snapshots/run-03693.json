@@ -1,0 +1,23 @@
+{
+  "runNo": 3693,
+  "at": "2026-12-09T07:49:00.610Z",
+  "rows": [
+    {
+      "event": "story-floyd-mayweather",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 2,
+      "window": "closed"
+    },
+    {
+      "event": "story-floyd-mayweather-s",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
