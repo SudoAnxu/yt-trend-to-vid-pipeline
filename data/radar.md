@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3688 · Updated: 09/12/2026, 10:59:08 (Asia/Kolkata)
+Run #3689 · Updated: 09/12/2026, 11:30:08 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,43 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Jake Dickert — 20/100
+### Anthony Joshua — 27/100
 
-**Event:** Jake Dickert: FSU head coach candidate Jake Dickert discussing contract extension
+**Event:** Anthony Joshua: Lennox Lewis has made his Tyson Fury vs Anthony Joshua prediction: "He's leading the way"
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jake Dickert jake dickert: michigan, wake forest coach jake dickert have had initial meeting about job: source filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Stein — 16/100
-
-**Event:** Will Stein: kentucky wildcats football
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+2 vs prev run) · spice 15 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Will Stein will stein: kentucky’s will stein says he is staying in lexington filings actually say — line by line — the other side of the fight
+> The Anthony Joshua story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Don Toliver — 13/100
+### Don Toliver — 14/100
 
 **Event:** Don Toliver: Cardi B, Travis Scott, Don Toliver & More to Perform at ‘Grand Theft Auto VI’ Festival
 
-**Why now:** 2 source lane(s): news, trends · momentum 9 (+4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -62,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Bruce Springsteen: to miss 'Jimmy Kimmel' appearance with Tom Morello
 
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -76,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Victor Wembanyama: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-19 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 4 (+1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
