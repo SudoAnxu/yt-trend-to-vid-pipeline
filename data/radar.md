@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3710 · Updated: 10/12/2026, 04:39:02 (Asia/Kolkata)
+Run #3711 · Updated: 10/12/2026, 05:08:54 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,11 +16,25 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Jake Dickert — 16/100
+
+**Event:** Jake Dickert: FSU head coach candidate Jake Dickert discussing contract extension
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Jake Dickert filing that will matter in six months — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 12.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Dylan Larkin — 17/100
 
 **Event:** Dylan Larkin: to debut for Red Wings despite demanding trade
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -29,20 +43,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
-
-### Jesse Lee — 22/100
-
-**Event:** Jesse Lee: ‘Sheriff Country’ Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jesse Lee situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
