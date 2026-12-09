@@ -1,0 +1,16 @@
+{
+  "runNo": 3702,
+  "at": "2026-12-09T17:30:01.045Z",
+  "rows": [
+    {
+      "event": "story-david-montgomery",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
