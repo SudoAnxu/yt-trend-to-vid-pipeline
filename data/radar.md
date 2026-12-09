@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3672 · Updated: 09/12/2026, 05:24:01 (Asia/Kolkata)
+Run #3673 · Updated: 09/12/2026, 05:46:55 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,17 +16,17 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Jim Toth — 27/100
+### Hugh Grant — 17/100
 
-**Event:** Jim Toth: Reese Witherspoon Reveals Where She Stands With Ex Jim Toth 3 Years After Divorce
+**Event:** Hugh Grant: nicole kidman, hugh grant series
 
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Jim Toth jim toth: reese witherspoon reveals where she stands with ex jim toth 3 years after divorce filings actually say — line by line — what happens next
+> What the Hugh Grant hugh grant: nicole kidman, hugh grant series filings actually say — line by line — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** RESEARCH
 

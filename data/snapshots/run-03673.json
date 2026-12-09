@@ -1,0 +1,16 @@
+{
+  "runNo": 3673,
+  "at": "2026-12-09T00:16:55.081Z",
+  "rows": [
+    {
+      "event": "story-hugh-grant",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 12,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
