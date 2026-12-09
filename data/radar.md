@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3677 · Updated: 09/12/2026, 06:54:43 (Asia/Kolkata)
+Run #3678 · Updated: 09/12/2026, 07:01:47 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(39)
 
@@ -20,13 +20,13 @@ Sources this run: trends(39)
 
 **Event:** Julia Roberts: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+12 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-2 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Julia Roberts julia roberts: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 24 videos in last 6h · TTS ≈ 3.2h · sources: trends, news
+**Competition:** 24 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,7 +34,7 @@ Sources this run: trends(39)
 
 **Event:** Swift Gets Personal: Taylor Swift Gets Personal With Julia Roberts: “I’ll Live or Die by Being in Control of Every Creative Aspect 
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -42,7 +42,7 @@ Sources this run: trends(39)
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** KEPT
 
 
 </details>
