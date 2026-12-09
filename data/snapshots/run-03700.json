@@ -1,0 +1,16 @@
+{
+  "runNo": 3700,
+  "at": "2026-12-09T15:41:51.984Z",
+  "rows": [
+    {
+      "event": "story-michael-bishop",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
