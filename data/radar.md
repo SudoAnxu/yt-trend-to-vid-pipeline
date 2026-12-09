@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3678 · Updated: 09/12/2026, 07:01:47 (Asia/Kolkata)
+Run #3679 · Updated: 09/12/2026, 07:29:51 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,33 +16,33 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Julia Roberts — 24/100
+### Sam Hauser — 23/100
 
-**Event:** Julia Roberts: trending now
+**Event:** Sam Hauser: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-2 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Julia Roberts julia roberts: trending now filings actually say — line by line — the other side of the fight
+> What the Sam Hauser sam hauser: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 24 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Joe Neguse — 20/100
+
+**Event:** Joe Neguse: Katherine Clark, Pete Aguilar, Joe Neguse elected to House majority posts
+
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Joe Neguse joe neguse: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
 **Status:** ARCHIVED
-
-### Swift Gets Personal — 22/100
-
-**Event:** Swift Gets Personal: Taylor Swift Gets Personal With Julia Roberts: “I’ll Live or Die by Being in Control of Every Creative Aspect 
-
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Swift Gets Personal swift gets personal: taylor swift gets personal with julia roberts: “i can love the moment i’m in without anxiety” filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** KEPT
 
 
 </details>
