@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3681 · Updated: 09/12/2026, 08:21:07 (Asia/Kolkata)
+Run #3682 · Updated: 09/12/2026, 08:44:44 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,119 +12,105 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (8)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Colin Farrell's — 19/100
+### Will Smith — 18/100
 
-**Event:** Colin Farrell's: Colin Farrell’s Forgotten A24 Sci-Fi Gem Officially Sets Free Streaming Release
+**Event:** Will Smith: trending now
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Colin Farrell's colin farrell's: colin farrell’s ‘miami vice’ officially emerges as the perfect ‘gta vi’ replacement filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Connor Mcdavid — 17/100
-
-**Event:** Connor Mcdavid: trending now
-
-**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Connor Mcdavid connor mcdavid: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** ARCHIVED
-
-### Ryan Fitzpatrick — 18/100
-
-**Event:** Ryan Fitzpatrick: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ryan Fitzpatrick ryan fitzpatrick: , vince wilfork take on buffalo classics and a 36-inch pizza in discovery channel’s ‘men v. food’ filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Scott Caan — 23/100
-
-**Event:** Scott Caan: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+5 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Scott Caan scott caan: has looked forward to making a movie like ‘cliff booth’ his whole life — but clarifies fincher’s ai claim story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### David Fincher's — 23/100
-
-**Event:** David Fincher's: ‘The Further Mis-Adventures of Cliff Booth’ Review: David Fincher’s Breezy Tarantino Spinoff Is a Disappointin
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the David Fincher's david fincher's: quentin tarantino calls out david fincher’s ‘giant piece of inauthenticity’ in the further mis-adventures of c filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### David Fincher — 20/100
-
-**Event:** David Fincher: Aaron Sorkin Was His Own ‘Second Choice’ to Direct ‘The Social Reckoning’ — David Fincher Was His First
-
-**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 11 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The David Fincher david fincher: ‘why are people’s bowels in an uproar?’ david fincher defends using ai in the further mis-adventures of cliff  story is actually a money story — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: news
-
-**Status:** ARCHIVED
-
-### Harry Potter — 14/100
-
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Harry Potter harry potter: tv series story is actually a money story — the other side of the fight
+> The Will Smith will smith: praises son jaden, 28, for receiving prestigious fashion award after 1 year of working at christian louboutin story is actually a money story — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Christopher Columbus — 17/100
+### Luke Kornet — 29/100
 
-**Event:** Christopher Columbus: Emma Watson honors director Chris Columbus at Walk of Fame ceremony
+**Event:** Luke Kornet: (personal) out Tuesday vs. Grizzlies
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 9 · risk 64 · external momentum 36 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Christopher Columbus christopher columbus: 'harry potter' chiefs respond to chris columbus concern about hbo show filings actually say — line by line — the other side of the fight
+> What the Luke Kornet luke kornet: (personal) out tuesday vs. grizzlies filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Amy Klobuchar — 19/100
+
+**Event:** Amy Klobuchar: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Amy Klobuchar amy klobuchar: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 20 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Jon Scheyer — 21/100
+
+**Event:** Jon Scheyer: Duke lands 5-star SF Asa Montgomery as Jon Scheyer closes in on another insane class
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jon Scheyer jon scheyer: why duke basketball coach jon scheyer is not preaching patience with freshmen filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Tyler Perry — 24/100
+
+**Event:** Tyler Perry: doing life tyler perry
+
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+10 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Tyler Perry story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Zoe Saldana — 17/100
+
+**Event:** Zoe Saldana: Pushes Taylor Sheridan to Change Lioness Finale
+
+**Why now:** 2 source lane(s): news, trends · momentum 5 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Zoe Saldana zoe saldana: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Zoe Salda — 25/100
+
+**Event:** Zoe Salda: ña Says She’s Not Ready to Join Another Taylor Sheridan Show for This Reason (Exclusive)
+
+**Why now:** 1 source lane(s): news · momentum 20 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Zoe Salda zoe salda: ña looks so different as she debuts bold new hair color story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 9.6h · sources: news
 
 **Status:** ARCHIVED
 
