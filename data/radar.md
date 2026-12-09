@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3676 · Updated: 09/12/2026, 06:37:36 (Asia/Kolkata)
+Run #3677 · Updated: 09/12/2026, 06:54:43 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(36)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,29 +16,29 @@ Sources this run: trends(36)
 
 <details><summary>show</summary>
 
-### Mitchell Robinson — 21/100
+### Julia Roberts — 24/100
 
-**Event:** Mitchell Robinson: trending now
+**Event:** Julia Roberts: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+12 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Mitchell Robinson story is a proxy fight about something bigger — the other side of the fight
+> What the Julia Roberts julia roberts: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 18 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+**Competition:** 24 videos in last 6h · TTS ≈ 3.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Mitchell Robinson's — 19/100
+### Swift Gets Personal — 22/100
 
-**Event:** Mitchell Robinson's: return is unlocking the exact Celtics frontcourt Boston envisioned
+**Event:** Swift Gets Personal: Taylor Swift Gets Personal With Julia Roberts: “I’ll Live or Die by Being in Control of Every Creative Aspect 
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mitchell Robinson's mitchell robinson's: return is unlocking the exact celtics frontcourt boston envisioned filings actually say — line by line — the other side of the fight
+> What the Swift Gets Personal swift gets personal: taylor swift gets personal with julia roberts: “i can love the moment i’m in without anxiety” filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
