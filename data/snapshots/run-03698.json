@@ -1,0 +1,23 @@
+{
+  "runNo": 3698,
+  "at": "2026-12-09T14:01:05.107Z",
+  "rows": [
+    {
+      "event": "story-colin-farrell",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 3,
+      "window": "closed"
+    },
+    {
+      "event": "story-john-cena",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 2,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
