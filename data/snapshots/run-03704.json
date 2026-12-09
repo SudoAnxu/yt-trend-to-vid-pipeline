@@ -1,0 +1,30 @@
+{
+  "runNo": 3704,
+  "at": "2026-12-09T18:41:03.236Z",
+  "rows": [
+    {
+      "event": "story-michelle-obama",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 19,
+      "window": "closed"
+    },
+    {
+      "event": "story-connor-storrie",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-amanda-seyfried",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 8,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
