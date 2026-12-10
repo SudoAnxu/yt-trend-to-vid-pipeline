@@ -1,0 +1,23 @@
+{
+  "runNo": 3747,
+  "at": "2026-12-10T17:09:06.579Z",
+  "rows": [
+    {
+      "event": "story-mason-thames",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-walter-payton",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
