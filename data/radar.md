@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3729 · Updated: 10/12/2026, 12:32:45 (Asia/Kolkata)
+Run #3730 · Updated: 10/12/2026, 12:51:33 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Ryan Garcia: ‘Almost like a 50/50 fight’: Oscar De La Hoya talks Ryan Garcia vs Floyd Mayweather and more
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,7 +30,7 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Oscar De — 20/100
+### Oscar De — 18/100
 
 **Event:** Oscar De: La Hoya and Dana White reignite their bitter feud over humiliation plot
 
@@ -44,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Zoe Saldana — 21/100
+### Zoe Saldana — 18/100
 
 **Event:** Zoe Saldana: Pushes Taylor Sheridan to Change Lioness Finale
 
-**Why now:** 2 source lane(s): news, trends · momentum 15 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 5 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,45 +58,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Zoe Salda — 19/100
+### Zoe Salda — 23/100
 
 **Event:** Zoe Salda: ña Says She’s Not Ready to Join Another Taylor Sheridan Show for This Reason (Exclusive)
 
-**Why now:** 1 source lane(s): news · momentum 5 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 20 (+15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Zoe Salda zoe salda: ña headlines 72 magazine winter 2026 covers filings actually say — line by line — the other side of the fight
+> The Zoe Salda zoe salda: ña looks unrecognizable with striking blonde hair transformation story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 4.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Amy Poehler — 18/100
-
-**Event:** Amy Poehler: shares shocking story about 'improvising'
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+10 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Amy Poehler amy poehler: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 7.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Andrew Scott — 23/100
-
-**Event:** Andrew Scott: Welcomes ‘Heated Rivalry,’ But Feels “Troubled” by Those Who “Don’t Want to See” Painful Queer History
-
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-8 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Andrew Scott andrew scott: why andrew scott spits in leo reich’s face in ‘it gets worse’ filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 13 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 9.6h · sources: news
 
 **Status:** ARCHIVED
 
