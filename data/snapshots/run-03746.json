@@ -1,0 +1,16 @@
+{
+  "runNo": 3746,
+  "at": "2026-12-10T16:13:49.665Z",
+  "rows": [
+    {
+      "event": "story-walter-payton",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 33,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
