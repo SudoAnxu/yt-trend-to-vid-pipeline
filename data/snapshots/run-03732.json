@@ -1,0 +1,16 @@
+{
+  "runNo": 3732,
+  "at": "2026-12-10T07:58:20.120Z",
+  "rows": [
+    {
+      "event": "story-will-remain",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
