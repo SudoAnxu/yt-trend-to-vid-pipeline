@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3730 · Updated: 10/12/2026, 12:51:33 (Asia/Kolkata)
+Run #3731 · Updated: 10/12/2026, 13:21:12 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,59 +16,59 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Ryan Garcia — 21/100
+### Will Remain — 19/100
 
-**Event:** Ryan Garcia: ‘Almost like a 50/50 fight’: Oscar De La Hoya talks Ryan Garcia vs Floyd Mayweather and more
+**Event:** Will Remain: Kevin Hassett Says He Will Remain as Trump Economic Adviser
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ryan Garcia ryan garcia: vs. teofimo lopez officially announced by oscar de la hoya for february filings actually say — line by line — the other side of the fight
+> The Will Remain will remain: vevo is ending operations, but the music videos will remain story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Oscar De — 18/100
+### Michael Douglas — 21/100
 
-**Event:** Oscar De: La Hoya and Dana White reignite their bitter feud over humiliation plot
+**Event:** Michael Douglas: Reveals He and Kathleen Turner Were Once Secret ‘Lovers’ (Exclusive)
 
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 22 (+3 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Oscar De oscar de: ryan garcia vs. teofimo lopez officially announced by oscar de la hoya for february filings actually say — line by line — the other side of the fight
+> The Michael Douglas michael douglas: says kathleen turner sent him a note after the release of his memoir revealed their secret affair (exclusive) story is actually a money story — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Zoe Saldana — 18/100
+### Adam Driver — 20/100
 
-**Event:** Zoe Saldana: Pushes Taylor Sheridan to Change Lioness Finale
+**Event:** Adam Driver: Says “the Ship Has Sailed” on Playing Kylo Ren: “No More ‘Star Wars'”
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+0 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Zoe Saldana zoe saldana: trending now filings actually say — line by line — the other side of the fight
+> What the Adam Driver adam driver: miles teller, adam driver & scarlett johansson 'paper tiger' interview filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 11 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Zoe Salda — 23/100
+### James Gray — 17/100
 
-**Event:** Zoe Salda: ña Says She’s Not Ready to Join Another Taylor Sheridan Show for This Reason (Exclusive)
+**Event:** James Gray: Is Now Writing Julia Roberts Thriller ‘Kill Your Darlings,’ Says ‘The Sun Also Rises' Would Cost $180 Million
 
-**Why now:** 1 source lane(s): news · momentum 20 (+15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Zoe Salda zoe salda: ña looks unrecognizable with striking blonde hair transformation story is actually a money story — the other side of the fight
+> What the James Gray james gray: celebrates the ‘most beautiful art form the human race has ever invented’ at indiewire honors filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 9.6h · sources: news
+**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
