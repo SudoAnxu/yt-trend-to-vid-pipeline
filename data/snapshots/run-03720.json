@@ -1,0 +1,44 @@
+{
+  "runNo": 3720,
+  "at": "2026-12-10T03:54:56.481Z",
+  "rows": [
+    {
+      "event": "story-oscar-winner",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-james-carville",
+      "alert": "ARCHIVE",
+      "opportunity": 38,
+      "momentum": 36,
+      "window": "closed"
+    },
+    {
+      "event": "story-john-candy",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 11,
+      "window": "unknown"
+    },
+    {
+      "event": "story-will-win",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-jose-sharks-",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
