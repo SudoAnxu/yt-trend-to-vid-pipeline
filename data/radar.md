@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3751 · Updated: 11/12/2026, 01:32:42 (Asia/Kolkata)
+Run #3752 · Updated: 11/12/2026, 02:04:25 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
