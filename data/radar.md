@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3748 · Updated: 10/12/2026, 22:56:29 (Asia/Kolkata)
+Run #3749 · Updated: 11/12/2026, 00:17:33 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,37 +12,65 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Jonathan Wheatley — 28/100
+### Thomas Reis'ten — 19/100
 
-**Event:** Jonathan Wheatley: trending now
+**Event:** Thomas Reis'ten: Trabzonspor'da Thomas Reis'ten flaş Muhammed Salah açıklaması!
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Jonathan Wheatley jonathan wheatley: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Mason Thames — 19/100
-
-**Event:** Mason Thames: ‘How To Train Your Dragon 2’ Trailer: Mason Thames, Nico Parker & Cate Blanchett Star In Universal’s Live-Acti
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Mason Thames mason thames: ‘how to train your dragon 2’ trailer: mason thames, nico parker & cate blanchett star in universal’s live-acti story is actually a money story — the other side of the fight
+> What the Thomas Reis'ten thomas reis'ten: thomas reis’ten salah itirafı! “daha fazla dinlendirmek isterdim ama…” filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### Mark Zuckerberg — 14/100
+
+**Event:** Mark Zuckerberg: Exclusive Mark Zuckerberg interview: New audio glasses, Muse and AI killing us all
+
+**Why now:** 2 source lane(s): news, trends · momentum 6 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mark Zuckerberg mark zuckerberg: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Joe Mazzulla — 23/100
+
+**Event:** Joe Mazzulla: Sends Strong Message About Paul George
+
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+5 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Joe Mazzulla joe mazzulla: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** KEPT
+
+### Aaron Rodgers' — 24/100
+
+**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
+
+**Why now:** 2 source lane(s): news, trends · momentum 26 (+17 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Aaron Rodgers' aaron rodgers': aaron rodgers car dealer dispute filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
 
 
 </details>
