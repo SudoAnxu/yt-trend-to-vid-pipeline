@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3739 · Updated: 10/12/2026, 16:10:01 (Asia/Kolkata)
+Run #3740 · Updated: 10/12/2026, 16:34:29 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,33 +16,33 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Tracy Morgan — 25/100
+### Michael Douglas — 20/100
 
-**Event:** Tracy Morgan: trending now
+**Event:** Michael Douglas: Reveals He and Kathleen Turner Were Once Secret ‘Lovers’ (Exclusive)
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-11 vs prev run) · spice 16 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-4 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Tracy Morgan story is a proxy fight about something bigger — the detail nobody has explained
+> The Michael Douglas michael douglas: says kathleen turner sent him a note after the release of his memoir revealed their secret affair (exclusive) story is actually a money story — the detail nobody has explained
 
-**Competition:** 1 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.8h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Mitchell Robinson's — 19/100
+### Russell Wilson — 16/100
 
-**Event:** Mitchell Robinson's: return is unlocking the exact Celtics frontcourt Boston envisioned
+**Event:** Russell Wilson: trending now
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mitchell Robinson's mitchell robinson's: celtics move cost him a very expensive gift from a knicks superfan filings actually say — line by line — the other side of the fight
+> What the Russell Wilson russell wilson: ciara and russell wilson show off their 19-acre home with its very own bowling alley filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
