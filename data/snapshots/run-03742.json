@@ -1,0 +1,16 @@
+{
+  "runNo": 3742,
+  "at": "2026-12-10T13:10:12.987Z",
+  "rows": [
+    {
+      "event": "story-keith-hernandez",
+      "alert": "ARCHIVE",
+      "opportunity": 29,
+      "momentum": 36,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
