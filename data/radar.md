@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3778 · Updated: 11/12/2026, 14:24:47 (Asia/Kolkata)
+Run #3779 · Updated: 11/12/2026, 14:53:34 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,9 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
+
+### Fox News Host — 19/100
+
+**Event:** Fox News Host: Ousted Fox News Host Reveals Her Lucrative Next Move
+
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Fox News Host fox news host: questions gop messaging after midterm defeat filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
 
 ### John Malkovich — 21/100
 
@@ -30,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Sam Rockwell — 22/100
+### Sam Rockwell — 19/100
 
 **Event:** Sam Rockwell: Watch Parker Posey and Sam Rockwell Joust Over the Phone in Funny Wild Horse Nine Clip (Exclusive)
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -43,48 +57,6 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** ARCHIVED
-
-### Josh Safdie — 22/100
-
-**Event:** Josh Safdie: on Producing Slate, Including Kyle Edward Ball’s ‘The Land of Nod’: ‘This Is Like No Horror Film Ever Made’
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Josh Safdie story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
-
-### Kyle Edward — 27/100
-
-**Event:** Kyle Edward: A24 Drops Chilling First Teaser for Kyle Edward Ball’s 'The Land of Nod'
-
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 7 · risk 34 · external momentum 25 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Kyle Edward story is a proxy fight about something bigger — the part that was not supposed to be public
-
-**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: news
-
-**Status:** RESEARCH
-
-### Edward Ball's — 26/100
-
-**Event:** Edward Ball's: Josh Safdie on Producing Slate, Including Kyle Edward Ball’s ‘The Land of Nod’: ‘This Is Like No Horror Film E
-
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Edward Ball's story is a proxy fight about something bigger — the part that was not supposed to be public
-
-**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
