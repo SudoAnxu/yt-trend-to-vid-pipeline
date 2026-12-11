@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3779 · Updated: 11/12/2026, 14:53:34 (Asia/Kolkata)
+Run #3780 · Updated: 11/12/2026, 14:59:21 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,35 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Fox News Host — 19/100
+### Luis Arr — 18/100
 
-**Event:** Fox News Host: Ousted Fox News Host Reveals Her Lucrative Next Move
+**Event:** Luis Arr: trending now
 
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Fox News Host fox news host: questions gop messaging after midterm defeat filings actually say — line by line — the other side of the fight
+> What the Luis Arr luis arr: yankees only have one correct spot in the batting order for luis arráez filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### John Malkovich — 21/100
+### Anthony Joshua — 18/100
 
-**Event:** John Malkovich: trending now
+**Event:** Anthony Joshua: Lennox Lewis has made his Tyson Fury vs Anthony Joshua prediction: "He's leading the way"
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The John Malkovich story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 8 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Sam Rockwell — 19/100
-
-**Event:** Sam Rockwell: Watch Parker Posey and Sam Rockwell Joust Over the Phone in Funny Wild Horse Nine Clip (Exclusive)
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-13 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Sam Rockwell story is a proxy fight about something bigger — the other side of the fight
+> What the Anthony Joshua anthony joshua: terence crawford catches eddie hearn off guard at tyson fury vs. anthony joshua weigh-in filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 

@@ -1,0 +1,23 @@
+{
+  "runNo": 3780,
+  "at": "2026-12-11T09:29:20.858Z",
+  "rows": [
+    {
+      "event": "story-luis-arr",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 12,
+      "window": "closed"
+    },
+    {
+      "event": "story-anthony-joshua",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 5,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
