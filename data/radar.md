@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3772 · Updated: 11/12/2026, 12:56:30 (Asia/Kolkata)
+Run #3773 · Updated: 11/12/2026, 13:14:39 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,37 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Could Make Marvel — 19/100
+### Michael Douglas — 22/100
 
-**Event:** Could Make Marvel: Avengers: Doomsday Could Make Marvel Fans Rethink Thunderbolts, Just Like Another MCU Sequel
+**Event:** Michael Douglas: Reveals He and Kathleen Turner Were Once Secret ‘Lovers’ (Exclusive)
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+2 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 6.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Could Make Marvel could make marvel: avengers: doomsday could make marvel fans rethink thunderbolts, just like another mcu sequel filings actually say — line by line — the other side of the fight
+> The Michael Douglas michael douglas: says kathleen turner sent him a note after the release of his memoir revealed their secret affair (exclusive) story is actually a money story — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.3h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Douglas Says Kathleen — 20/100
+
+**Event:** Douglas Says Kathleen: Michael Douglas Says Kathleen Turner Sent Him a Note After the Release of His Memoir Revealed Their Secret Aff
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Douglas Says Kathleen douglas says kathleen: michael douglas says kathleen turner sent him a note after the release of his memoir revealed their secret aff story is actually a money story — the detail nobody has explained
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
+
+### Turner Sent Him — 20/100
+
+**Event:** Turner Sent Him: Michael Douglas Says Kathleen Turner Sent Him a Note After the Release of His Memoir Revealed Their Secret Aff
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Turner Sent Him turner sent him: michael douglas says kathleen turner sent him a note after the release of his memoir revealed their secret aff story is actually a money story — the detail nobody has explained
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
+
+### Will Hit China — 19/100
+
+**Event:** Will Hit China: New “Excess Capacity” Tariffs Will Hit China Harder
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Will Hit China will hit china: new “excess capacity” tariffs will hit china harder filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
-
-### Reed Sheppard — 22/100
-
-**Event:** Reed Sheppard: Why Reed Sheppard Could Win Sixth Man of the Year
-
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Reed Sheppard story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
-
-**Status:** ARCHIVED
 
 ### Colin Farrell — 25/100
 
@@ -72,17 +100,31 @@ Sources this run: trends(40)
 
 **Status:** KEPT
 
-### Chris Paul — 15/100
+### Reed Sheppard — 22/100
 
-**Event:** Chris Paul: NBA Icon Chris Paul to Serve as 'College GameDay' Guest Picker Ahead of Wake Forest vs. Duke
+**Event:** Reed Sheppard: Why Reed Sheppard Could Win Sixth Man of the Year
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Chris Paul story is a proxy fight about something bigger — the other side of the fight
+> The Reed Sheppard story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Gary Trent — 20/100
+
+**Event:** Gary Trent: Jr.'s horrific contract made even worse by Bucks G Leaugers
+
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Gary Trent gary trent: jr. (groin) ruled out vs. toronto filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
