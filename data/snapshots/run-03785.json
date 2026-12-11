@@ -1,0 +1,23 @@
+{
+  "runNo": 3785,
+  "at": "2026-12-11T11:02:24.177Z",
+  "rows": [
+    {
+      "event": "story-jim-cramer",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 9,
+      "window": "closed"
+    },
+    {
+      "event": "story-michael-dell",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 12,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

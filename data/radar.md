@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3784 · Updated: 11/12/2026, 16:21:25 (Asia/Kolkata)
+Run #3785 · Updated: 11/12/2026, 16:32:24 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,15 +12,15 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Jim Cramer — 20/100
+### Jim Cramer — 21/100
 
 **Event:** Jim Cramer: Calls Elon Musk Acquiring Lower Frequency Spectrum 'HUGE' for SpaceX; Chamath Palihapitiya Says It's A 'Very B
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-9 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,33 +30,19 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Singer Share Setback — 22/100
+### Michael Dell — 15/100
 
-**Event:** Singer Share Setback: Jelly Roll Weight Loss Update: Watch Singer Share Setback
+**Event:** Michael Dell: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Singer Share Setback story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
-
-### Singer Share — 22/100
-
-**Event:** Singer Share: Jelly Roll Weight Loss Update: Watch Singer Share Setback
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Singer Share story is a proxy fight about something bigger — the other side of the fight
+> The Michael Dell michael dell: says 2027 is the year ai goes from 'answering questions' to 'getting work done,' warns 'nothing else will matt story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 10 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
