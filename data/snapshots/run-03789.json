@@ -1,0 +1,23 @@
+{
+  "runNo": 3789,
+  "at": "2026-12-11T12:12:31.742Z",
+  "rows": [
+    {
+      "event": "story-kevin-owens",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 15,
+      "window": "closed"
+    },
+    {
+      "event": "story-daniel-figueroa",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 12,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
