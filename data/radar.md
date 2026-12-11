@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3758 · Updated: 11/12/2026, 06:42:49 (Asia/Kolkata)
+Run #3759 · Updated: 11/12/2026, 07:22:08 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,107 +12,79 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Ryan Seacrest's — 17/100
+### Will He — 22/100
 
-**Event:** Ryan Seacrest's: 'Future on Wheel of Fortune Rocked by Scandal', Insiders Claim
+**Event:** Will He: Cubs Slugger Has Beaten Mason Miller’s Slider. Will He See It Again?
 
-**Why now:** 1 source lane(s): news · momentum 14 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 23 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Ryan Seacrest's ryan seacrest's: ‘wheel of fortune’ contestant aims for $257,000 win – see ryan seacrest’s reaction story is actually a money story — the other side of the fight
+> The Will He will he: what happened to drake maye and when will he return? latest update on patriots qb’s injury and why he’s out in story is actually a money story — the detail nobody has explained
 
-**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news
 
 **Status:** ARCHIVED
 
-### Justin Timberlake — 20/100
+### Mike Vrabel — 19/100
 
-**Event:** Justin Timberlake: , Jessica Biel Share Never-Before-Seen Photos on 14th Wedding Anniversary
+**Event:** Mike Vrabel: offers blunt review of Drake Maye’s fourth interception
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+8 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 6 (-13 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Justin Timberlake justin timberlake: hints at britney spears secret he promised to keep ‘forever’ in upcoming apple documentary story is actually a money story — the detail nobody has explained
+> What the Mike Vrabel mike vrabel: provides update on patriots qb drake maye staying involved filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 7 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Kevin O'connell — 20/100
+### Robert Kraft — 21/100
 
-**Event:** Kevin O'connell: trending now
+**Event:** Robert Kraft: Zach Bryan defies Robert Kraft by wearing a ‘Free Palestine’ T-shirt to his Friday night show at Gillette
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Kevin O'connell kevin o'connell: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** RESEARCH
-
-### Brian Flores — 15/100
-
-**Event:** Brian Flores: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Brian Flores brian flores: kevin o’connell, brian flores reflect on new england roots ahead of patriots matchup filings actually say — line by line — the other side of the fight
+> The Robert Kraft story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 6.4h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Kai Cenat — 27/100
+### Andrew Van — 17/100
 
-**Event:** Kai Cenat: trending now
+**Event:** Andrew Van: ginkel
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+15 vs prev run) · spice 17 · risk 34 · forecast window elapsed (TTS 3.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Kai Cenat situation is weirder than the clips suggest — the number behind the headline
+> The Andrew Van story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.2h · sources: trends, news
+**Competition:** 16 videos in last 6h · TTS ≈ 5.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Marcus Jones' — 22/100
+### Joe Mixon — 17/100
 
-**Event:** Marcus Jones': marcus jones
+**Event:** Joe Mixon: Seahawks GM describes Jadarian Price’s injury prognosis--and looks at Joe Mixon
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Marcus Jones' story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Walter Payton — 15/100
-
-**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
-
-**Why now:** 1 source lane(s): news · momentum 17 (-8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 4 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Walter Payton story is a proxy fight about something bigger — the other side of the fight
+> The Joe Mixon story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
