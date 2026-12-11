@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3796 · Updated: 12/12/2026, 00:20:39 (Asia/Kolkata)
+Run #3797 · Updated: 12/12/2026, 01:29:41 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,63 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Ryan Grubb — 23/100
+### James Milton — 22/100
 
-**Event:** Ryan Grubb: exit alabama football
+**Event:** James Milton: Football Bet of the Day: James Milton has a 10-11 selection from the Nations League
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · external momentum 31 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Ryan Grubb ryan grubb: exit alabama football filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Ryan Reynolds — 20/100
-
-**Event:** Ryan Reynolds: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ryan Reynolds ryan reynolds: trending now filings actually say — line by line — the other side of the fight
+> What the James Milton james milton: football bet of the day: james milton has a 19-20 selection from la liga filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Hugh Jackman — 19/100
+### Martin Landaluce — 21/100
 
-**Event:** Hugh Jackman: trending now
+**Event:** Martin Landaluce: ATP Lyon Day 3 Predictions Including Stan Wawrinka vs Martin Landaluce
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Hugh Jackman hugh jackman: and ryan reynolds show off their superhero physiques during shirtless beach outing in australia filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Want — 17/100
-
-**Event:** Will Want: Nathan Fielder’s Elizabeth Holmes Doc Drops Full Trailer — and You Will Want to See Everything
-
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 21 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Will Want will want: pamela anderson swapped her marilyn monroe bob for the hairstyle everyone will want in 2027 story is actually a money story — the other side of the fight
+> What the Martin Landaluce martin landaluce: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+**Competition:** 7 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
