@@ -1,0 +1,23 @@
+{
+  "runNo": 3760,
+  "at": "2026-12-11T02:04:33.215Z",
+  "rows": [
+    {
+      "event": "story-larry-david",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 9,
+      "window": "closed"
+    },
+    {
+      "event": "story-larry-david-s",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
