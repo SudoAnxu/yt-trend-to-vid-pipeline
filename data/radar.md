@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3762 · Updated: 11/12/2026, 08:36:48 (Asia/Kolkata)
+Run #3763 · Updated: 11/12/2026, 09:09:50 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,35 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Kate Hudson — 19/100
+### Danny Wolf — 22/100
 
-**Event:** Kate Hudson: Goldie Hawn and Kate Hudson Could Pass for Sisters in Sparkling Looks at NBC100 Red Carpet
+**Event:** Danny Wolf: defies expectations as 3-point shooter, solid defender
 
-**Why now:** 2 source lane(s): news, trends · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Kate Hudson kate hudson: trending now filings actually say — line by line — the other side of the fight
+> The Danny Wolf story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 2.6h · sources: news, trends
+**Competition:** 1 videos in last 6h · TTS ≈ 5.3h · sources: news
+
+**Status:** RESEARCH
+
+### Rob Nelson — 21/100
+
+**Event:** Rob Nelson: Why did Rockstar Games make empathy a key mechanic in GTA 6? "Because it's fun" says head of development Rob N
+
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+5 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Rob Nelson story is a proxy fight about something bigger — the detail nobody has explained
+
+**Competition:** 5 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
 
 **Status:** KEPT
 
-### Kurt Russell — 21/100
+### Chris Nolan — 18/100
 
-**Event:** Kurt Russell: trending now
+**Event:** Chris Nolan: Prince William Says He’s A Christopher Nolan & ‘The Celebrity Traitors’ Super Fan
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (+11 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Kurt Russell kurt russell: trending now filings actually say — line by line — the other side of the fight
+> The Chris Nolan story is a proxy fight about something bigger — the number behind the headline
 
-**Competition:** 8 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
 
 **Status:** ARCHIVED
 
