@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3769 · Updated: 11/12/2026, 12:15:51 (Asia/Kolkata)
+Run #3770 · Updated: 11/12/2026, 12:25:19 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -20,21 +20,21 @@ Sources this run: trends(40)
 
 **Event:** Colin Farrell: Taylor Swift Drops New 13-Second ‘Patient Zero’ Music Video Tease Featuring Dakota Johnson and Colin Farrell
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 4.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 5h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Colin Farrell situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 4.7h · sources: trends, news
+**Competition:** 16 videos in last 6h · TTS ≈ 5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Colin Farrell's — 20/100
+### Colin Farrell's — 21/100
 
 **Event:** Colin Farrell's: Colin Farrell’s Forgotten A24 Sci-Fi Gem Officially Sets Free Streaming Release
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -42,13 +42,13 @@ Sources this run: trends(40)
 
 **Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
 
-**Status:** RESEARCH
+**Status:** KEPT
 
 ### Reed Sheppard — 22/100
 
 **Event:** Reed Sheppard: Why Reed Sheppard Could Win Sixth Man of the Year
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Chris Paul: NBA Icon Chris Paul to Serve as 'College GameDay' Guest Picker Ahead of Wake Forest vs. Duke
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
 
 **Recommended angle**
 
