@@ -1,0 +1,16 @@
+{
+  "runNo": 3757,
+  "at": "2026-12-11T00:31:00.715Z",
+  "rows": [
+    {
+      "event": "story-jordan-addison",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
