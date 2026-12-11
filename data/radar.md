@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3793 · Updated: 11/12/2026, 22:07:37 (Asia/Kolkata)
+Run #3794 · Updated: 11/12/2026, 22:57:03 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,45 +16,45 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Mark Kelly — 22/100
+### Martin Garrix — 22/100
+
+**Event:** Martin Garrix: , Calvin Harris and More Confirmed for Ultra 2027: See the Phase 1 Lineup
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Martin Garrix martin garrix: ellie goulding, martin garrix, kaskade and pretty lights lead electric forest’s 100-artist summer 2027 celebra filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Travis Kelce — 18/100
+
+**Event:** Travis Kelce: Taylor Swift Ponzi
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-10 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Travis Kelce travis kelce: acknowledges taylor swift pregnancy rumors with a subtle comment filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Mark Kelly — 20/100
 
 **Event:** Mark Kelly: Says Trump ‘Always’ Finds Money For His Priorities, But Not Working Families: ‘That’s a Decision’
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+19 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 28 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Mark Kelly mark kelly: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 23 videos in last 6h · TTS ≈ 5.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Brian Kelly — 21/100
-
-**Event:** Brian Kelly: 'I’ll preface it by saying that I recruited him' - Former LSU head coach Brian Kelly left no doubt on how he f
-
-**Why now:** 2 source lane(s): news, trends · momentum 26 (+12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Brian Kelly filing that will matter in six months — the other side of the fight
-
-**Competition:** 6 videos in last 6h · TTS ≈ 17.6h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Sam Altman — 19/100
-
-**Event:** Sam Altman: to Decoded: ‘The world should accept some bad things happening’ for the benefits of AI
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-9 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Sam Altman sam altman: border cybersecurity flaws exposed passport data of sam altman, bill gates and british royals, u.s. researcher filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
