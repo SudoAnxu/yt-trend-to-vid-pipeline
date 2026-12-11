@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3801 · Updated: 12/12/2026, 03:48:27 (Asia/Kolkata)
+Run #3802 · Updated: 12/12/2026, 04:35:21 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,49 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Jason Statham — 14/100
+### Victor Wembanyama — 18/100
 
-**Event:** Jason Statham: scott eastwood action movie
+**Event:** Victor Wembanyama: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+7 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jason Statham jason statham: trending now filings actually say — line by line — the other side of the fight
+> The Victor Wembanyama victor wembanyama: grizzlies coach explains why victor wembanyama has the 'runway' to be the greatest player of all time story is actually a money story — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jason Statham's — 21/100
+### Adam Driver — 24/100
 
-**Event:** Jason Statham's: 107-Minute "John Wick Meets Man on Fire" Action Thriller Is Being Pulled From Streaming
+**Event:** Adam Driver: Says “the Ship Has Sailed” on Playing Kylo Ren: “No More ‘Star Wars'”
 
-**Why now:** 1 source lane(s): news · momentum 22 (-2 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+7 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jason Statham's situation is weirder than the clips suggest — the other side of the fight
+> The Adam Driver story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: news
+**Competition:** 11 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### John Wick — 19/100
+### Lee Jones — 21/100
 
-**Event:** John Wick: trending now
+**Event:** Lee Jones: tommy lee jones
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-14 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 6.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The John Wick situation is weirder than the clips suggest — the other side of the fight
+> The Lee Jones story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.2h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 6.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### James Gray — 27/100
+
+**Event:** James Gray: Is Now Writing Julia Roberts Thriller ‘Kill Your Darlings,’ Says ‘The Sun Also Rises' Would Cost $180 Million
+
+**Why now:** 1 source lane(s): news · momentum 29 (+14 vs prev run) · spice 5 · risk 26 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> The James Gray story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 5.9h · sources: news
+
+**Status:** ARCHIVED
+
+### Scott Clifton — 18/100
+
+**Event:** Scott Clifton: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Scott Clifton scott clifton: breaks silence on leaving 'b&b' and returning to 'gh' filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 9 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
