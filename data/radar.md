@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3797 · Updated: 12/12/2026, 01:29:41 (Asia/Kolkata)
+Run #3798 · Updated: 12/12/2026, 01:47:13 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### James Milton — 22/100
+### Travis Kelce — 19/100
 
-**Event:** James Milton: Football Bet of the Day: James Milton has a 10-11 selection from the Nations League
+**Event:** Travis Kelce: Taylor Swift Ponzi
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 15 (+7 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the James Milton james milton: football bet of the day: james milton has a 19-20 selection from la liga filings actually say — line by line — the other side of the fight
+> The Travis Kelce story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Martin Landaluce — 21/100
+### Travis Kelce's — 16/100
 
-**Event:** Martin Landaluce: ATP Lyon Day 3 Predictions Including Stan Wawrinka vs Martin Landaluce
+**Event:** Travis Kelce's: sister-in-law issues public invitation to Princess of Wales
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Martin Landaluce martin landaluce: trending now filings actually say — line by line — the other side of the fight
+> What the Travis Kelce's travis kelce's: taylor swift wears $200 sweater for travis kelce’s road game in los angeles filings actually say — line by line — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
