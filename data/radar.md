@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3849 · Updated: 13/12/2026, 02:29:14 (Asia/Kolkata)
+Run #3850 · Updated: 13/12/2026, 03:21:55 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,35 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Todd Monken — 18/100
+### Rick Pitino — 22/100
 
-**Event:** Todd Monken: has jokes before facing T.J. Watt: 'I think it's about time he retires'
+**Event:** Rick Pitino: College basketball rankings: St. John's coach Rick Pitino gets shot at Louisville after it fired him in 2017
 
-**Why now:** 2 source lane(s): news, trends · momentum 6 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 21 (+5 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Todd Monken todd monken: trending now filings actually say — line by line — the other side of the fight
+> What the Rick Pitino rick pitino: roger rubin: rick pitino plans on coaching st. john's next season; why would he want to leave? filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 16 videos in last 6h · TTS ≈ 3.6h · sources: news, trends
+**Competition:** 3 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Kevin Stefanski — 21/100
+### Roger Rubin — 22/100
 
-**Event:** Kevin Stefanski: trending now
+**Event:** Roger Rubin: Rick Pitino plans on coaching St. John's next season; why would he want to leave?
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 7 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Kevin Stefanski kevin stefanski: comes back to cleveland: final browns vs. falcons prediction and odds filings actually say — line by line — the other side of the fight
+> What the Roger Rubin roger rubin: rick pitino plans on coaching st. john's next season; why would he want to leave? filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Will Be — 20/100
+
+**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
+
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Will Be will be: jaguars will be without key playmaker vs. steelers filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
