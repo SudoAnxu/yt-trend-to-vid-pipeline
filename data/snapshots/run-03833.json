@@ -1,0 +1,16 @@
+{
+  "runNo": 3833,
+  "at": "2026-12-12T11:20:44.686Z",
+  "rows": [
+    {
+      "event": "story-todd-bowles-",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 25,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
