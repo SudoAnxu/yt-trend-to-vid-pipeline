@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3829 · Updated: 12/12/2026, 15:42:49 (Asia/Kolkata)
+Run #3830 · Updated: 12/12/2026, 15:57:38 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,79 +12,93 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Alan Jones — 27/100
+### Jimmy Kimmel — 18/100
+
+**Event:** Jimmy Kimmel: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-14 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Jimmy Kimmel story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### John Kennedy — 17/100
+
+**Event:** John Kennedy: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the John Kennedy john kennedy: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Alec Baldwin — 27/100
+
+**Event:** Alec Baldwin: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Alec Baldwin story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Tom Cruise's — 18/100
+
+**Event:** Tom Cruise's: Tom Cruise’s Sweet Gesture Toward Kate Middleton Actually Breaks This Royal Rule
+
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tom Cruise's story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** ARCHIVED
+
+### Alan Jones — 25/100
 
 **Event:** Alan Jones: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (-12 vs prev run) · spice 6 · risk 34 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 6 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Alan Jones alan jones: ‘money, desperation, opportunism’ behind alan jones allegations, defence says in closing submissions filings actually say — line by line — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Liam Neeson — 13/100
+### Supply Model — 18/100
 
-**Event:** Liam Neeson: trending now
+**Event:** Supply Model: Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-22 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Liam Neeson liam neeson: trending now filings actually say — line by line — the other side of the fight
+> The Supply Model supply model: dell shares fall 5% as nvidia plans changes to ai infrastructure supply model story is actually a money story — the other side of the fight
 
-**Competition:** 17 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 6.6h · sources: news
 
-**Status:** ARCHIVED
-
-### Jeff Probst — 24/100
-
-**Event:** Jeff Probst: Reacts to Survivor Player’s Choice to ‘Voluntarily’ Leave Game Despite Being Cleared by Doctor
-
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-1 vs prev run) · spice 10 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jeff Probst jeff probst: 'survivor 51': thien an nguyen stopped jeff probst from starting the vote in deleted scenes story is actually a money story — the detail nobody has explained
-
-**Competition:** 2 videos in last 6h · TTS ≈ 9.6h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Rob Sand — 20/100
-
-**Event:** Rob Sand: vs. Zach Lahn: Latest Polls as Iowa Governor Candidates Debate
-
-**Why now:** 2 source lane(s): trends, news · momentum 18 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Rob Sand rob sand: iowa filings actually say — line by line — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### James Talarico — 18/100
-
-**Event:** James Talarico: ken paxton james talarico polls
-
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The James Talarico filing that will matter in six months — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: trends, news
-
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
