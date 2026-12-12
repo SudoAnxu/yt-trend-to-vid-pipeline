@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3821 · Updated: 12/12/2026, 13:17:55 (Asia/Kolkata)
+Run #3822 · Updated: 12/12/2026, 13:27:06 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,89 +16,89 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Roger Federer — 24/100
+### Lee Jones — 21/100
 
-**Event:** Roger Federer: “Roger Federer Not Showing Up Was An Insult”; “Very Sad” – Fans Call Out Swiss Icon For Missing Stan Wawrinka’
+**Event:** Lee Jones: tommy lee jones
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 6.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Roger Federer roger federer: novak djokovic’s response when asked why his celebration was ‘subdued’ after beating roger federer to win wimb filings actually say — line by line — the detail nobody has explained
+> The Lee Jones story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 6 videos in last 6h · TTS ≈ 6.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Valerie Bertinelli — 17/100
+### James Gray — 29/100
 
-**Event:** Valerie Bertinelli: shares rare photo with Eddie Van Halen: 'Never the love' six years after his death
+**Event:** James Gray: Is Now Writing Julia Roberts Thriller ‘Kill Your Darlings,’ Says ‘The Sun Also Rises' Would Cost $180 Million
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 25 (-4 vs prev run) · spice 5 · risk 26 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Valerie Bertinelli story is a proxy fight about something bigger — the other side of the fight
+> The James Gray story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
+**Competition:** 5 videos in last 6h · TTS ≈ 6.4h · sources: news
 
 **Status:** ARCHIVED
 
-### Ben Napier — 22/100
+### Adam Driver — 22/100
 
-**Event:** Ben Napier: ‘Home Town’s Erin Napier Recalls the Moment Husband Ben Napier Won Her Over
+**Event:** Adam Driver: Says “the Ship Has Sailed” on Playing Kylo Ren: “No More ‘Star Wars'”
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Ben Napier ben napier: ‘home town’s erin napier recalls the moment husband ben napier won her over filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Michael Douglas — 25/100
-
-**Event:** Michael Douglas: Reveals He and Kathleen Turner Were Once Secret ‘Lovers’ (Exclusive)
-
-**Why now:** 2 source lane(s): news, trends · momentum 16 (-1 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 7.8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-7 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Michael Douglas michael douglas: says kathleen turner sent him a note after the release of his memoir revealed their secret affair (exclusive) story is actually a money story — the detail nobody has explained
+> The Adam Driver story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.8h · sources: news, trends
+**Competition:** 11 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Douglas Says Kathleen — 20/100
+### James Wiseman — 20/100
 
-**Event:** Douglas Says Kathleen: Michael Douglas Says Kathleen Turner Sent Him a Note After the Release of His Memoir Revealed Their Secret Aff
+**Event:** James Wiseman: trending now
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Douglas Says Kathleen douglas says kathleen: michael douglas says kathleen turner sent him a note after the release of his memoir revealed their secret aff story is actually a money story — the detail nobody has explained
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Turner Sent Him — 20/100
-
-**Event:** Turner Sent Him: Michael Douglas Says Kathleen Turner Sent Him a Note After the Release of His Memoir Revealed Their Secret Aff
-
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Turner Sent Him turner sent him: michael douglas says kathleen turner sent him a note after the release of his memoir revealed their secret aff story is actually a money story — the detail nobody has explained
+> What the James Wiseman james wiseman: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Zack Snyder — 19/100
+
+**Event:** Zack Snyder: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Zack Snyder story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** RESEARCH
+
+### James Gunn — 17/100
+
+**Event:** James Gunn: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The James Gunn story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
