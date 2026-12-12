@@ -1,0 +1,16 @@
+{
+  "runNo": 3828,
+  "at": "2026-12-12T09:58:25.335Z",
+  "rows": [
+    {
+      "event": "story-jeff-probst",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 21,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
