@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3834 · Updated: 12/12/2026, 17:12:27 (Asia/Kolkata)
+Run #3835 · Updated: 12/12/2026, 17:26:06 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,15 +12,15 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Jimmy Kimmel — 23/100
+### Jimmy Kimmel — 22/100
 
 **Event:** Jimmy Kimmel: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+13 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,7 +30,7 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Austin Weather — 17/100
+### Austin Weather — 18/100
 
 **Event:** Austin Weather: trending now
 
@@ -43,6 +43,20 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** ARCHIVED
+
+### Lottery Lands Texas — 21/100
+
+**Event:** Lottery Lands Texas: Brightstar Lottery Lands Texas Lottery Contract Through 2038 | BRSL SEC Filing - Form 6-K
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 6 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Lottery Lands Texas story is a proxy fight about something bigger — the number behind the headline
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
