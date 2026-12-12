@@ -1,0 +1,16 @@
+{
+  "runNo": 3813,
+  "at": "2026-12-12T04:23:59.670Z",
+  "rows": [
+    {
+      "event": "story-adam-silver",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
