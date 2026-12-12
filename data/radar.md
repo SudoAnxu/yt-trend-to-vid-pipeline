@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3831 · Updated: 12/12/2026, 16:09:19 (Asia/Kolkata)
+Run #3832 · Updated: 12/12/2026, 16:27:17 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,11 +12,25 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Todd Bowles — 17/100
+### Todd Bowles' — 24/100
+
+**Event:** Todd Bowles': Bucs Defense Leads NFL With 18 Interceptions Before Facing Jacoby Brissett
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 4 · risk 64 · external momentum 28 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Todd Bowles' story is a proxy fight about something bigger — what happens next
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
+
+### Todd Bowles — 15/100
 
 **Event:** Todd Bowles: trending now
 
@@ -30,59 +44,31 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
+### Lawrence O'donnell — 17/100
+
+**Event:** Lawrence O'donnell: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Lawrence O'donnell lawrence o'donnell: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** RESEARCH
+
 ### Jimmy Kimmel — 18/100
 
 **Event:** Jimmy Kimmel: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Jimmy Kimmel story is a proxy fight about something bigger — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### John Kennedy — 17/100
-
-**Event:** John Kennedy: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the John Kennedy john kennedy: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Alec Baldwin — 22/100
-
-**Event:** Alec Baldwin: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Alec Baldwin story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Tom Cruise's — 15/100
-
-**Event:** Tom Cruise's: Tom Cruise’s Sweet Gesture Toward Kate Middleton Actually Breaks This Royal Rule
-
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Tom Cruise's story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** ARCHIVED
 
