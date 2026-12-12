@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3811 · Updated: 12/12/2026, 09:01:24 (Asia/Kolkata)
+Run #3812 · Updated: 12/12/2026, 09:27:57 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,105 +12,77 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Kate Hudson — 18/100
+### Adam Silver — 16/100
 
-**Event:** Kate Hudson: Goldie Hawn and Kate Hudson Could Pass for Sisters in Sparkling Looks at NBC100 Red Carpet
+**Event:** Adam Silver: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Kate Hudson kate hudson: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 5.6h · sources: news, trends
-
-**Status:** KEPT
-
-### Paul Mccartney — 20/100
-
-**Event:** Paul Mccartney: trending now
-
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Paul Mccartney paul mccartney: trending now filings actually say — line by line — the other side of the fight
+> The Adam Silver story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Zoe Saldana — 18/100
+### Diego State — 15/100
 
-**Event:** Zoe Saldana: Pushes Taylor Sheridan to Change Lioness Finale
+**Event:** Diego State: San Diego State vs. Fresno State live stream, where to watch online, CBS Sports Network channel finder, odds
 
-**Why now:** 2 source lane(s): news, trends · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Zoe Saldana zoe saldana: trending now filings actually say — line by line — the other side of the fight
+> What the Diego State diego state: bobcats set for final road test of 2026 at san diego state on friday filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Zoe Salda — 22/100
+### Mike Conley — 29/100
 
-**Event:** Zoe Salda: ña Says She’s Not Ready to Join Another Taylor Sheridan Show for This Reason (Exclusive)
+**Event:** Mike Conley: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 26 (+20 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Zoe Salda zoe salda: ña debuts cropped new hairstyle with wispy bangs in a surprising shade story is actually a money story — the other side of the fight
+> The Mike Conley story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 9.6h · sources: news
+**Competition:** 1 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Ryan Garcia — 21/100
+### Victor Wembanyama — 15/100
 
-**Event:** Ryan Garcia: ‘Almost like a 50/50 fight’: Oscar De La Hoya talks Ryan Garcia vs Floyd Mayweather and more
+**Event:** Victor Wembanyama: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Ryan Garcia ryan garcia: vs. teofimo lopez officially announced by oscar de la hoya for february filings actually say — line by line — the other side of the fight
+> The Victor Wembanyama story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Oscar De — 18/100
+### Victor Wembanyama's — 22/100
 
-**Event:** Oscar De: La Hoya and Dana White reignite their bitter feud over humiliation plot
+**Event:** Victor Wembanyama's: Mavs' Rebounding Struggles Before Facing Victor Wembanyama's Spurs
 
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Oscar De oscar de: ryan garcia vs. teofimo lopez officially announced by oscar de la hoya for february filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
-
-**Status:** ARCHIVED
-
-### Jack Catterall — 19/100
-
-**Event:** Jack Catterall: This week in WBA idiocy: Jack Catterall and Murat Gassiev go under the bus
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jack Catterall jack catterall: this week in wba idiocy: jack catterall and murat gassiev go under the bus filings actually say — line by line — the other side of the fight
+> The Victor Wembanyama's story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
