@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3813 · Updated: 12/12/2026, 09:54:00 (Asia/Kolkata)
+Run #3814 · Updated: 12/12/2026, 10:15:23 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(37)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,19 +16,19 @@ Sources this run: trends(37)
 
 <details><summary>show</summary>
 
-### Adam Silver — 21/100
+### Jack Black — 15/100
 
-**Event:** Adam Silver: trending now
+**Event:** Jack Black: Dwayne Johnson, Jack Black and Danny DeVito in Final ‘Jumanji’ Photos (Exclusive)
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 19 (-6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Adam Silver story is a proxy fight about something bigger — the other side of the fight
+> What the Jack Black jack black: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
-**Status:** KEPT
+**Status:** BOOSTED
 
 
 </details>

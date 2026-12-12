@@ -1,0 +1,16 @@
+{
+  "runNo": 3814,
+  "at": "2026-12-12T04:45:23.294Z",
+  "rows": [
+    {
+      "event": "story-jack-black",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
