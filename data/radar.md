@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3820 · Updated: 12/12/2026, 12:52:09 (Asia/Kolkata)
+Run #3821 · Updated: 12/12/2026, 13:17:55 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,65 +12,93 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Tracy Morgan — 23/100
+### Roger Federer — 24/100
 
-**Event:** Tracy Morgan: trending now
+**Event:** Roger Federer: “Roger Federer Not Showing Up Was An Insult”; “Very Sad” – Fans Call Out Swiss Icon For Missing Stan Wawrinka’
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tracy Morgan tracy morgan: trending now filings actually say — line by line — the other side of the fight
+> What the Roger Federer roger federer: novak djokovic’s response when asked why his celebration was ‘subdued’ after beating roger federer to win wimb filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Pacino Leads Efforts — 22/100
+### Valerie Bertinelli — 17/100
 
-**Event:** Pacino Leads Efforts: ‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller
+**Event:** Valerie Bertinelli: shares rare photo with Eddie Van Halen: 'Never the love' six years after his death
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Pacino Leads Efforts pacino leads efforts: ‘killing castro’ review: al pacino leads efforts to eliminate the cuban leader in a persuasive thriller filings actually say — line by line — the other side of the fight
+> The Valerie Bertinelli story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Ben Napier — 22/100
+
+**Event:** Ben Napier: ‘Home Town’s Erin Napier Recalls the Moment Husband Ben Napier Won Her Over
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Ben Napier ben napier: ‘home town’s erin napier recalls the moment husband ben napier won her over filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### John Yannis — 21/100
+### Michael Douglas — 25/100
 
-**Event:** John Yannis: UFC 335: Malcolm Wellmaker vs. John Yannis Predictions & Odds
+**Event:** Michael Douglas: Reveals He and Kathleen Turner Were Once Secret ‘Lovers’ (Exclusive)
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 16 (-1 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 7.8h − 2.5h buffer)
 
 **Recommended angle**
 
-> The John Yannis story is a proxy fight about something bigger — the other side of the fight
+> The Michael Douglas michael douglas: says kathleen turner sent him a note after the release of his memoir revealed their secret affair (exclusive) story is actually a money story — the detail nobody has explained
 
-**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.8h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Douglas Says Kathleen — 20/100
+
+**Event:** Douglas Says Kathleen: Michael Douglas Says Kathleen Turner Sent Him a Note After the Release of His Memoir Revealed Their Secret Aff
+
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Douglas Says Kathleen douglas says kathleen: michael douglas says kathleen turner sent him a note after the release of his memoir revealed their secret aff story is actually a money story — the detail nobody has explained
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
 
-### Owen Wilson — 20/100
+### Turner Sent Him — 20/100
 
-**Event:** Owen Wilson: Supreme ball-knower Owen Wilson on "Stick" Season 2 and his near eagle on one of golf's most iconic holes
+**Event:** Turner Sent Him: Michael Douglas Says Kathleen Turner Sent Him a Note After the Release of His Memoir Revealed Their Secret Aff
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Owen Wilson story is a proxy fight about something bigger — the other side of the fight
+> The Turner Sent Him turner sent him: michael douglas says kathleen turner sent him a note after the release of his memoir revealed their secret aff story is actually a money story — the detail nobody has explained
 
-**Competition:** 9 videos in last 6h · TTS ≈ 5.3h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
