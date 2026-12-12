@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3805 · Updated: 12/12/2026, 06:13:22 (Asia/Kolkata)
+Run #3806 · Updated: 12/12/2026, 06:44:38 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,23 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Jake Dickert — 15/100
+### Steve Nash — 31/100
 
-**Event:** Jake Dickert: FSU head coach candidate Jake Dickert discussing contract extension
+**Event:** Steve Nash: visits ASU football to ‘break up the monotony’ of Kenny Dillingham’s voice
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+17 vs prev run) · spice 20 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jake Dickert story is a proxy fight about something bigger — the other side of the fight
+> The Steve Nash situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### Tom Hardy — 20/100
+
+**Event:** Tom Hardy: MobLand Season 3: Has Paramount+ Renewed or Cancelled the Tom Hardy Crime Drama?
+
+**Why now:** 1 source lane(s): news · momentum 32 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tom Hardy tom hardy: gets golden globes nom for new guy ritchie crime thriller filings actually say — line by line — the other side of the fight
+
+**Competition:** 19 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** BOOSTED
 
 
 </details>
