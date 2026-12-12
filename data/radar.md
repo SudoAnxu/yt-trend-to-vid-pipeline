@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3851 · Updated: 13/12/2026, 04:05:44 (Asia/Kolkata)
+Run #3852 · Updated: 13/12/2026, 04:21:54 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -20,7 +20,7 @@ Sources this run: trends(38)
 
 **Event:** Nate Oats: Alabama coach Nate Oats reflects on time with Antoine Pettway before matchup with Kennesaw State
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,31 +30,17 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Travis Kelce — 20/100
+### Travis Kelce — 15/100
 
 **Event:** Travis Kelce: Taylor Swift Ponzi
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (+3 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Travis Kelce story is a proxy fight about something bigger — the other side of the fight
+> What the Travis Kelce travis kelce: fuels taylor swift pregnancy buzz with instagram comment filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Jennifer Connelly — 19/100
-
-**Event:** Jennifer Connelly: VisionQuest's Paul Bettany Shares Rare Glimpse Into Family Life With Wife Jennifer Connelly
-
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jennifer Connelly jennifer connelly: horoscopes december 12, 2026: jennifer connelly, tune in to what’s important filings actually say — line by line — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 4.1h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -62,7 +48,7 @@ Sources this run: trends(38)
 
 **Event:** Kyle Whittingham: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -72,25 +58,39 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Jake Dickert — 19/100
+### Jake Dickert — 21/100
 
 **Event:** Jake Dickert: FSU head coach candidate Jake Dickert discussing contract extension
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jake Dickert situation is weirder than the clips suggest — the other side of the fight
+> The Jake Dickert filing that will matter in six months — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 11.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Nick Saban — 18/100
+### Kyle Whittingham's — 16/100
+
+**Event:** Kyle Whittingham's: Briggs: Yes, Kyle Whittingham's seat is already warming after Michigan's sad-sack start
+
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kyle Whittingham's filing that will matter in six months — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 14h · sources: news
+
+**Status:** ARCHIVED
+
+### Nick Saban — 19/100
 
 **Event:** Nick Saban: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+2 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
