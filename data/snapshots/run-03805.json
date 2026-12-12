@@ -1,0 +1,16 @@
+{
+  "runNo": 3805,
+  "at": "2026-12-12T00:43:22.027Z",
+  "rows": [
+    {
+      "event": "story-jake-dickert",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 10,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
