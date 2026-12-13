@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3884 · Updated: 13/12/2026, 15:23:58 (Asia/Kolkata)
+Run #3885 · Updated: 13/12/2026, 15:39:42 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,49 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Kyle Tucker — 31/100
+### Jason Sudeikis — 16/100
+
+**Event:** Jason Sudeikis: ‘Ted Lasso’ Star Jason Sudeikis Goes One-on-One With WNBA Great Breanna Stewart (Watch)
+
+**Why now:** 2 source lane(s): news, trends · momentum 6 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jason Sudeikis jason sudeikis: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 3.6h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Ted Lasso — 23/100
+
+**Event:** Ted Lasso: mae ted lasso
+
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ted Lasso ted lasso: cast: who plays who in season 4 story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Hannah Waddingham — 26/100
+
+**Event:** Hannah Waddingham: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-8 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 8h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Hannah Waddingham hannah waddingham: 'ted lasso' season 4 star hannah waddingham reacts to golden globe nom story is actually a money story — the other side of the fight
+
+**Competition:** 8 videos in last 6h · TTS ≈ 8h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Austin Weather — 18/100
+
+**Event:** Austin Weather: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Austin Weather austin weather: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** ARCHIVED
+
+### Kyle Tucker — 25/100
 
 **Event:** Kyle Tucker: Dodgers Owe Kyle Tucker $10 Million in February Even if the Lockout Continues
 
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (-5 vs prev run) · spice 9 · risk 64 · external momentum 28 below 45 — watching, not striking
 
 **Recommended angle**
 
 > The Kyle Tucker story is a proxy fight about something bigger — the number behind the headline
 
 **Competition:** 1 videos in last 6h · TTS ≈ 5.3h · sources: news
-
-**Status:** RESEARCH
-
-### Ben Shelton — 22/100
-
-**Event:** Ben Shelton: October 27, 2026: Ben Shelton vs Aleksandar Kovacevic: Set 1 Winner Tennis Prediction Market
-
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ben Shelton ben shelton: trinity rodman posts 'telling' social media video after ben shelton breakup filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Alec Baldwin — 19/100
-
-**Event:** Alec Baldwin: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Alec Baldwin alec baldwin: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** RESEARCH
 
