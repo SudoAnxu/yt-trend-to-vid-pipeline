@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3856 · Updated: 13/12/2026, 06:10:29 (Asia/Kolkata)
+Run #3857 · Updated: 13/12/2026, 06:52:17 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,35 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Anthony Davis — 21/100
+### Jake Dickert — 15/100
 
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+**Event:** Jake Dickert: FSU head coach candidate Jake Dickert discussing contract extension
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+12 vs prev run) · spice 10 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Anthony Davis filing that will matter in six months — the detail nobody has explained
+> The Jake Dickert story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Louis Blues — 24/100
+### Tony Dorsett — 27/100
 
-**Event:** Louis Blues: Projected Lineup: Oct. 8 vs. San Jose | St. Louis Blues
+**Event:** Tony Dorsett: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+11 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Louis Blues story is a proxy fight about something bigger — the other side of the fight
+> The Tony Dorsett story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 20 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
+**Competition:** 1 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Travis Hunter — 25/100
+
+**Event:** Travis Hunter: Why are the Jaguars using CB/WR Travis Hunter sparingly?
+
+**Why now:** 2 source lane(s): trends, news · momentum 27 (+21 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Travis Hunter travis hunter: & jordan davis on punching first, finishing the job vs. steelers | media availability story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jordan Davis — 18/100
+
+**Event:** Jordan Davis: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+6 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jordan Davis jordan davis: travis hunter & jordan davis on punching first, finishing the job vs. steelers | media availability story is actually a money story — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
