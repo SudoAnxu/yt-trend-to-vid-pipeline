@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3894 · Updated: 14/12/2026, 00:08:18 (Asia/Kolkata)
+Run #3895 · Updated: 14/12/2026, 00:56:05 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,77 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Dylan Sampson — 28/100
+### Tyler Smith — 19/100
 
-**Event:** Dylan Sampson: Gets Bigger Browns Role vs. Falcons With Quinshon Judkins Ruled Out
+**Event:** Tyler Smith: named Cowboys' 2026 Walter Payton Man of the Year club winner
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Dylan Sampson story is a proxy fight about something bigger — the other side of the fight
+> What the Tyler Smith tyler smith: named cowboys' 2026 walter payton man of the year club winner filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Jayden Daniels — 19/100
+### Walter Payton — 18/100
 
-**Event:** Jayden Daniels: What's next for Jayden Daniels, Commanders after elbow injury?
+**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
 
-**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jayden Daniels jayden daniels: dylan sampson or jayden daniels filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Quincy Williams — 21/100
-
-**Event:** Quincy Williams: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Quincy Williams quincy williams: browns lb quincy williams on what he sees in falcons rb bijan robinson - sports4cle, 12/11/26 filings actually say — line by line — the other side of the fight
+> The Walter Payton story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
-**Status:** ARCHIVED
+**Status:** BOOSTED
 
-### Malik Willis — 22/100
+### Stephen Amell — 25/100
 
-**Event:** Malik Willis: trending now
+**Event:** Stephen Amell: ‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+7 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Malik Willis malik willis: dolphins vs. bears: miami names starting qb against chicago as malik willis eyes his return from ir story is actually a money story — the other side of the fight
-
-**Competition:** 17 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Wade — 23/100
-
-**Event:** Will Wade: SEC frustrated over LSU's RJ Luis: Boycotts of Tigers considered if Will Wade puts ex-St. John's star on court
-
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 11 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Will Wade story is a proxy fight about something bigger — the detail nobody has explained
+> What the Stephen Amell stephen amell: ‘baywatch’s stephen amell reveals wife cassandra jean’s guest role, who “has history” with hobie filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Paul George — 15/100
+
+**Event:** Paul George: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Paul George paul george: (rest) downgraded to out sunday filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
