@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3858 · Updated: 13/12/2026, 07:22:25 (Asia/Kolkata)
+Run #3859 · Updated: 13/12/2026, 07:37:19 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,29 +12,113 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (9)
 
 <details><summary>show</summary>
 
-### John Candy — 17/100
+### Louis City — 17/100
 
-**Event:** John Candy: trending now
+**Event:** Louis City: Minnesota United vs St. Louis City: Major League Soccer stats & head-to-head
 
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the John Candy john candy: trending now filings actually say — line by line — the other side of the fight
+> What the Louis City louis city: 'bought-in' st. louis city takes identity road as usoc, mls cup double hunt continues filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
+
+### Potter' Actor — 27/100
+
+**Event:** Potter' Actor: ‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About 
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 34 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Potter' Actor story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
+
+### Emma Watson — 18/100
+
+**Event:** Emma Watson: ‘Beauty and the Beast’ Star Emma Watson Resurfaces at Armani’s Star-Packed Chateau Marmont Bash
+
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Emma Watson story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Daniel Radcliffe — 16/100
+
+**Event:** Daniel Radcliffe: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-7 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Daniel Radcliffe story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Harry Potter — 15/100
+
+**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
+
+**Why now:** 2 source lane(s): trends, news · momentum 3 (-5 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Harry Potter story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Seth Rogen — 22/100
+
+**Event:** Seth Rogen: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Seth Rogen situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 5.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Olivia Wilde — 17/100
+
+**Event:** Olivia Wilde: Jason Sudeikis reflects on 'complicated' truth behind Olivia Wilde split
+
+**Why now:** 2 source lane(s): news, trends · momentum 3 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Olivia Wilde olivia wilde: seth rogen says he and olivia wilde fundamentally disagree on what the invite's ending means filings actually say — line by line — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+
+**Status:** ARCHIVED
 
 ### Jack Black — 18/100
 
 **Event:** Jack Black: Dwayne Johnson, Jack Black and Danny DeVito in Final ‘Jumanji’ Photos (Exclusive)
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+2 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 20 (-1 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -57,62 +141,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Jim Caviezel — 16/100
-
-**Event:** Jim Caviezel: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jim Caviezel jim caviezel: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 19 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Michael Caine — 14/100
-
-**Event:** Michael Caine: Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-15 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Michael Caine michael caine: ‘it’s just the best christmas film’: fans pay tribute to michael caine at screening of muppets classic story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Michael Caine's — 18/100
-
-**Event:** Michael Caine's: Listen to Michael Caine’s cult 2007 chill-out compilation, ‘Cained’
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Michael Caine's michael caine's: listen to michael caine’s cult 2007 chill-out compilation, ‘cained’ story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Tim Tszyu — 22/100
-
-**Event:** Tim Tszyu: vs. Erislandy Lara live results, round-by-round updates, ring walks for tonight's title fight
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Tim Tszyu tim tszyu: vs. erislandy lara live results, round-by-round updates, ring walks for tonight's title fight filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
