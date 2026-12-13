@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3863 · Updated: 13/12/2026, 10:16:50 (Asia/Kolkata)
+Run #3864 · Updated: 13/12/2026, 10:30:57 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,21 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Charles Oliveira — 12/100
+### Charles Oliveira — 19/100
 
 **Event:** Charles Oliveira: Justin Gaethje not getting paid White House money again, needs to decide on retirement
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Charles Oliveira charles oliveira: mania mailbag: did charles oliveira kill the bmf title? story is actually a money story — the other side of the fight
+> The Charles Oliveira charles oliveira: breaks down in tears remembering late fighter allan nascimento story is actually a money story — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Michelle Obama — 13/100
+
+**Event:** Michelle Obama: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-7 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Michelle Obama story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Alexander Volkanovski — 24/100
+
+**Event:** Alexander Volkanovski: Movsar Evloev thinks UFC 333 fight with Alexander Volkanovski could be 1st UFC finish: ‘Why not?’
+
+**Why now:** 2 source lane(s): news, trends · momentum 15 (-5 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Alexander Volkanovski story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -34,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Robert De: Niro and partner Tiffany host Anupam Kher for lunch in the US, gift him a cap: ‘Fortunate to call you my frien
 
-**Why now:** 1 source lane(s): news · momentum 9 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -48,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Josh Hokit: Video: Josh Hokit drops new rap song targeting Ciryl Gane, Jon Jones, and more ahead of UFC 334 title fight
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-3 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 5.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 5.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Anthony Joshua: Lennox Lewis has made his Tyson Fury vs Anthony Joshua prediction: "He's leading the way"
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-13 vs prev run) · spice 13 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 13 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -71,20 +99,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Pacino Leads Efforts — 22/100
-
-**Event:** Pacino Leads Efforts: ‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Pacino Leads Efforts pacino leads efforts: ‘killing castro’ review: al pacino leads efforts to eliminate the cuban leader in a persuasive thriller filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
