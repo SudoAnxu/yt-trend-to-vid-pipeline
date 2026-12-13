@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3896 · Updated: 14/12/2026, 01:13:08 (Asia/Kolkata)
+Run #3897 · Updated: 14/12/2026, 01:45:16 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,105 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Austin Ekeler — 18/100
+### Carl Granderson — 18/100
 
-**Event:** Austin Ekeler: trending now
+**Event:** Carl Granderson: New Orleans Saints edge rushers Chase Young and Carl Granderson scoring big on pass rush
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Austin Ekeler austin ekeler: trending now filings actually say — line by line — the other side of the fight
+> The Carl Granderson carl granderson: passes chase young for saints’ sack lead story is actually a money story — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
-### David Blough — 20/100
+### Joe Milton — 16/100
 
-**Event:** David Blough: trending now
+**Event:** Joe Milton: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-11 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the David Blough david blough: what commanders lack of offensive identity means for david blough, jayden daniels filings actually say — line by line — the other side of the fight
+> The Joe Milton joe milton: shedeur sanders should be browns' long-term qb; anthony richardson vs. joe milton iii in traits bowl story is actually a money story — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jayden Daniels — 19/100
+### Anthony Richardson — 20/100
 
-**Event:** Jayden Daniels: What's next for Jayden Daniels, Commanders after elbow injury?
+**Event:** Anthony Richardson: Injury Latest Colts
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jayden Daniels jayden daniels: what commanders lack of offensive identity means for david blough, jayden daniels filings actually say — line by line — the other side of the fight
+> The Anthony Richardson anthony richardson: shedeur sanders should be browns' long-term qb; anthony richardson vs. joe milton iii in traits bowl story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 12 videos in last 6h · TTS ≈ 9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Patrick Mahomes — 19/100
+### Mason Graham — 18/100
 
-**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+**Event:** Mason Graham: How Mason Graham, Quincy Williams, and the rest of the Browns defense graded vs. the Panthers
 
-**Why now:** 2 source lane(s): news, trends · momentum 7 (-9 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Patrick Mahomes patrick mahomes: faces a different kind of bengals defense with lou anarumo gone filings actually say — line by line — what happens next
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Matt Patricia — 13/100
-
-**Event:** Matt Patricia: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-21 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Matt Patricia matt patricia: won't return as ohio state defensive coordinator filings actually say — line by line — the other side of the fight
+> What the Mason Graham mason graham: harold fannin, mason graham return to practice for browns filings actually say — line by line — the other side of the fight
 
-**Competition:** 20 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Louis Vuitton — 14/100
-
-**Event:** Louis Vuitton: Taylor Swift watches Chiefs defeat Chargers in cozy red Louis Vuitton bodysuit
-
-**Why now:** 2 source lane(s): news, trends · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Louis Vuitton story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Jerry Rice — 17/100
-
-**Event:** Jerry Rice: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-24 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jerry Rice jerry rice: derrick henry joins jerry rice in nfl history with 9 straight seasons of 1,000 scrimmage yards, 10 tds story is actually a money story — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
