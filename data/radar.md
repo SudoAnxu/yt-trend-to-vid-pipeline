@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3895 · Updated: 14/12/2026, 00:56:05 (Asia/Kolkata)
+Run #3896 · Updated: 14/12/2026, 01:13:08 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,63 +12,105 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Tyler Smith — 19/100
+### Austin Ekeler — 18/100
 
-**Event:** Tyler Smith: named Cowboys' 2026 Walter Payton Man of the Year club winner
+**Event:** Austin Ekeler: trending now
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Tyler Smith tyler smith: named cowboys' 2026 walter payton man of the year club winner filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Walter Payton — 18/100
-
-**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
-
-**Why now:** 2 source lane(s): news, trends · momentum 17 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Walter Payton story is a proxy fight about something bigger — the other side of the fight
+> What the Austin Ekeler austin ekeler: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 4 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
-**Status:** BOOSTED
+**Status:** ARCHIVED
 
-### Stephen Amell — 25/100
+### David Blough — 20/100
 
-**Event:** Stephen Amell: ‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie
+**Event:** David Blough: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Stephen Amell stephen amell: ‘baywatch’s stephen amell reveals wife cassandra jean’s guest role, who “has history” with hobie filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Paul George — 15/100
-
-**Event:** Paul George: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Paul George paul george: (rest) downgraded to out sunday filings actually say — line by line — the other side of the fight
+> What the David Blough david blough: what commanders lack of offensive identity means for david blough, jayden daniels filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jayden Daniels — 19/100
+
+**Event:** Jayden Daniels: What's next for Jayden Daniels, Commanders after elbow injury?
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jayden Daniels jayden daniels: what commanders lack of offensive identity means for david blough, jayden daniels filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Patrick Mahomes — 19/100
+
+**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-9 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Patrick Mahomes patrick mahomes: faces a different kind of bengals defense with lou anarumo gone filings actually say — line by line — what happens next
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Matt Patricia — 13/100
+
+**Event:** Matt Patricia: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-21 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Matt Patricia matt patricia: won't return as ohio state defensive coordinator filings actually say — line by line — the other side of the fight
+
+**Competition:** 20 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Louis Vuitton — 14/100
+
+**Event:** Louis Vuitton: Taylor Swift watches Chiefs defeat Chargers in cozy red Louis Vuitton bodysuit
+
+**Why now:** 2 source lane(s): news, trends · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Louis Vuitton story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Jerry Rice — 17/100
+
+**Event:** Jerry Rice: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-24 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jerry Rice jerry rice: derrick henry joins jerry rice in nfl history with 9 straight seasons of 1,000 scrimmage yards, 10 tds story is actually a money story — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
