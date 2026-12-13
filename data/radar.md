@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3886 · Updated: 13/12/2026, 17:20:54 (Asia/Kolkata)
+Run #3887 · Updated: 13/12/2026, 19:09:44 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,9 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (0)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
+
+### Nick Saban — 24/100
+
+**Event:** Nick Saban: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+13 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Nick Saban nick saban: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 21 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
