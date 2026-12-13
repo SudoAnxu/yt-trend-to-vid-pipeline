@@ -1,0 +1,16 @@
+{
+  "runNo": 3889,
+  "at": "2026-12-13T14:35:13.152Z",
+  "rows": [
+    {
+      "event": "story-jessica-lange",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 26,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
