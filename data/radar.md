@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3901 · Updated: 14/12/2026, 04:29:41 (Asia/Kolkata)
+Run #3902 · Updated: 14/12/2026, 05:02:21 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,49 +12,91 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Anthony Davis — 17/100
+### Walter Payton — 19/100
 
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-13 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Anthony Davis story is a proxy fight about something bigger — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Tracy Jr. — 20/100
-
-**Event:** Tracy Jr.: tyrone tracy jr.
-
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tracy Jr. tracy jr.: inactives: running backs cam skattebo, tyrone tracy jr. return filings actually say — line by line — the other side of the fight
+> The Walter Payton story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.2h · sources: news, trends
 
-**Status:** ARCHIVED
+**Status:** KEPT
 
-### Mike Evans — 20/100
+### Tyler Smith — 19/100
 
-**Event:** Mike Evans: Injury 49ers
+**Event:** Tyler Smith: named Cowboys' 2026 Walter Payton Man of the Year club winner
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (+7 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mike Evans mike evans: 49ers have shot to clinch after mike evans, deebo samuel injury update filings actually say — line by line — the other side of the fight
+> What the Tyler Smith tyler smith: named cowboys' 2026 walter payton man of the year club winner filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Matthew Bergeron — 19/100
+
+**Event:** Matthew Bergeron: named Club Winner for 2026 Walter Payton Man of the Year
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Matthew Bergeron matthew bergeron: named club winner for 2026 walter payton man of the year filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Ben Danford — 32/100
+
+**Event:** Ben Danford: 'We're Ready To Let Him Roll': Why Now Was The Right Time For The Maple Leafs To See What Ben Danford Can Do A
+
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Ben Danford story is a proxy fight about something bigger — the detail nobody has explained
+
+**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: news
+
+**Status:** RESEARCH
+
+### Bobby Burack — 22/100
+
+**Event:** Bobby Burack: Stephen A Smith's 'First Take' is no longer among the most watched shows at ESPN | Bobby Burack
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Bobby Burack bobby burack: stephen a smith's 'first take' is no longer among the most watched shows at espn | bobby burack filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Jerry Rice — 16/100
+
+**Event:** Jerry Rice: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jerry Rice jerry rice: cmc chases jerry rice history as rams arrive at levi's filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
