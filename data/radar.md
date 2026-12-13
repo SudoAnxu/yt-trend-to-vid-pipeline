@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3900 · Updated: 14/12/2026, 03:58:50 (Asia/Kolkata)
+Run #3901 · Updated: 14/12/2026, 04:29:41 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,21 +12,49 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Chris Shula — 25/100
+### Anthony Davis — 17/100
 
-**Event:** Chris Shula: trending now
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+12 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-13 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Chris Shula chris shula: has chance to improve his head-coaching stock vs. 49ers filings actually say — line by line — the other side of the fight
+> The Anthony Davis story is a proxy fight about something bigger — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Tracy Jr. — 20/100
+
+**Event:** Tracy Jr.: tyrone tracy jr.
+
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tracy Jr. tracy jr.: inactives: running backs cam skattebo, tyrone tracy jr. return filings actually say — line by line — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Mike Evans — 20/100
+
+**Event:** Mike Evans: Injury 49ers
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (+7 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mike Evans mike evans: 49ers have shot to clinch after mike evans, deebo samuel injury update filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
