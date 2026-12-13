@@ -1,0 +1,16 @@
+{
+  "runNo": 3892,
+  "at": "2026-12-13T16:50:05.642Z",
+  "rows": [
+    {
+      "event": "story-stephen-king",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
