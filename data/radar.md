@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3874 · Updated: 13/12/2026, 12:49:36 (Asia/Kolkata)
+Run #3875 · Updated: 13/12/2026, 13:11:36 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,15 +12,15 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (8)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Max Verstappen — 14/100
+### Max Verstappen — 15/100
 
 **Event:** Max Verstappen: pips George Russell in closing stages of Azerbaijan GP final practice
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,11 +30,25 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
+### Kevin Feige — 12/100
+
+**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
+
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kevin Feige kevin feige: explains the actual reason disney released endgame: encore & he has a point story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news, trends
+
+**Status:** KEPT
+
 ### James Krause — 17/100
 
 **Event:** James Krause: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · external momentum 11 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Ryan Garcia: ‘Almost like a 50/50 fight’: Oscar De La Hoya talks Ryan Garcia vs Floyd Mayweather and more
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -76,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Chris Hemsworth's: Police investigate break in and theft at Hollywood actor Chris Hemsworth’s Northern Rivers home
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 14 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -90,7 +104,7 @@ Sources this run: trends(40)
 
 **Event:** Jagger Joins Robert: Mick Jagger Joins Robert De Niro on ‘SNL’ for Virgin Mary Sketch
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -99,34 +113,6 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
-
-### Olivia Wilde — 20/100
-
-**Event:** Olivia Wilde: Jason Sudeikis reflects on 'complicated' truth behind Olivia Wilde split
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Olivia Wilde olivia wilde: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 10 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Seth Rogen — 22/100
-
-**Event:** Seth Rogen: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Seth Rogen situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 16 videos in last 6h · TTS ≈ 5.4h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
