@@ -1,0 +1,16 @@
+{
+  "runNo": 3900,
+  "at": "2026-12-13T22:28:50.522Z",
+  "rows": [
+    {
+      "event": "story-chris-shula",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 23,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
