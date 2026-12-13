@@ -1,0 +1,44 @@
+{
+  "runNo": 3860,
+  "at": "2026-12-13T02:34:57.112Z",
+  "rows": [
+    {
+      "event": "story-anthony-davis",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-evan-mobley",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-joe-pyfer",
+      "alert": "ARCHIVE",
+      "opportunity": 27,
+      "momentum": 25,
+      "window": "unknown"
+    },
+    {
+      "event": "story-karl-anthony",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-anthony-towns-",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 10,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
