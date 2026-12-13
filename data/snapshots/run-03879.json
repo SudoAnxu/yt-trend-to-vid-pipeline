@@ -1,0 +1,16 @@
+{
+  "runNo": 3879,
+  "at": "2026-12-13T08:47:07.471Z",
+  "rows": [
+    {
+      "event": "story-james-bond",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 7,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
