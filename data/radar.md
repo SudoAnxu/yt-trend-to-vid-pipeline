@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3898 · Updated: 14/12/2026, 02:38:12 (Asia/Kolkata)
+Run #3899 · Updated: 14/12/2026, 03:34:33 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,79 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Michael Porter — 17/100
+### Greg Olsen — 20/100
 
-**Event:** Michael Porter: trending now
+**Event:** Greg Olsen: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Michael Porter story is a proxy fight about something bigger — the other side of the fight
+> What the Greg Olsen greg olsen: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 13 videos in last 6h · TTS ≈ 7.1h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Bryan Cook — 19/100
+### Travis Kelce — 17/100
 
-**Event:** Bryan Cook: Bengals’ Bryan Cook suffers injury vs. Commanders
+**Event:** Travis Kelce: Taylor Swift Ponzi
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Bryan Cook bryan cook: trending now filings actually say — line by line — the other side of the fight
+> The Travis Kelce travis kelce: even with a retirement decision looming, travis kelce isn’t going anywhere story is actually a money story — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Jim Mora's — 19/100
+### Matthew Stafford — 18/100
 
-**Event:** Jim Mora's: CSU expected to name Montana State’s Brent Vigen as Jim Mora’s replacement, sources say
+**Event:** Matthew Stafford: makes cameo in Taylor Swift's 'Patient Zero' music video
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Jim Mora's jim mora's: csu expected to name montana state’s brent vigen as jim mora’s replacement, sources say filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Jonah Coleman — 32/100
-
-**Event:** Jonah Coleman: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 27 (+17 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jonah Coleman jonah coleman: week 14 preview: what to expect from the broncos rb vs. the jets filings actually say — line by line — the other side of the fight
+> What the Matthew Stafford matthew stafford: rams’ sean mcvay and matthew stafford rumored for espn analyst role filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Nate Wiggins — 21/100
+### Will Be — 15/100
 
-**Event:** Nate Wiggins: trending now
+**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Nate Wiggins nate wiggins: trending now filings actually say — line by line — the other side of the fight
+> The Will Be will be: run game will be crucial in chargers week 14 battle against raiders story is actually a money story — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
