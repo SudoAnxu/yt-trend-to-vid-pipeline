@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3897 · Updated: 14/12/2026, 01:45:16 (Asia/Kolkata)
+Run #3898 · Updated: 14/12/2026, 02:38:12 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,65 +12,79 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Carl Granderson — 18/100
+### Michael Porter — 17/100
 
-**Event:** Carl Granderson: New Orleans Saints edge rushers Chase Young and Carl Granderson scoring big on pass rush
+**Event:** Michael Porter: trending now
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Carl Granderson carl granderson: passes chase young for saints’ sack lead story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Joe Milton — 16/100
-
-**Event:** Joe Milton: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-11 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Joe Milton joe milton: shedeur sanders should be browns' long-term qb; anthony richardson vs. joe milton iii in traits bowl story is actually a money story — the other side of the fight
+> The Michael Porter story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.4h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 7.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Anthony Richardson — 20/100
+### Bryan Cook — 19/100
 
-**Event:** Anthony Richardson: Injury Latest Colts
+**Event:** Bryan Cook: Bengals’ Bryan Cook suffers injury vs. Commanders
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Anthony Richardson anthony richardson: shedeur sanders should be browns' long-term qb; anthony richardson vs. joe milton iii in traits bowl story is actually a money story — the other side of the fight
+> What the Bryan Cook bryan cook: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 9h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Mason Graham — 18/100
+### Jim Mora's — 19/100
 
-**Event:** Mason Graham: How Mason Graham, Quincy Williams, and the rest of the Browns defense graded vs. the Panthers
+**Event:** Jim Mora's: CSU expected to name Montana State’s Brent Vigen as Jim Mora’s replacement, sources say
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Mason Graham mason graham: harold fannin, mason graham return to practice for browns filings actually say — line by line — the other side of the fight
+> What the Jim Mora's jim mora's: csu expected to name montana state’s brent vigen as jim mora’s replacement, sources say filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Jonah Coleman — 32/100
+
+**Event:** Jonah Coleman: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 27 (+17 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jonah Coleman jonah coleman: week 14 preview: what to expect from the broncos rb vs. the jets filings actually say — line by line — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### Nate Wiggins — 21/100
+
+**Event:** Nate Wiggins: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Nate Wiggins nate wiggins: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
 
 
 </details>
