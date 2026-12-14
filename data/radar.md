@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3929 · Updated: 14/12/2026, 15:08:05 (Asia/Kolkata)
+Run #3930 · Updated: 14/12/2026, 15:20:08 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,17 +16,17 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Jason Sudeikis — 25/100
+### Jason Sudeikis — 24/100
 
 **Event:** Jason Sudeikis: ‘Ted Lasso’ Star Jason Sudeikis Goes One-on-One With WNBA Great Breanna Stewart (Watch)
 
-**Why now:** 2 source lane(s): news, trends · momentum 17 (+11 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 16 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Jason Sudeikis jason sudeikis: hannah waddingham gets first lead actress golden globes nod filings actually say — line by line — the other side of the fight
 
-**Competition:** 13 videos in last 6h · TTS ≈ 3.7h · sources: news, trends
+**Competition:** 13 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -34,13 +34,13 @@ Sources this run: trends(40)
 
 **Event:** Hannah Waddingham: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-1 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Hannah Waddingham story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+**Competition:** 8 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
