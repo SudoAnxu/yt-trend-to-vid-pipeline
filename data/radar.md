@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3905 · Updated: 14/12/2026, 06:41:17 (Asia/Kolkata)
+Run #3906 · Updated: 14/12/2026, 07:08:03 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,35 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Russell Wilson — 21/100
+### Kurt Russell — 21/100
 
-**Event:** Russell Wilson: trending now
+**Event:** Kurt Russell: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 27 (+9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Russell Wilson russell wilson: puts josh allen on notice ahead of bills vs. packers, 'it's decision time' filings actually say — line by line — the other side of the fight
+> The Kurt Russell story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Josh Allen's — 16/100
+### Walter Payton — 15/100
 
-**Event:** Josh Allen's: Wife, Hailee Steinfield, Announces Difficult Personal News Before Chargers-Bills
+**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
 
-**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 5 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.8h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Josh Allen's josh allen's: dj moore on his health, josh allen's recent performance, and more filings actually say — line by line — the other side of the fight
+> The Walter Payton story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.8h · sources: news, trends
+
+**Status:** KEPT
+
+### Micah Parsons — 20/100
+
+**Event:** Micah Parsons: No, Pack, no: Missing Micah Parsons, Green Bay ties grim NFL record -- and may currently be NFC's worst team
+
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Micah Parsons micah parsons: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -48,55 +62,13 @@ Sources this run: trends(40)
 
 **Event:** Josh Allen: injury
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Josh Allen josh allen: ‘second guesses decisions’, which nfc team is the scariest to face in the playoffs? | ftf filings actually say — line by line — the other side of the fight
+> What the Josh Allen josh allen: micah parsons is back and coming after josh allen: 'rumble, young man, rumble' filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Anthony Richardson — 16/100
-
-**Event:** Anthony Richardson: Injury Latest Colts
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Anthony Richardson story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Sean Rhyan — 33/100
-
-**Event:** Sean Rhyan: Sunday Night Football: Packers C Sean Rhyan is active for tonight’s game vs. Bills
-
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 13 · risk 64 · external momentum 33 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Sean Rhyan story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
-
-### Matthew Golden — 14/100
-
-**Event:** Matthew Golden: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Matthew Golden matthew golden: christian watson, matthew golden will play week 14 filings actually say — line by line — the other side of the fight
-
-**Competition:** 19 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
