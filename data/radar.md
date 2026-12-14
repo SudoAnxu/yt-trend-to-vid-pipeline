@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3908 · Updated: 14/12/2026, 07:51:38 (Asia/Kolkata)
+Run #3909 · Updated: 14/12/2026, 08:04:29 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
+
+### Joel Huiqui — 20/100
+
+**Event:** Joel Huiqui: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Joel Huiqui joel huiqui: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
 
 ### Matt Lafleur — 17/100
 
 **Event:** Matt Lafleur: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Josh Allen: injury
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,45 +58,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Norman Powell — 24/100
+### John Collins — 19/100
 
-**Event:** Norman Powell: trending now
+**Event:** John Collins: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Norman Powell story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Kevin Zeitler — 22/100
-
-**Event:** Kevin Zeitler: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+5 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kevin Zeitler kevin zeitler: trending now filings actually say — line by line — the other side of the fight
+> What the John Collins john collins: records 19/9/2/2/4 line vs. pacers filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Greg Rousseau — 22/100
-
-**Event:** Greg Rousseau: 2026 NFL midseason awards: Joe Burrow, Greg Rousseau and David Bailey among my selections
-
-**Why now:** 2 source lane(s): news, trends · momentum 13 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Greg Rousseau greg rousseau: bills sack leader greg rousseau (knee) out for snf vs. packers filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 4 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
