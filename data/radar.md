@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3926 · Updated: 14/12/2026, 14:26:21 (Asia/Kolkata)
+Run #3927 · Updated: 14/12/2026, 14:32:10 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,15 +12,15 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Ken Paxton — 19/100
+### Ken Paxton — 16/100
 
 **Event:** Ken Paxton: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-7 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Jeff Bezos: pledged $10 billion to fight climate change in 2020; 6 years later, his Earth Fund is putting
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (+10 vs prev run) · spice 15 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 15 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -62,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Jeff Bezos': Day 1 Families Fund awards $1.25 million to Milwaukee homeless shelter
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -72,17 +72,31 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Malik Nabers — 26/100
+### Terrence Shannon — 19/100
+
+**Event:** Terrence Shannon: Injury: Questionable for Monday
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Terrence Shannon terrence shannon: injury: questionable for monday filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Malik Nabers — 25/100
 
 **Event:** Malik Nabers: Giants vs. Commanders live updates: Malik Nabers TD forces overtime
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-3 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Malik Nabers malik nabers: ny giants’ wr malik nabers played vs. seahawks with 7 stitches in his finger filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
