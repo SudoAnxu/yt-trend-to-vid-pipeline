@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3925 · Updated: 14/12/2026, 14:09:58 (Asia/Kolkata)
+Run #3926 · Updated: 14/12/2026, 14:26:21 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,51 +12,79 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
+
+### Ken Paxton — 19/100
+
+**Event:** Ken Paxton: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (-7 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Ken Paxton ken paxton: attorney general ken paxton secures landmark legal victory requiring tiktok to implement new age ratings to pr filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jeff Bezos — 24/100
+
+**Event:** Jeff Bezos: pledged $10 billion to fight climate change in 2020; 6 years later, his Earth Fund is putting
+
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+10 vs prev run) · spice 15 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Jeff Bezos jeff bezos: and lauren sánchez bezos donate more than $100 million to fight family homelessness filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Diego County — 19/100
+
+**Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
+
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Diego County diego county: jeff bezos and wife donate $2.5 million to san diego county homeless nonprofit filings actually say — line by line — the number behind the headline
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Jeff Bezos' — 22/100
+
+**Event:** Jeff Bezos': Day 1 Families Fund awards $1.25 million to Milwaukee homeless shelter
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Jeff Bezos' story is a proxy fight about something bigger — the number behind the headline
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
 
 ### Malik Nabers — 26/100
 
 **Event:** Malik Nabers: Giants vs. Commanders live updates: Malik Nabers TD forces overtime
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (+17 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Malik Nabers malik nabers: ny giants’ wr malik nabers played vs. seahawks with 7 stitches in his finger filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### John Cleese — 25/100
-
-**Event:** John Cleese: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The John Cleese situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Eric Idle — 26/100
-
-**Event:** Eric Idle: Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 34 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Eric Idle situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
