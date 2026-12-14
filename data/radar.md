@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3915 · Updated: 14/12/2026, 10:40:54 (Asia/Kolkata)
+Run #3916 · Updated: 14/12/2026, 10:54:57 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -12,51 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### James Cameron — 29/100
+### Joe Burrow — 15/100
 
-**Event:** James Cameron: “Fired” ‘Avatar’ Stunt Coordinator Garrett Warren So He’d Start Directing. Now We Have ‘Painter’
+**Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
 
-**Why now:** 1 source lane(s): news · momentum 28 (-5 vs prev run) · spice 20 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the James Cameron james cameron: “fired” ‘avatar’ stunt coordinator garrett warren so he’d start directing. now we have ‘painter’ filings actually say — line by line — what happens next
-
-**Competition:** 24 videos in last 6h · TTS ≈ 2.6h · sources: news
-
-**Status:** RESEARCH
-
-### Robert Eggers — 17/100
-
-**Event:** Robert Eggers: trending now
-
-**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · external momentum 11 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Robert Eggers robert eggers: trending now filings actually say — line by line — the other side of the fight
+> What the Joe Burrow joe burrow: holds steady on kevin patra’s mvp leaderboard filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** RESEARCH
-
-### Robert Eggers' — 24/100
-
-**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
-
-**Why now:** 1 source lane(s): news · momentum 28 (+3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Robert Eggers' story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 8 videos in last 6h · TTS ≈ 4.1h · sources: news
-
-**Status:** KEPT
+**Status:** ARCHIVED
 
 
 </details>
