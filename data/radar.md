@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3928 · Updated: 14/12/2026, 14:57:32 (Asia/Kolkata)
+Run #3929 · Updated: 14/12/2026, 15:08:05 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Owen Wilson — 26/100
+### Jason Sudeikis — 25/100
 
-**Event:** Owen Wilson: Supreme ball-knower Owen Wilson on "Stick" Season 2 and his near eagle on one of golf's most iconic holes
+**Event:** Jason Sudeikis: ‘Ted Lasso’ Star Jason Sudeikis Goes One-on-One With WNBA Great Breanna Stewart (Watch)
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+6 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+11 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Owen Wilson story is a proxy fight about something bigger — the other side of the fight
+> What the Jason Sudeikis jason sudeikis: hannah waddingham gets first lead actress golden globes nod filings actually say — line by line — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 5.9h · sources: news, trends
+**Competition:** 13 videos in last 6h · TTS ≈ 3.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Ken Paxton — 16/100
+### Hannah Waddingham — 27/100
 
-**Event:** Ken Paxton: trending now
+**Event:** Hannah Waddingham: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ken Paxton ken paxton: attorney general ken paxton secures landmark legal victory requiring tiktok to implement new age ratings to pr filings actually say — line by line — the other side of the fight
+> The Hannah Waddingham story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 8 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
