@@ -1,0 +1,16 @@
+{
+  "runNo": 3934,
+  "at": "2026-12-14T12:37:25.710Z",
+  "rows": [
+    {
+      "event": "story-john-cena",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 22,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
