@@ -1,0 +1,16 @@
+{
+  "runNo": 3944,
+  "at": "2026-12-14T21:57:41.553Z",
+  "rows": [
+    {
+      "event": "story-james-comey",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
