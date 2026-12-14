@@ -1,0 +1,23 @@
+{
+  "runNo": 3910,
+  "at": "2026-12-14T02:53:07.871Z",
+  "rows": [
+    {
+      "event": "story-luis-romo",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 19,
+      "window": "closed"
+    },
+    {
+      "event": "story-joel-huiqui",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 26,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
