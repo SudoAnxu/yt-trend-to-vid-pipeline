@@ -1,0 +1,16 @@
+{
+  "runNo": 3936,
+  "at": "2026-12-14T15:22:59.462Z",
+  "rows": [
+    {
+      "event": "story-netflix-says-subscribers",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

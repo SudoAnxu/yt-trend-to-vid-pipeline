@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3935 · Updated: 14/12/2026, 20:06:31 (Asia/Kolkata)
+Run #3936 · Updated: 14/12/2026, 20:52:59 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,65 +12,23 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Emma Watson — 21/100
+### Netflix Says Subscribers — 19/100
 
-**Event:** Emma Watson: ‘Beauty and the Beast’ Star Emma Watson Resurfaces at Armani’s Star-Packed Chateau Marmont Bash
+**Event:** Netflix Says Subscribers: Stuck Around After Its Latest Price Increase. Here's What I Think of the Stock Now.
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+6 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Emma Watson story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Daniel Radcliffe — 16/100
-
-**Event:** Daniel Radcliffe: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Daniel Radcliffe story is a proxy fight about something bigger — the other side of the fight
+> What the Netflix Says Subscribers netflix says subscribers: stuck around after its latest price increase. here's what i think of the stock now. filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
-
-### Harry Potter — 16/100
-
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (+2 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Harry Potter story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Be — 17/100
-
-**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
-
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Will Be will be: if the stock market crashes in 2027, history says these investors will be the biggest winners filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
