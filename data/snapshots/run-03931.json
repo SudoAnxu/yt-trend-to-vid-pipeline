@@ -1,0 +1,44 @@
+{
+  "runNo": 3931,
+  "at": "2026-12-14T10:08:25.453Z",
+  "rows": [
+    {
+      "event": "story-mason-county",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-get",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-jason-sudeikis",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 15,
+      "window": "closed"
+    },
+    {
+      "event": "story-hannah-waddingham",
+      "alert": "ARCHIVE",
+      "opportunity": 27,
+      "momentum": 17,
+      "window": "closed"
+    },
+    {
+      "event": "story-michael-burry-s",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
