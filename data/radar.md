@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3922 · Updated: 14/12/2026, 12:53:37 (Asia/Kolkata)
+Run #3923 · Updated: 14/12/2026, 13:41:07 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,15 +12,57 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
+
+### Robert De — 24/100
+
+**Event:** Robert De: Niro and partner Tiffany host Anupam Kher for lunch in the US, gift him a cap: ‘Fortunate to call you my frien
+
+**Why now:** 1 source lane(s): news · momentum 25 (+15 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Robert De robert de: saturday night live: robert de niro returns and mick jagger cameos in fun festive episode filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: news
+
+**Status:** ARCHIVED
+
+### Robert Downey — 18/100
+
+**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
+
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+10 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Robert Downey robert downey: what simu liu said about robert downey jr. amid that viral ‘avengers: doomsday’ clip story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Alan Jones — 25/100
+
+**Event:** Alan Jones: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 6 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Alan Jones alan jones: ‘money, desperation, opportunism’ behind alan jones allegations, defence says in closing submissions filings actually say — line by line — the number behind the headline
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### John Legend — 18/100
 
 **Event:** John Legend: Mariah Carey, Lainey Wilson and John Legend to perform ahead of Super Bowl LXI kickoff
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -29,76 +71,6 @@ Sources this run: trends(39)
 **Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
-
-### Ricardo Fastlicht — 26/100
-
-**Event:** Ricardo Fastlicht: ¿Quién es Ricardo Fastlicht? Perfil del actor detrás de Dr. Kaboom, ganador de ¿Quién es la Máscara? 2026
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Ricardo Fastlicht story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Austin Butler — 21/100
-
-**Event:** Austin Butler: See Michael B. Jordan, Austin Butler in 1st look at 'Miami Vice '85'
-
-**Why now:** 2 source lane(s): news, trends · momentum 19 (-2 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Austin Butler austin butler: shows off his muscles in tight t-shirt on ‘miami vice ’85’ set (photos) filings actually say — line by line — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Kevin Feige — 15/100
-
-**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Kevin Feige story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.4h · sources: news, trends
-
-**Status:** KEPT
-
-### Robert Downey — 14/100
-
-**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
-
-**Why now:** 2 source lane(s): news, trends · momentum 4 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Robert Downey story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Chris Evans — 13/100
-
-**Event:** Chris Evans: Avengers: Doomsday Star Chris Evans On The Steve Rogers Pitches He Rejected And His Doctor Doom Rematch
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Chris Evans story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
