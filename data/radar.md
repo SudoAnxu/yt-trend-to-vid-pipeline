@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3914 · Updated: 14/12/2026, 10:17:13 (Asia/Kolkata)
+Run #3915 · Updated: 14/12/2026, 10:40:54 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -20,13 +20,13 @@ Sources this run: trends(40)
 
 **Event:** James Cameron: “Fired” ‘Avatar’ Stunt Coordinator Garrett Warren So He’d Start Directing. Now We Have ‘Painter’
 
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 20 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (-5 vs prev run) · spice 20 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the James Cameron james cameron: “fired” ‘avatar’ stunt coordinator garrett warren so he’d start directing. now we have ‘painter’ filings actually say — line by line — what happens next
 
-**Competition:** 24 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 24 videos in last 6h · TTS ≈ 2.6h · sources: news
 
 **Status:** RESEARCH
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Robert Eggers: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · external momentum 11 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -44,19 +44,19 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Robert Eggers' — 21/100
+### Robert Eggers' — 24/100
 
 **Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
 
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (+3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Robert Eggers' story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 4.5h · sources: news
+**Competition:** 8 videos in last 6h · TTS ≈ 4.1h · sources: news
 
-**Status:** RESEARCH
+**Status:** KEPT
 
 
 </details>

@@ -1,0 +1,30 @@
+{
+  "runNo": 3915,
+  "at": "2026-12-14T05:10:53.170Z",
+  "rows": [
+    {
+      "event": "story-james-cameron",
+      "alert": "ARCHIVE",
+      "opportunity": 29,
+      "momentum": 28,
+      "window": "closed"
+    },
+    {
+      "event": "story-robert-eggers",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 11,
+      "window": "unknown"
+    },
+    {
+      "event": "story-robert-eggers-",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
