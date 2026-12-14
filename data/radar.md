@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3939 · Updated: 14/12/2026, 23:23:15 (Asia/Kolkata)
+Run #3940 · Updated: 14/12/2026, 23:39:29 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Jake Gyllenhaal's: 123-Minute Sci-Fi Action Thriller Is Officially the Biggest Movie on Netflix
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,19 +30,33 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Kate Winslet — 18/100
+### Kate Winslet — 17/100
 
 **Event:** Kate Winslet: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-19 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+11 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Kate Winslet kate winslet: ‘the lord of the rings: hunt for gollum’ trailer: kate winslet, anya taylor-joy & more are on a quest story is actually a money story — the other side of the fight
+> The Kate Winslet kate winslet: teaser for 'the lord of the rings' prequel 'the hunt for gollum' gives 1st look at newcomers kate winslet, any story is actually a money story — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### Rodney Rice — 21/100
+
+**Event:** Rodney Rice: scores 20 in return as No. 22 Southern Cal beats No. 8 Texas Tech 69-63
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Rodney Rice rodney rice: scores 20 in return as no. 22 southern cal beats no. 8 texas tech 69-63 story is actually a money story — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
