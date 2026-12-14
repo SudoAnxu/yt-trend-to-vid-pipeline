@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3906 · Updated: 14/12/2026, 07:08:03 (Asia/Kolkata)
+Run #3907 · Updated: 14/12/2026, 07:32:34 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,49 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Kurt Russell — 21/100
+### Greg Rousseau — 22/100
 
-**Event:** Kurt Russell: trending now
+**Event:** Greg Rousseau: 2026 NFL midseason awards: Joe Burrow, Greg Rousseau and David Bailey among my selections
 
-**Why now:** 2 source lane(s): trends, news · momentum 27 (+9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+7 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Kurt Russell story is a proxy fight about something bigger — the other side of the fight
+> What the Greg Rousseau greg rousseau: bills sack leader greg rousseau (knee) out for snf vs. packers filings actually say — line by line — the other side of the fight
 
-**Competition:** 13 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
+**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Walter Payton — 15/100
+### Kevin Zeitler — 23/100
 
-**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
+**Event:** Kevin Zeitler: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.8h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Walter Payton story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.8h · sources: news, trends
-
-**Status:** KEPT
-
-### Micah Parsons — 20/100
-
-**Event:** Micah Parsons: No, Pack, no: Missing Micah Parsons, Green Bay ties grim NFL record -- and may currently be NFC's worst team
-
-**Why now:** 2 source lane(s): trends, news · momentum 24 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Micah Parsons micah parsons: trending now story is actually a money story — the other side of the fight
+> What the Kevin Zeitler kevin zeitler: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -62,13 +48,13 @@ Sources this run: trends(40)
 
 **Event:** Josh Allen: injury
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Josh Allen josh allen: micah parsons is back and coming after josh allen: 'rumble, young man, rumble' filings actually say — line by line — the other side of the fight
+> The Josh Allen josh allen: sends wife hailee steinfeld emotional message on her birthday story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
