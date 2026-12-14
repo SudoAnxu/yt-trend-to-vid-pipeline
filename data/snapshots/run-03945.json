@@ -1,0 +1,23 @@
+{
+  "runNo": 3945,
+  "at": "2026-12-14T23:12:31.283Z",
+  "rows": [
+    {
+      "event": "story-josh-cameron",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 26,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-happen",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
