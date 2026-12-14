@@ -1,0 +1,16 @@
+{
+  "runNo": 3941,
+  "at": "2026-12-14T19:55:28.264Z",
+  "rows": [
+    {
+      "event": "story-ryan-williams",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 9,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
