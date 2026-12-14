@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3918 · Updated: 14/12/2026, 11:28:47 (Asia/Kolkata)
+Run #3919 · Updated: 14/12/2026, 12:08:16 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,23 +12,37 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Josh Downs' — 23/100
+### Kevin Feige — 16/100
 
-**Event:** Josh Downs': 5 Colts Things: Josh Downs' chemistry with Daniel Jones shines, DeForest Buckner dominates, Cowboys-Ravens gam
+**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (-6 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 21 (+9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Josh Downs' josh downs': fantasy football week 14 start ‘em, sit ‘em: josh downs vs. jakobi meyers story is actually a money story — the other side of the fight
+> The Kevin Feige kevin feige: says endgame encore was a big-screen memory jog story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
-**Status:** ARCHIVED
+**Status:** BOOSTED
+
+### Jordan Carrillo — 23/100
+
+**Event:** Jordan Carrillo: ¿Revancha o mal augurio? Jordan Carrillo vs. Cruz Azul
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Jordan Carrillo jordan carrillo: ¿revancha o mal augurio? jordan carrillo vs. cruz azul filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
 
 
 </details>
