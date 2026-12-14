@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3912 · Updated: 14/12/2026, 09:36:50 (Asia/Kolkata)
+Run #3913 · Updated: 14/12/2026, 10:02:30 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,31 +16,31 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Jennifer Garner — 19/100
+### Robert Eggers' — 22/100
 
-**Event:** Jennifer Garner: Ben Affleck Explains Shared Custody Arrangement With Ex-Wife Jennifer Garner Over Their 3 Kids
+**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jennifer Garner jennifer garner: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 13 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Ben Affleck — 21/100
-
-**Event:** Ben Affleck: Reveals Sudden Casting Change Behind His New Netflix Crime Thriller
-
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+15 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Ben Affleck ben affleck: and jennifer garner attend a holiday party with son samuel filings actually say — line by line — the other side of the fight
+> The Robert Eggers' story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 8 videos in last 6h · TTS ≈ 5.3h · sources: news
+
+**Status:** RESEARCH
+
+### Michael Porter — 18/100
+
+**Event:** Michael Porter: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Michael Porter story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 7.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -76,7 +76,7 @@ Sources this run: trends(39)
 
 **Event:** Adam Driver: Says “the Ship Has Sailed” on Playing Kylo Ren: “No More ‘Star Wars'”
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 7.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 7.4h − 2.5h buffer)
 
 **Recommended angle**
 
