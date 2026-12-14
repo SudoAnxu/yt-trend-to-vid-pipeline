@@ -1,0 +1,44 @@
+{
+  "runNo": 3908,
+  "at": "2026-12-14T02:21:37.448Z",
+  "rows": [
+    {
+      "event": "story-matt-lafleur",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-josh-allen",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 21,
+      "window": "closed"
+    },
+    {
+      "event": "story-norman-powell",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 12,
+      "window": "closed"
+    },
+    {
+      "event": "story-kevin-zeitler",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 21,
+      "window": "closed"
+    },
+    {
+      "event": "story-greg-rousseau",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 13,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
