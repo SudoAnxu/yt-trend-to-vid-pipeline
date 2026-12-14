@@ -1,0 +1,16 @@
+{
+  "runNo": 3918,
+  "at": "2026-12-14T05:58:47.029Z",
+  "rows": [
+    {
+      "event": "story-josh-downs-",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 12,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
