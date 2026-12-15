@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3973 · Updated: 15/12/2026, 20:14:33 (Asia/Kolkata)
+Run #3974 · Updated: 15/12/2026, 20:26:17 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
@@ -30,39 +30,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Will Be — 16/100
-
-**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
-
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Will Be will be: “raiders will be back drafting number one within a couple of years”: fox radio host spells doom for fernando m story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news
-
-**Status:** ARCHIVED
-
-### Radio Host — 18/100
-
-**Event:** Radio Host: “Raiders Will Be Back Drafting Number One Within a Couple of Years”: FOX Radio Host Spells Doom for Fernando M
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Radio Host radio host: “raiders will be back drafting number one within a couple of years”: fox radio host spells doom for fernando m story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
 ### Creator Loses Trust — 21/100
 
 **Event:** Creator Loses Trust: Kodansha Ends Nakayoshi Manga After Creator Loses Trust
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -72,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### After Creator — 22/100
+### After Creator — 15/100
 
 **Event:** After Creator: Kodansha Ends Nakayoshi Manga After Creator Loses Trust
 
-**Why now:** 1 source lane(s): news · momentum 27 (+8 vs prev run) · spice 14 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (-12 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -84,7 +56,21 @@ Sources this run: trends(40)
 
 **Competition:** 24 videos in last 6h · TTS ≈ 3.7h · sources: news
 
-**Status:** BOOSTED
+**Status:** ARCHIVED
+
+### Irving Meltdown — 19/100
+
+**Event:** Irving Meltdown: Bucky Irving Meltdown Moves To Social Media
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Irving Meltdown irving meltdown: bucky irving meltdown moves to social media filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
