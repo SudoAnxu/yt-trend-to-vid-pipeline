@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3950 · Updated: 15/12/2026, 10:06:26 (Asia/Kolkata)
+Run #3951 · Updated: 15/12/2026, 11:02:14 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,35 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Mason Rudolph — 16/100
+### Will Smith — 16/100
 
-**Event:** Mason Rudolph: Steelers' Aaron Rodgers replaced by Mason Rudolph vs Bengals on SNF
+**Event:** Will Smith: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-9 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mason Rudolph mason rudolph: steelers insider reveals potential $20 million quarterback plan for mason rudolph, drew allar, and will howard filings actually say — line by line — the number behind the headline
+> What the Will Smith will smith: nets goal for sharks filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Will Howard — 19/100
+### Kevin Hart — 20/100
 
-**Event:** Will Howard: trending now
+**Event:** Kevin Hart: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+9 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Will Howard will howard: steelers insider reveals potential $20 million quarterback plan for mason rudolph, drew allar, and will howard filings actually say — line by line — the number behind the headline
+> What the Kevin Hart kevin hart: hilariously surprises dwayne johnson while dressed as his childhood self from viral photo (exclusive) filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jake Laravia — 17/100
+
+**Event:** Jake Laravia: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jake Laravia jake laravia: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** ARCHIVED
+
+### Austin Reaves — 23/100
+
+**Event:** Austin Reaves: Matisse Thybulle Knows Guarding Luka Doncic & Austin Reaves In Practice Will Make Him Better
+
+**Why now:** 2 source lane(s): news, trends · momentum 24 (+10 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Austin Reaves story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Ted Hurst — 20/100
+
+**Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
+
+**Why now:** 1 source lane(s): news · momentum 27 (+8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ted Hurst ted hurst: week 15 fantasy football waiver wire: ted hurst iii leads pickups for the first week of the playoffs story is actually a money story — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 8.3h · sources: news
 
 **Status:** ARCHIVED
 
