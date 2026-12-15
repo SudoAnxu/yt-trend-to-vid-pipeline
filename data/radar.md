@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3951 · Updated: 15/12/2026, 11:02:14 (Asia/Kolkata)
+Run #3952 · Updated: 15/12/2026, 11:15:43 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -12,15 +12,29 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
+
+### Trevor Lawrence — 23/100
+
+**Event:** Trevor Lawrence: WATCH: Trevor Lawrence connects with Josh Cameron for TD vs Patriots
+
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Trevor Lawrence trevor lawrence: concussion filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### Will Smith — 16/100
 
 **Event:** Will Smith: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(39)
 
 **Event:** Kevin Hart: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (+9 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 22 (-2 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -55,34 +69,6 @@ Sources this run: trends(39)
 > What the Jake Laravia jake laravia: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** ARCHIVED
-
-### Austin Reaves — 23/100
-
-**Event:** Austin Reaves: Matisse Thybulle Knows Guarding Luka Doncic & Austin Reaves In Practice Will Make Him Better
-
-**Why now:** 2 source lane(s): news, trends · momentum 24 (+10 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Austin Reaves story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Ted Hurst — 20/100
-
-**Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
-
-**Why now:** 1 source lane(s): news · momentum 27 (+8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Ted Hurst ted hurst: week 15 fantasy football waiver wire: ted hurst iii leads pickups for the first week of the playoffs story is actually a money story — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 8.3h · sources: news
 
 **Status:** ARCHIVED
 
