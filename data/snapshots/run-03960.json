@@ -1,0 +1,23 @@
+{
+  "runNo": 3960,
+  "at": "2026-12-15T10:31:25.750Z",
+  "rows": [
+    {
+      "event": "story-victor-hugo",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-jake-dunn",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
