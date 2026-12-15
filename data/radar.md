@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3964 · Updated: 15/12/2026, 17:18:41 (Asia/Kolkata)
+Run #3965 · Updated: 15/12/2026, 17:39:19 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,15 +16,15 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Robert Strombachs — 23/100
+### Victor Hugo — 23/100
 
-**Event:** Robert Strombachs: December 15, 2026: Fitriadi M Rifqi vs Robert Strombachs Tennis Prediction Market
+**Event:** Victor Hugo: December 14, 2026: Nicolas Kicker vs Victor Hugo Remondy Pagotto Tennis Prediction Market
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Robert Strombachs story is a proxy fight about something bigger — the other side of the fight
+> The Victor Hugo story is a proxy fight about something bigger — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
