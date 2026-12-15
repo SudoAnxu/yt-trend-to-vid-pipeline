@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3965 · Updated: 15/12/2026, 17:39:19 (Asia/Kolkata)
+Run #3966 · Updated: 15/12/2026, 17:50:03 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,21 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Victor Hugo — 23/100
+### Lee Hyun-joo — 27/100
 
-**Event:** Victor Hugo: December 14, 2026: Nicolas Kicker vs Victor Hugo Remondy Pagotto Tennis Prediction Market
+**Event:** Lee Hyun-joo: “Heartbroken to Have Disappointed You” ... Kim Jong-hyeon Apologizes to Fans After Confirming Relationship Wit
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 14 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Victor Hugo story is a proxy fight about something bigger — the other side of the fight
+> The Lee Hyun-joo lee hyun-joo: “heartbroken to have disappointed you” ... kim jong-hyeon apologizes to fans after confirming relationship wit story is actually a money story — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 19 videos in last 6h · TTS ≈ 6.6h · sources: news
+
+**Status:** RESEARCH
+
+### Nathan Leftenant — 20/100
+
+**Event:** Nathan Leftenant: , co-founder of legendary funk group Cameo, dies at 73
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Nathan Leftenant nathan leftenant: , co-founder of legendary funk group cameo, dies at 73 filings actually say — line by line — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** RESEARCH
 
