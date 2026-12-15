@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #3949 · Updated: 15/12/2026, 09:27:14 (Asia/Kolkata)
+Run #3950 · Updated: 15/12/2026, 10:06:26 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,31 +16,31 @@ Sources this run: trends(38)
 
 <details><summary>show</summary>
 
-### Will Trump — 26/100
+### Mason Rudolph — 16/100
 
-**Event:** Will Trump: Insult a G20 Leader? Crypto Punters Wager as President Mocks ‘Long’ Speeches, Asks Guests to Stay ‘Silent’
+**Event:** Mason Rudolph: Steelers' Aaron Rodgers replaced by Mason Rudolph vs Bengals on SNF
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 11 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Will Trump will trump: insult a g20 leader? crypto punters wager as president mocks ‘long’ speeches, asks guests to stay ‘silent’ filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Norman Powell — 17/100
-
-**Event:** Norman Powell: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-9 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Norman Powell norman powell: trending now filings actually say — line by line — the other side of the fight
+> What the Mason Rudolph mason rudolph: steelers insider reveals potential $20 million quarterback plan for mason rudolph, drew allar, and will howard filings actually say — line by line — the number behind the headline
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Will Howard — 19/100
+
+**Event:** Will Howard: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Will Howard will howard: steelers insider reveals potential $20 million quarterback plan for mason rudolph, drew allar, and will howard filings actually say — line by line — the number behind the headline
+
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
