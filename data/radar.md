@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3985 · Updated: 16/12/2026, 01:58:36 (Asia/Kolkata)
+Run #3986 · Updated: 16/12/2026, 02:32:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 

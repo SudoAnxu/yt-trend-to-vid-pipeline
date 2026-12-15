@@ -1,0 +1,8 @@
+{
+  "runNo": 3986,
+  "at": "2026-12-15T21:02:28.329Z",
+  "rows": [],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
