@@ -1,0 +1,16 @@
+{
+  "runNo": 3964,
+  "at": "2026-12-15T11:48:41.189Z",
+  "rows": [
+    {
+      "event": "story-robert-strombachs",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
