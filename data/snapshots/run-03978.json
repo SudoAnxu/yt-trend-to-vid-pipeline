@@ -1,0 +1,44 @@
+{
+  "runNo": 3978,
+  "at": "2026-12-15T15:55:06.139Z",
+  "rows": [
+    {
+      "event": "story-shane-beamer",
+      "alert": "ARCHIVE",
+      "opportunity": 12,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-colin-farrell",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-lincoln-lawyer-creator",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 16,
+      "window": "unknown"
+    },
+    {
+      "event": "story-lawyer-creator",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 16,
+      "window": "unknown"
+    },
+    {
+      "event": "story-creator-officially",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 16,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
