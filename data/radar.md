@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3974 · Updated: 15/12/2026, 20:26:17 (Asia/Kolkata)
+Run #3975 · Updated: 15/12/2026, 20:30:34 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
@@ -30,11 +30,67 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
+### Lincoln Lawyer' Creator — 22/100
+
+**Event:** Lincoln Lawyer' Creator: ‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Lincoln Lawyer' Creator situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
+
+**Status:** RESEARCH
+
+### Lawyer' Creator — 22/100
+
+**Event:** Lawyer' Creator: ‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Lawyer' Creator situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
+
+**Status:** RESEARCH
+
+### Creator Officially — 22/100
+
+**Event:** Creator Officially: ‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Creator Officially situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
+
+**Status:** RESEARCH
+
+### Damaging Creator's — 21/100
+
+**Event:** Damaging Creator's: Kodansha’s New Nakayoshi Shojo Manga Canceled After Just Two Chapters; Editors Apologize for Damaging Creator’
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Damaging Creator's situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
+
+**Status:** RESEARCH
+
 ### Creator Loses Trust — 21/100
 
 **Event:** Creator Loses Trust: Kodansha Ends Nakayoshi Manga After Creator Loses Trust
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 5 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -44,11 +100,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### After Creator — 15/100
+### After Creator — 16/100
 
 **Event:** After Creator: Kodansha Ends Nakayoshi Manga After Creator Loses Trust
 
-**Why now:** 1 source lane(s): news · momentum 15 (-12 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -62,7 +118,7 @@ Sources this run: trends(40)
 
 **Event:** Irving Meltdown: Bucky Irving Meltdown Moves To Social Media
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
