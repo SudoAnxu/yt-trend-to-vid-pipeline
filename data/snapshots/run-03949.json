@@ -1,0 +1,23 @@
+{
+  "runNo": 3949,
+  "at": "2026-12-15T03:57:14.322Z",
+  "rows": [
+    {
+      "event": "story-will-trump",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-norman-powell",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 8,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
