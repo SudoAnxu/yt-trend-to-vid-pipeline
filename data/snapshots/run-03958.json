@@ -1,0 +1,8 @@
+{
+  "runNo": 3958,
+  "at": "2026-12-15T09:06:55.084Z",
+  "rows": [],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
