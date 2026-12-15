@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3980 · Updated: 15/12/2026, 21:54:26 (Asia/Kolkata)
+Run #3981 · Updated: 15/12/2026, 22:25:35 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,15 +12,71 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Shane Beamer — 13/100
+### Diego Lopes — 17/100
+
+**Event:** Diego Lopes: Do Amazonas para o UFC: Modestino Rodrigues busca seguir os passos de Aldo e Diego Lopes
+
+**Why now:** 1 source lane(s): news · momentum 24 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Diego Lopes story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** BOOSTED
+
+### Alex Pereira — 14/100
+
+**Event:** Alex Pereira: UFC 335’s Alex Pereira reveals why he approached Josh Hokit after ugly mom trash talk — ‘I just want peace’
+
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Alex Pereira story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Mark Harmon — 15/100
+
+**Event:** Mark Harmon: What To Watch Tuesday: Mark Harmon, Michael Weatherly, And LL COOL J Return To The NCIS Franchise
+
+**Why now:** 2 source lane(s): news, trends · momentum 5 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mark Harmon mark harmon: ncis cbs mark harmon news filings actually say — line by line — the other side of the fight
+
+**Competition:** 15 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Mark Harmon's — 20/100
+
+**Event:** Mark Harmon's: 'NCIS: Origins' Premiere Sneak Peek: Mark Harmon's Gibbs Gets Shot! (Exclusive)
+
+**Why now:** 1 source lane(s): news · momentum 28 (+15 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mark Harmon's mark harmon's: cbs is cutting mark harmon's ncis comeback short after just 10 episodes filings actually say — line by line — the other side of the fight
+
+**Competition:** 22 videos in last 6h · TTS ≈ 3.4h · sources: news
+
+**Status:** ARCHIVED
+
+### Shane Beamer — 14/100
 
 **Event:** Shane Beamer: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -29,90 +85,6 @@ Sources this run: trends(40)
 **Competition:** 9 videos in last 6h · TTS ≈ 7.5h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Don Coffey — 22/100
-
-**Event:** Don Coffey: Superdrag Split With Founding Drummer Don Coffey Jr.
-
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 64 · external momentum 25 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Don Coffey don coffey: superdrag split with founding drummer don coffey jr. filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Bryan Armen — 22/100
-
-**Event:** Bryan Armen: Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen Graham
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Bryan Armen bryan armen: javokhir sindarov is the world chess champion. now bring on magnus carlsen | bryan armen graham filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Colin Farrell — 25/100
-
-**Event:** Colin Farrell: Taylor Swift Drops New 13-Second ‘Patient Zero’ Music Video Tease Featuring Dakota Johnson and Colin Farrell
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Colin Farrell situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 16 videos in last 6h · TTS ≈ 5.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Lincoln Lawyer' Creator — 22/100
-
-**Event:** Lincoln Lawyer' Creator: ‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation
-
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 9 · risk 64 · external momentum 16 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Lincoln Lawyer' Creator situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** KEPT
-
-### Lawyer' Creator — 22/100
-
-**Event:** Lawyer' Creator: ‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation
-
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 9 · risk 64 · external momentum 16 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Lawyer' Creator situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** KEPT
-
-### Creator Officially — 22/100
-
-**Event:** Creator Officially: ‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation
-
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 9 · risk 64 · external momentum 16 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Creator Officially situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** KEPT
 
 
 </details>
