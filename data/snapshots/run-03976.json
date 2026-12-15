@@ -1,0 +1,37 @@
+{
+  "runNo": 3976,
+  "at": "2026-12-15T15:21:28.990Z",
+  "rows": [
+    {
+      "event": "story-colin-farrell",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-lincoln-lawyer-creator",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 18,
+      "window": "unknown"
+    },
+    {
+      "event": "story-lawyer-creator",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 18,
+      "window": "unknown"
+    },
+    {
+      "event": "story-creator-officially",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 18,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
