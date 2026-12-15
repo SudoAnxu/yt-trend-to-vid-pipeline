@@ -1,0 +1,37 @@
+{
+  "runNo": 3984,
+  "at": "2026-12-15T20:05:26.181Z",
+  "rows": [
+    {
+      "event": "story-alex-pretti",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 27,
+      "window": "closed"
+    },
+    {
+      "event": "story-jeremy-pruitt",
+      "alert": "ARCHIVE",
+      "opportunity": 29,
+      "momentum": 36,
+      "window": "unknown"
+    },
+    {
+      "event": "story-mark-mitchell",
+      "alert": "ARCHIVE",
+      "opportunity": 29,
+      "momentum": 36,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-hammond",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 23,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
