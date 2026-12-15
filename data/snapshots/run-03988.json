@@ -1,0 +1,16 @@
+{
+  "runNo": 3988,
+  "at": "2026-12-15T22:22:41.650Z",
+  "rows": [
+    {
+      "event": "story-david-taylor",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
