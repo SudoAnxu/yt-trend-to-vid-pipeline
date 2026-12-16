@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4021 · Updated: 16/12/2026, 14:27:35 (Asia/Kolkata)
+Run #4022 · Updated: 16/12/2026, 14:39:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 14 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,31 +30,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Hugh Jackman — 21/100
+### Hugh Jackman — 22/100
 
 **Event:** Hugh Jackman: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+4 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Hugh Jackman hugh jackman: seals the deal on the $28.75 million sale of his manhattan apartment filings actually say — line by line — the number behind the headline
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Hugh Jackman's — 14/100
-
-**Event:** Hugh Jackman's: Gritty 126-Minute Thriller Is Officially HBO Max's Biggest Streaming Hit
-
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Hugh Jackman's hugh jackman's: perry street triplex sells for $28.75m filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
 
 **Status:** ARCHIVED
 
