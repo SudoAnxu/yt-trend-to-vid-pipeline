@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4015 · Updated: 16/12/2026, 13:15:13 (Asia/Kolkata)
+Run #4016 · Updated: 16/12/2026, 13:27:06 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,37 +12,79 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Kristen Stewart — 17/100
+### Hugh Jackman — 24/100
 
-**Event:** Kristen Stewart: trending now
+**Event:** Hugh Jackman: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · external momentum 10 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Kristen Stewart kristen stewart: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** RESEARCH
-
-### Justin Bieber's — 26/100
-
-**Event:** Justin Bieber's: Golf, cigars and helicopters: Justin Bieber's ultimate NZ boys' trip
-
-**Why now:** 1 source lane(s): news · momentum 19 (-1 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+2 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Justin Bieber's justin bieber's: target shoppers fight over justin bieber's $25 earbuds in viral video filings actually say — line by line — the other side of the fight
+> What the Hugh Jackman hugh jackman: seals the deal on the $28.75 million sale of his manhattan apartment filings actually say — line by line — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### Hugh Jackman's — 15/100
+
+**Event:** Hugh Jackman's: Gritty 126-Minute Thriller Is Officially HBO Max's Biggest Streaming Hit
+
+**Why now:** 1 source lane(s): news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Hugh Jackman's hugh jackman's: perry street triplex sells for $28.75m filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
+
+**Status:** ARCHIVED
+
+### Anthony Davis — 14/100
+
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Anthony Davis story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Wanda Maximoff's — 23/100
+
+**Event:** Wanda Maximoff's: Meet Speed, Vision and Wanda Maximoff’s Supersonic Son
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Wanda Maximoff's story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** ARCHIVED
+
+### James Fredrick — 19/100
+
+**Event:** James Fredrick: Plummer Obituary Dec 7, 2026 - Altogether
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the James Fredrick james fredrick: plummer obituary dec 7, 2026 - altogether filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
