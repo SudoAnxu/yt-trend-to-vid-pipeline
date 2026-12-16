@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4026 · Updated: 16/12/2026, 15:12:03 (Asia/Kolkata)
+Run #4027 · Updated: 16/12/2026, 15:26:06 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,21 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Ted Hurst — 17/100
+### Chris Hemsworth — 19/100
+
+**Event:** Chris Hemsworth: ‘Thor’ Meets ‘The Iron Man’: Chris Hemsworth Gets Surprise Visit From Rodtang While Filming In Thailand
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Chris Hemsworth chris hemsworth: and elsa pataky’s avengers: doomsday premiere date night will leave you thunderstruck filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Will Leave — 19/100
+
+**Event:** Will Leave: Dustin May Reportedly Lands White Sox Contract, Will Leave WS Champion Brewers in MLB FA
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Will Leave will leave: chris hemsworth and elsa pataky’s avengers: doomsday premiere date night will leave you thunderstruck filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Ted Hurst — 20/100
 
 **Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 23 (+9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Ted Hurst ted hurst: 2026 nfl fantasy football waiver wire, week 15: qb cam ward, wr ted hurst iii among top 15 targets story is actually a money story — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 8.3h · sources: news
+**Competition:** 4 videos in last 6h · TTS ≈ 9h · sources: news
 
 **Status:** ARCHIVED
 
@@ -38,25 +66,11 @@ Sources this run: trends(40)
 
 **Recommended angle**
 
-> The Anthony Richardson anthony richardson: fantasy football week 15 waiver wire targets: anthony richardson, raheim sanders offer league-winning upside story is actually a money story — the other side of the fight
+> The Anthony Richardson anthony richardson: week 15 fantasy football waiver wire: ted hurst iii, anthony richardson sr. headline pickups as playoffs open story is actually a money story — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 8h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Nvidia Defends His — 21/100
-
-**Event:** Nvidia Defends His: Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Nvidia Defends His nvidia defends his: jensen huang's affairs with foreign women spark 'blackmail' fears in congress as nvidia defends his testimony story is actually a money story — what happens next
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
