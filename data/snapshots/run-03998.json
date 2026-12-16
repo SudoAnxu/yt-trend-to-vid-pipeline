@@ -1,0 +1,51 @@
+{
+  "runNo": 3998,
+  "at": "2026-12-16T03:31:06.196Z",
+  "rows": [
+    {
+      "event": "story-malik-beasley",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 17,
+      "window": "closed"
+    },
+    {
+      "event": "story-david-beckham",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 23,
+      "window": "closed"
+    },
+    {
+      "event": "story-sean-tucker",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 31,
+      "window": "closed"
+    },
+    {
+      "event": "story-todd-bowles",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 15,
+      "window": "closed"
+    },
+    {
+      "event": "story-brian-kelly",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-sam-houston",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

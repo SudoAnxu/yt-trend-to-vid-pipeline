@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3997 · Updated: 16/12/2026, 08:33:46 (Asia/Kolkata)
+Run #3998 · Updated: 16/12/2026, 09:01:08 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,63 +12,91 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Trump Says He — 21/100
+### Malik Beasley — 24/100
 
-**Event:** Trump Says He: Does Not Believe Russia and China Are Helping Iran
+**Event:** Malik Beasley: Ex-Pistons star Malik Beasley negotiating plea deal over sports betting charges, lawyer says
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-11 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Trump Says He trump says he: doesn’t want to make money from g20 leaders staying at his resort filings actually say — line by line — the number behind the headline
+> What the Malik Beasley malik beasley: feds: damon jones tried to bribe malik beasley, used info from ty lue without coach’s knowledge - the athletic filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jason Eck — 19/100
+### David Beckham — 14/100
 
-**Event:** Jason Eck: trending now
+**Event:** David Beckham: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jason Eck jason eck: will not coach unm lobos in frisco bowl, spence nowinsky to interim coach filings actually say — line by line — the other side of the fight
+> The David Beckham david beckham: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** BOOSTED
 
-### Matt Rogers — 28/100
+### Sean Tucker — 25/100
 
-**Event:** Matt Rogers: trending now
+**Event:** Sean Tucker: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · external momentum 36 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Matt Rogers matt rogers: trending now story is actually a money story — the other side of the fight
+> What the Sean Tucker sean tucker: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Bobby Flay — 22/100
+### Todd Bowles — 15/100
 
-**Event:** Bobby Flay: Shares How a Mystery Movie Star Helped Him Win Over Brooke Williamson
+**Event:** Todd Bowles: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 27 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Bobby Flay bobby flay: trending now filings actually say — line by line — the other side of the fight
+> What the Todd Bowles todd bowles: buccaneers' sean tucker situation gets an explanation from todd bowles filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 9 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Brian Kelly — 19/100
+
+**Event:** Brian Kelly: 'I’ll preface it by saying that I recruited him' - Former LSU head coach Brian Kelly left no doubt on how he f
+
+**Why now:** 2 source lane(s): news, trends · momentum 16 (-11 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Brian Kelly brian kelly: plans to stay at western michigan for duration of his 5-year deal filings actually say — line by line — the number behind the headline
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Sam Houston — 23/100
+
+**Event:** Sam Houston: Texas Tech vs. Sam Houston Final Stats
+
+**Why now:** 2 source lane(s): news, trends · momentum 19 (-1 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Sam Houston sam houston: bearkats vs omaha mavericks prediction, 12/15/2026 college basketball picks, best bets & odds filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
