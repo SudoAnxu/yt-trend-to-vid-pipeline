@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4002 · Updated: 16/12/2026, 10:10:44 (Asia/Kolkata)
+Run #4003 · Updated: 16/12/2026, 10:18:35 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,15 +12,15 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Dylan Harper — 16/100
+### Dylan Harper — 17/100
 
 **Event:** Dylan Harper: NBA All-Breakout Team, starring Cooper Flagg, Dylan Harper and … Leonard Miller?
 
-**Why now:** 2 source lane(s): news, trends · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(37)
 
 **Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -48,13 +48,41 @@ Sources this run: trends(37)
 
 **Event:** Aaron Gordon: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Aaron Gordon aaron gordon: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Ted Hurst — 16/100
+
+**Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
+
+**Why now:** 1 source lane(s): news · momentum 15 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ted Hurst ted hurst: week 15 fantasy football waiver wire: ted hurst iii, anthony richardson sr. headline pickups as playoffs open story is actually a money story — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 8.3h · sources: news
+
+**Status:** ARCHIVED
+
+### Anthony Richardson — 15/100
+
+**Event:** Anthony Richardson: Injury Latest Colts
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Anthony Richardson anthony richardson: week 15 fantasy football waiver wire: ted hurst iii, anthony richardson sr. headline pickups as playoffs open story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 8h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -62,7 +90,7 @@ Sources this run: trends(37)
 
 **Event:** Alex Ovechkin: Washington Capitals star Alex Ovechkin announces this will be his last NHL season
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.8h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -76,7 +104,7 @@ Sources this run: trends(37)
 
 **Event:** Zoe Saldana: Pushes Taylor Sheridan to Change Lioness Finale
 
-**Why now:** 2 source lane(s): news, trends · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -90,7 +118,7 @@ Sources this run: trends(37)
 
 **Event:** Zoe Salda: ña Says She’s Not Ready to Join Another Taylor Sheridan Show for This Reason (Exclusive)
 
-**Why now:** 1 source lane(s): news · momentum 6 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
 
 **Recommended angle**
 
