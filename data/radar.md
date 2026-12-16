@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4052 · Updated: 17/12/2026, 01:40:38 (Asia/Kolkata)
+Run #4053 · Updated: 17/12/2026, 01:52:39 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,17 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Billy Bob — 21/100
+### Robert Pattinson's — 14/100
 
-**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
+**Event:** Robert Pattinson's: Pierce Brosnan reacts to Robert Pattinson's casting as James Bond
 
-**Why now:** 1 source lane(s): news · momentum 19 (-1 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Billy Bob billy bob: ‘landman’ season 3 sets early 2027 return as billy bob thornton and sam elliott reunite in first-look photos filings actually say — line by line — the other side of the fight
+> What the Robert Pattinson's robert pattinson's: scarlett johansson says she signed on to robert pattinson’s “batman” sequel after trying to work with him ‘for filings actually say — line by line — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 3.4h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
+
+### Billy Bob — 22/100
+
+**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 3.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Billy Bob billy bob: ‘landman’ season 3 first look photos: billy bob thornton, demi moore, ali larter & more in paramount+ series filings actually say — line by line — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 3.6h · sources: news
 
 **Status:** ARCHIVED
 
@@ -43,20 +57,6 @@ Sources this run: trends(40)
 **Competition:** 11 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Nick Olij — 18/100
-
-**Event:** Nick Olij: is PSV's cup keeper again, Bosz confirms
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Nick Olij nick olij: is psv's cup keeper again, bosz confirms story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
