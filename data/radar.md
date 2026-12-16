@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4012 · Updated: 16/12/2026, 12:45:55 (Asia/Kolkata)
+Run #4013 · Updated: 16/12/2026, 12:56:51 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(38)
 
@@ -16,25 +16,25 @@ Sources this run: trends(38)
 
 <details><summary>show</summary>
 
-### Joe Burrow — 18/100
+### Kristen Stewart — 17/100
 
-**Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
+**Event:** Kristen Stewart: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Joe Burrow joe burrow: 2 men plead guilty to burglarizing homes of joe burrow, ja morant in larger athlete scheme filings actually say — line by line — the other side of the fight
+> What the Kristen Stewart kristen stewart: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 ### Justin Bieber's — 26/100
 
 **Event:** Justin Bieber's: Golf, cigars and helicopters: Justin Bieber's ultimate NZ boys' trip
 
-**Why now:** 1 source lane(s): news · momentum 24 (-3 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 22 (-2 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 

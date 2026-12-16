@@ -1,0 +1,23 @@
+{
+  "runNo": 4013,
+  "at": "2026-12-16T07:26:50.728Z",
+  "rows": [
+    {
+      "event": "story-kristen-stewart",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 12,
+      "window": "unknown"
+    },
+    {
+      "event": "story-justin-bieber-s",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 22,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
