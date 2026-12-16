@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4035 · Updated: 16/12/2026, 19:11:15 (Asia/Kolkata)
+Run #4036 · Updated: 16/12/2026, 19:20:03 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -20,13 +20,13 @@ Sources this run: trends(40)
 
 **Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
 
-**Why now:** 1 source lane(s): news · momentum 19 (-9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Robert Eggers' story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 19 videos in last 6h · TTS ≈ 4.1h · sources: news
+**Competition:** 20 videos in last 6h · TTS ≈ 4.1h · sources: news
 
 **Status:** KEPT
 
@@ -34,21 +34,21 @@ Sources this run: trends(40)
 
 **Event:** Howard Lutnick: is one big problem for the Trump administration
 
-**Why now:** 2 source lane(s): news, trends · momentum 29 (+12 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 24 (-5 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Howard Lutnick howard lutnick: commerce secretary howard lutnick story is actually a money story — the other side of the fight
+> The Howard Lutnick howard lutnick: odds of commerce secretary howard lutnick departing rise ahead of senate testimony story is actually a money story — what happens next
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### John Kennedy — 13/100
+### John Kennedy — 14/100
 
 **Event:** John Kennedy: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -58,11 +58,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Robert Griffin — 15/100
+### Robert Griffin — 16/100
 
 **Event:** Robert Griffin: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
