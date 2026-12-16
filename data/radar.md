@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4037 · Updated: 16/12/2026, 20:16:21 (Asia/Kolkata)
+Run #4038 · Updated: 16/12/2026, 20:28:39 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,21 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Tiffany Stratton — 14/100
+### Tiffany Stratton — 15/100
 
 **Event:** Tiffany Stratton: LA Knight, Tiffany Stratton, Real Winners and Losers of WWE Money in the Bank Match Card
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Tiffany Stratton tiffany stratton: trending now filings actually say — line by line — the other side of the fight
+> The Tiffany Stratton tiffany stratton: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Ben Barnes — 22/100
+
+**Event:** Ben Barnes: ‘Chronicles of Narnia’ star Ben Barnes marries Aubrey Cleland in ‘dreamy’ Oregon wedding
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ben Barnes ben barnes: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Bryan Armen: Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen Graham
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
