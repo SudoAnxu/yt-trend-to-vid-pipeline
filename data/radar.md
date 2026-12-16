@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4020 · Updated: 16/12/2026, 14:21:52 (Asia/Kolkata)
+Run #4021 · Updated: 16/12/2026, 14:27:35 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
+
+### Ted Hurst — 17/100
+
+**Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
+
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ted Hurst ted hurst: 2026 nfl fantasy football waiver wire, week 15: qb cam ward, wr ted hurst iii among top 15 targets story is actually a money story — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 8.3h · sources: news
+
+**Status:** ARCHIVED
 
 ### Hugh Jackman — 21/100
 
 **Event:** Hugh Jackman: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -41,34 +55,6 @@ Sources this run: trends(40)
 > What the Hugh Jackman's hugh jackman's: perry street triplex sells for $28.75m filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
-
-**Status:** ARCHIVED
-
-### Anthony Davis — 16/100
-
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Anthony Davis story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Wanda Maximoff's — 21/100
-
-**Event:** Wanda Maximoff's: Meet Speed, Vision and Wanda Maximoff’s Supersonic Son
-
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Wanda Maximoff's story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** ARCHIVED
 
