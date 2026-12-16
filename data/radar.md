@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4056 · Updated: 17/12/2026, 03:00:18 (Asia/Kolkata)
+Run #4057 · Updated: 17/12/2026, 03:24:06 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,49 +12,105 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Steve Jones — 19/100
+### Stephen Curry — 20/100
 
-**Event:** Steve Jones: Sex Pistols cancel concerts last-minute as guitarist Steve Jones is hospitalized
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Steve Jones steve jones: sex pistols cancel concerts last-minute as guitarist steve jones is hospitalized filings actually say — line by line — the other side of the fight
+> What the Stephen Curry stephen curry: officially ruled out vs. pacers with right elbow issue filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Jonathan David — 27/100
+
+**Event:** Jonathan David: 🚨 ONCES del Atleti-Deportivo: ¡Giuliano y Jonathan David descansan!
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jonathan David story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** ARCHIVED
+
+### Lee Kang-in — 22/100
+
+**Event:** Lee Kang-in: drives Atletico to move kickoff to benefit Korean fans - CHOSUNBIZ
+
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Lee Kang-in lee kang-in: “a real disaster if knocked out by a fourth-tier team”... lee kang-in set to lead atm’s revival bid, targeting filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Ben Sauls — 21/100
+### Michael Jackson — 28/100
 
-**Event:** Ben Sauls: trending now
+**Event:** Michael Jackson: super bowl
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Ben Sauls ben sauls: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Dominic Zvada — 21/100
-
-**Event:** Dominic Zvada: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+16 vs prev run) · spice 20 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Dominic Zvada dominic zvada: giants bench struggling kicker dominic zvada; ben sauls taking over filings actually say — line by line — the other side of the fight
+> The Michael Jackson michael jackson: estate says $600 million inquest from singer’s daughter is ‘riddled with factual errors’ story is actually a money story — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Robert Downey — 20/100
+
+**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
+
+**Why now:** 2 source lane(s): news, trends · momentum 22 (+8 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Robert Downey robert downey: jr. receives star on hollywood walk of fame story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Billy Bob — 21/100
+
+**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
+
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Billy Bob billy bob: ‘landman’ season 3 first look photos: billy bob thornton, demi moore, ali larter & more in paramount+ series filings actually say — line by line — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 3.7h · sources: news
+
+**Status:** ARCHIVED
+
+### Sam Elliott — 18/100
+
+**Event:** Sam Elliott: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Sam Elliott sam elliott: ‘landman’ season 3 sets early 2027 return as billy bob thornton and sam elliott reunite in first-look photos filings actually say — line by line — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
