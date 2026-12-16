@@ -1,0 +1,16 @@
+{
+  "runNo": 3999,
+  "at": "2026-12-16T03:52:44.614Z",
+  "rows": [
+    {
+      "event": "story-tom-hiddleston",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 23,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
