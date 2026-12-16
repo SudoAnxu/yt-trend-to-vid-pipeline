@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4010 · Updated: 16/12/2026, 12:22:44 (Asia/Kolkata)
+Run #4011 · Updated: 16/12/2026, 12:34:19 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,35 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Nathan Smith — 16/100
+### Joe Burrow — 18/100
 
-**Event:** Nathan Smith: trending now
+**Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Nathan Smith nathan smith: trending now filings actually say — line by line — the other side of the fight
+> What the Joe Burrow joe burrow: 2 men plead guilty to charges stemming from burglaries at the homes of joe burrow and ja morant filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Marc Silverstein — 22/100
+### Justin Bieber's — 26/100
 
-**Event:** Marc Silverstein: Busy Philipps Details Why She and Marc Silverstein Are Not Divorced
+**Event:** Justin Bieber's: Golf, cigars and helicopters: Justin Bieber's ultimate NZ boys' trip
 
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 27 (+4 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Marc Silverstein marc silverstein: busy philipps details why she and marc silverstein are not divorced story is actually a money story — the detail nobody has explained
+> What the Justin Bieber's justin bieber's: target shoppers fight over justin bieber's $25 earbuds in viral video filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 4.9h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### United States Ranks — 19/100
+
+**Event:** United States Ranks: The World’s Most Stable Place to Live Isn’t Switzerland, Norway or Even New Zealand, and the United States Ran
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the United States Ranks united states ranks: the world’s most stable place to live isn’t switzerland, norway or even new zealand, and the united states ran filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 

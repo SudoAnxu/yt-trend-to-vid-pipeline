@@ -1,0 +1,30 @@
+{
+  "runNo": 4011,
+  "at": "2026-12-16T07:04:18.637Z",
+  "rows": [
+    {
+      "event": "story-joe-burrow",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-justin-bieber-s",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 27,
+      "window": "closed"
+    },
+    {
+      "event": "story-united-states-ranks",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
