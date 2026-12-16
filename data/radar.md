@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4022 · Updated: 16/12/2026, 14:39:28 (Asia/Kolkata)
+Run #4023 · Updated: 16/12/2026, 14:45:03 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
 
-**Why now:** 1 source lane(s): news · momentum 14 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,19 +30,19 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Hugh Jackman — 22/100
+### Nvidia Shares Plunge — 23/100
 
-**Event:** Hugh Jackman: trending now
+**Event:** Nvidia Shares Plunge: Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+4 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 26 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Hugh Jackman hugh jackman: seals the deal on the $28.75 million sale of his manhattan apartment filings actually say — line by line — the number behind the headline
+> What the Nvidia Shares Plunge nvidia shares plunge: watch nvidia shares plunge 50% from high over jensen huang scandals filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
