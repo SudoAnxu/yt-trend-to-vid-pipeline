@@ -1,0 +1,23 @@
+{
+  "runNo": 4037,
+  "at": "2026-12-16T14:46:21.198Z",
+  "rows": [
+    {
+      "event": "story-tiffany-stratton",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 8,
+      "window": "closed"
+    },
+    {
+      "event": "story-bryan-armen",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
