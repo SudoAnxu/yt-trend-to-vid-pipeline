@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4038 · Updated: 16/12/2026, 20:28:39 (Asia/Kolkata)
+Run #4039 · Updated: 16/12/2026, 21:05:16 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,51 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Tiffany Stratton — 15/100
+### Luis Enrique — 19/100
 
-**Event:** Tiffany Stratton: LA Knight, Tiffany Stratton, Real Winners and Losers of WWE Money in the Bank Match Card
+**Event:** Luis Enrique: PSG: Problème confirmé pour un cadre de Luis Enrique
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (+11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Tiffany Stratton tiffany stratton: trending now story is actually a money story — the other side of the fight
+> What the Luis Enrique luis enrique: intercontinental cup: luis enrique sends psg warning over 'surprise' finalists filings actually say — line by line — the part that was not supposed to be public
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
-
-### Ben Barnes — 22/100
-
-**Event:** Ben Barnes: ‘Chronicles of Narnia’ star Ben Barnes marries Aubrey Cleland in ‘dreamy’ Oregon wedding
-
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ben Barnes ben barnes: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Bryan Armen — 22/100
-
-**Event:** Bryan Armen: Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen Graham
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Bryan Armen bryan armen: javokhir sindarov is the world chess champion. now bring on magnus carlsen | bryan armen graham filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>

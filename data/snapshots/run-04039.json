@@ -1,0 +1,16 @@
+{
+  "runNo": 4039,
+  "at": "2026-12-16T15:35:16.655Z",
+  "rows": [
+    {
+      "event": "story-luis-enrique",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 12,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
