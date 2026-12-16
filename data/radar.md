@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4025 · Updated: 16/12/2026, 15:05:05 (Asia/Kolkata)
+Run #4026 · Updated: 16/12/2026, 15:12:03 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -48,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Nvidia Defends His: Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
