@@ -1,0 +1,23 @@
+{
+  "runNo": 4030,
+  "at": "2026-12-16T11:06:07.334Z",
+  "rows": [
+    {
+      "event": "story-billy-harris",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-kirk-ferentz",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 13,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
