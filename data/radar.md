@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4042 · Updated: 16/12/2026, 22:24:40 (Asia/Kolkata)
+Run #4043 · Updated: 16/12/2026, 22:58:07 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,25 +16,39 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Warren Za — 22/100
+### Anthony Mackie — 23/100
 
-**Event:** Warren Za: Le PSG met son équipe type avec Warren Zaïre-Emery au milieu pour la finale de la Coupe intercontinentale
+**Event:** Anthony Mackie: Avengers Star Anthony Mackie Says He'll Film Secret Wars When He's Done on Broadway Playing Macbeth — a Run Th
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 27 (+17 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Warren Za warren za: le psg met son équipe type avec warren zaïre-emery au milieu pour la finale de la coupe intercontinentale filings actually say — line by line — the other side of the fight
+> The Anthony Mackie story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 7h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Travis Kelce — 17/100
+### Tom Brady — 15/100
+
+**Event:** Tom Brady: ‘looked like a cancer patient’ during last NFL mistake
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Tom Brady tom brady: anthony mackie names which marvel superheroes lionel messi, lebron james, and tom brady would be filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Travis Kelce — 19/100
 
 **Event:** Travis Kelce: Taylor Swift Ponzi
 
-**Why now:** 2 source lane(s): news, trends · momentum 15 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 21 (+6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -48,7 +62,7 @@ Sources this run: trends(39)
 
 **Event:** Jason Kelce: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-23 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,31 +72,17 @@ Sources this run: trends(39)
 
 **Status:** ARCHIVED
 
-### Jordan Rodgers — 19/100
+### Jason Kelce's — 17/100
 
-**Event:** Jordan Rodgers: Why Jordan Rodgers says Arch Manning should transfer from Texas
+**Event:** Jason Kelce's: Travis Kelce and Jason Kelce’s $200 million brand announces unusual wedding opportunity as the TE remains
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jordan Rodgers jordan rodgers: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Luke Fahey — 16/100
-
-**Event:** Luke Fahey: Who is Luke Fahey? Meet the 3-star freshman Ohio State’s CFP hopes could be riding on - The Athletic
-
-**Why now:** 2 source lane(s): news, trends · momentum 6 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Luke Fahey situation is weirder than the clips suggest — the other side of the fight
+> What the Jason Kelce's jason kelce's: ar-15-style laser tag gifts leave kylie fuming filings actually say — line by line — the other side of the fight
 
-**Competition:** 11 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 10 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
