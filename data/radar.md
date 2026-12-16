@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4053 · Updated: 17/12/2026, 01:52:39 (Asia/Kolkata)
+Run #4054 · Updated: 17/12/2026, 02:04:11 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,9 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
+
+### Jeff Probst — 24/100
+
+**Event:** Jeff Probst: Reacts to Survivor Player’s Choice to ‘Voluntarily’ Leave Game Despite Being Cleared by Doctor
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-10 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jeff Probst jeff probst: ‘survivor 51’: jeff probst on what the ‘open era’ really means, lewis’ coin flip controversy and why ‘women ar filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 2 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
 
 ### Robert Pattinson's — 14/100
 
@@ -27,34 +41,6 @@ Sources this run: trends(40)
 > What the Robert Pattinson's robert pattinson's: scarlett johansson says she signed on to robert pattinson’s “batman” sequel after trying to work with him ‘for filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** ARCHIVED
-
-### Billy Bob — 22/100
-
-**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 3.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Billy Bob billy bob: ‘landman’ season 3 first look photos: billy bob thornton, demi moore, ali larter & more in paramount+ series filings actually say — line by line — the other side of the fight
-
-**Competition:** 16 videos in last 6h · TTS ≈ 3.6h · sources: news
-
-**Status:** ARCHIVED
-
-### Sam Elliott — 17/100
-
-**Event:** Sam Elliott: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Sam Elliott sam elliott: ‘landman’ season 3 sets early 2027 return as billy bob thornton and sam elliott reunite in first-look photos filings actually say — line by line — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 

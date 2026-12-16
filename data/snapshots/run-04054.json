@@ -1,0 +1,23 @@
+{
+  "runNo": 4054,
+  "at": "2026-12-16T20:34:11.064Z",
+  "rows": [
+    {
+      "event": "story-jeff-probst",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-robert-pattinson-s",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
