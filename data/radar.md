@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #3990 · Updated: 16/12/2026, 05:26:41 (Asia/Kolkata)
+Run #3991 · Updated: 16/12/2026, 06:09:23 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,89 +12,61 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Mark Ruffalo — 19/100
+### Dylan Larkin — 19/100
 
-**Event:** Mark Ruffalo: blasts Paramount-Warner Bros. merger after judge clears $110B Hollywood deal
+**Event:** Dylan Larkin: to debut for Red Wings despite demanding trade
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 14 (-4 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mark Ruffalo mark ruffalo: sebastian stan just spoiled avengers: doomsday like mark ruffalo spoiled infinity war filings actually say — line by line — the other side of the fight
+> What the Dylan Larkin dylan larkin: cowan: dylan larkin showing why canadiens gave up so much to get him filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Chris Henchy — 29/100
+### Louis Blues — 19/100
 
-**Event:** Chris Henchy: Exclusive | Brooke Shields’ producer husband Chris Henchy arrested for DWI in the Hamptons
+**Event:** Louis Blues: Projected Lineup: Oct. 8 vs. San Jose | St. Louis Blues
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Chris Henchy chris henchy: exclusive | brooke shields’ producer husband chris henchy arrested for dwi in the hamptons filings actually say — line by line — what happens next
-
-**Competition:** 11 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Timothy Busfield — 27/100
-
-**Event:** Timothy Busfield: New Mexico judge tosses charges against actor Timothy Busfield, citing prosecutor misconduct
-
-**Why now:** 2 source lane(s): trends, news · momentum 32 (+7 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 6 (-10 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Timothy Busfield timothy busfield: new charges filed against actor timothy busfield after judge dismissed indictment story is actually a money story — the other side of the fight
+> What the Louis Blues louis blues: projected lineup: dec. 15 vs. winnipeg | st. louis blues filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+**Competition:** 20 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Evan Mobley — 16/100
+### Kevin Feige — 20/100
 
-**Event:** Evan Mobley: Video - Evan Mobley Named Cavaliers' Top Trade Asset
+**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Evan Mobley evan mobley: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Victor Wembanyama — 16/100
-
-**Event:** Victor Wembanyama: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 25 (+14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Victor Wembanyama victor wembanyama: cavaliers get unwelcome evan mobley news ahead of victor wembanyama matchup filings actually say — line by line — the other side of the fight
+> What the Kevin Feige kevin feige: says some avengers: doomsday theories are "so wrong it's funny" filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
-**Status:** ARCHIVED
+**Status:** BOOSTED
 
-### Rick Scott — 19/100
+### Jim Furyk — 22/100
 
-**Event:** Rick Scott: isn’t giving up his crusade to ‘lock the clock’
+**Event:** Jim Furyk: , Butch Harmon, Dottie Pepper among 6 elected to World Golf HOF
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · external momentum 28 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Rick Scott rick scott: isn’t giving up his crusade to ‘lock the clock’ filings actually say — line by line — the other side of the fight
+> What the Jim Furyk jim furyk: , butch harmon, dottie pepper among 6 elected to world golf hof filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
