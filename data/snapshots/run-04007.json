@@ -1,0 +1,23 @@
+{
+  "runNo": 4007,
+  "at": "2026-12-16T06:02:53.319Z",
+  "rows": [
+    {
+      "event": "story-jake-paul",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 24,
+      "window": "closed"
+    },
+    {
+      "event": "story-kevin-hart",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 24,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
