@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #3992 · Updated: 16/12/2026, 06:24:48 (Asia/Kolkata)
+Run #3993 · Updated: 16/12/2026, 06:58:27 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,63 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Ryan Seacrest — 18/100
+### Steven Pearl — 22/100
 
-**Event:** Ryan Seacrest: Fans React to Shocking Way He Eats His Pizza
+**Event:** Steven Pearl: expects ‘elevated play’ as Auburn meets Middle Tennessee in Huntsville
 
-**Why now:** 2 source lane(s): trends, news · momentum 2 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ryan Seacrest ryan seacrest: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Dylan Larkin — 19/100
-
-**Event:** Dylan Larkin: to debut for Red Wings despite demanding trade
-
-**Why now:** 2 source lane(s): news, trends · momentum 14 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Dylan Larkin dylan larkin: cowan: dylan larkin showing why canadiens gave up so much to get him filings actually say — line by line — the detail nobody has explained
+> What the Steven Pearl steven pearl: expects ‘elevated play’ as auburn meets middle tennessee in huntsville filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Olivia Rodrigo — 21/100
+### Paul Skenes — 30/100
 
-**Event:** Olivia Rodrigo: tour
+**Event:** Paul Skenes: Why Paul Skenes blames the World Baseball Classic for decreased velocity as Pirates ace wraps up down season
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (+13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Olivia Rodrigo olivia rodrigo: sacramento filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Olivia Rodrigo's — 16/100
-
-**Event:** Olivia Rodrigo's: Chicago opener blossoms into an unforgettable night
-
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 24 (+7 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Olivia Rodrigo's olivia rodrigo's: sacramento fans line up before dawn for olivia rodrigo's first show in the city filings actually say — line by line — the other side of the fight
+> What the Paul Skenes paul skenes: hasn’t engaged with the pirates about a long-term deal filings actually say — line by line — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 18 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
