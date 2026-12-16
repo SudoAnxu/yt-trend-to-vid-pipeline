@@ -1,0 +1,37 @@
+{
+  "runNo": 4035,
+  "at": "2026-12-16T13:41:13.906Z",
+  "rows": [
+    {
+      "event": "story-robert-eggers-",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "closed"
+    },
+    {
+      "event": "story-howard-lutnick",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 29,
+      "window": "closed"
+    },
+    {
+      "event": "story-john-kennedy",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 5,
+      "window": "closed"
+    },
+    {
+      "event": "story-robert-griffin",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 12,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}

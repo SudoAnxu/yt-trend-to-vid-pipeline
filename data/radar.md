@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4034 · Updated: 16/12/2026, 18:33:45 (Asia/Kolkata)
+Run #4035 · Updated: 16/12/2026, 19:11:15 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,9 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (0)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
+
+### Robert Eggers' — 19/100
+
+**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
+
+**Why now:** 1 source lane(s): news · momentum 19 (-9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Robert Eggers' story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 19 videos in last 6h · TTS ≈ 4.1h · sources: news
+
+**Status:** KEPT
+
+### Howard Lutnick — 20/100
+
+**Event:** Howard Lutnick: is one big problem for the Trump administration
+
+**Why now:** 2 source lane(s): news, trends · momentum 29 (+12 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Howard Lutnick howard lutnick: commerce secretary howard lutnick story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### John Kennedy — 13/100
+
+**Event:** John Kennedy: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the John Kennedy john kennedy: sen. john kennedy says more trump administration officials may be asked to testify about nvidia scandal filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Robert Griffin — 15/100
+
+**Event:** Robert Griffin: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Robert Griffin robert griffin: veteran fox broadcaster announces sabbatical from college football as robert griffin iii left scared filings actually say — line by line — the other side of the fight
+
+**Competition:** 15 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
