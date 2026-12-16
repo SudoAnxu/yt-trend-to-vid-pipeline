@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4014 · Updated: 16/12/2026, 13:04:27 (Asia/Kolkata)
+Run #4015 · Updated: 16/12/2026, 13:15:13 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(38)
 
@@ -20,7 +20,7 @@ Sources this run: trends(38)
 
 **Event:** Kristen Stewart: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · external momentum 11 below 45 — watching, not striking
+**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · external momentum 10 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(38)
 
 **Event:** Justin Bieber's: Golf, cigars and helicopters: Justin Bieber's ultimate NZ boys' trip
 
-**Why now:** 1 source lane(s): news · momentum 20 (-2 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (-1 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 

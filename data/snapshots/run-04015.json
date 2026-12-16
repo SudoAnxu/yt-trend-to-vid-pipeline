@@ -1,0 +1,23 @@
+{
+  "runNo": 4015,
+  "at": "2026-12-16T07:45:13.153Z",
+  "rows": [
+    {
+      "event": "story-kristen-stewart",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 10,
+      "window": "unknown"
+    },
+    {
+      "event": "story-justin-bieber-s",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
