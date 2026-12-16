@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4024 · Updated: 16/12/2026, 14:59:19 (Asia/Kolkata)
+Run #4025 · Updated: 16/12/2026, 15:05:05 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
@@ -29,6 +29,34 @@ Sources this run: trends(40)
 **Competition:** 2 videos in last 6h · TTS ≈ 8.3h · sources: news
 
 **Status:** ARCHIVED
+
+### Anthony Richardson — 15/100
+
+**Event:** Anthony Richardson: Injury Latest Colts
+
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Anthony Richardson anthony richardson: fantasy football week 15 waiver wire targets: anthony richardson, raheim sanders offer league-winning upside story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 8h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Nvidia Defends His — 21/100
+
+**Event:** Nvidia Defends His: Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Nvidia Defends His nvidia defends his: jensen huang's affairs with foreign women spark 'blackmail' fears in congress as nvidia defends his testimony story is actually a money story — what happens next
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
