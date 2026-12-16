@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4063 · Updated: 17/12/2026, 04:41:02 (Asia/Kolkata)
+Run #4064 · Updated: 17/12/2026, 04:53:06 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(39)
 
@@ -12,9 +12,23 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (0)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
+
+### Jimmy Kimmel — 24/100
+
+**Event:** Jimmy Kimmel: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Jimmy Kimmel jimmy kimmel: renews contract with abc, months after trump demanded his firing filings actually say — line by line — the number behind the headline
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
