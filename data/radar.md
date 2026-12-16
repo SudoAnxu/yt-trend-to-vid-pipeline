@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4001 · Updated: 16/12/2026, 09:58:00 (Asia/Kolkata)
+Run #4002 · Updated: 16/12/2026, 10:10:44 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Dylan Harper: NBA All-Breakout Team, starring Cooper Flagg, Dylan Harper and … Leonard Miller?
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,11 +30,39 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Alex Ovechkin — 22/100
+### Stephen Curry — 16/100
+
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Stephen Curry stephen curry: passes demar derozan in scoring filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Aaron Gordon — 20/100
+
+**Event:** Aaron Gordon: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 26 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Aaron Gordon aaron gordon: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Alex Ovechkin — 21/100
 
 **Event:** Alex Ovechkin: Washington Capitals star Alex Ovechkin announces this will be his last NHL season
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+13 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.8h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,11 +72,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Zoe Saldana — 18/100
+### Zoe Saldana — 19/100
 
 **Event:** Zoe Saldana: Pushes Taylor Sheridan to Change Lioness Finale
 
-**Why now:** 2 source lane(s): news, trends · momentum 6 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,11 +86,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Zoe Salda — 19/100
+### Zoe Salda — 20/100
 
 **Event:** Zoe Salda: ña Says She’s Not Ready to Join Another Taylor Sheridan Show for This Reason (Exclusive)
 
-**Why now:** 1 source lane(s): news · momentum 4 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 6 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
 
 **Recommended angle**
 
