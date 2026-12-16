@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4057 · Updated: 17/12/2026, 03:24:06 (Asia/Kolkata)
+Run #4058 · Updated: 17/12/2026, 03:29:54 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -30,11 +30,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Jonathan David — 27/100
+### Jonathan David — 24/100
 
 **Event:** Jonathan David: 🚨 ONCES del Atleti-Deportivo: ¡Giuliano y Jonathan David descansan!
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Lee Kang-in — 22/100
+### Lee Kang-in — 19/100
 
 **Event:** Lee Kang-in: drives Atletico to move kickoff to benefit Korean fans - CHOSUNBIZ
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,11 +58,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Michael Jackson — 28/100
+### Michael Jackson — 27/100
 
 **Event:** Michael Jackson: super bowl
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+16 vs prev run) · spice 20 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 20 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -72,11 +72,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Robert Downey — 20/100
+### Robert Downey — 19/100
 
 **Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
 
-**Why now:** 2 source lane(s): news, trends · momentum 22 (+8 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 20 (-2 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -86,17 +86,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Billy Bob — 21/100
+### Billy Bob — 22/100
 
 **Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (+0 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Billy Bob billy bob: ‘landman’ season 3 first look photos: billy bob thornton, demi moore, ali larter & more in paramount+ series filings actually say — line by line — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 3.7h · sources: news
+**Competition:** 16 videos in last 6h · TTS ≈ 3.9h · sources: news
 
 **Status:** ARCHIVED
 
