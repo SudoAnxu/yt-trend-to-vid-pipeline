@@ -1,0 +1,16 @@
+{
+  "runNo": 4024,
+  "at": "2026-12-16T09:29:19.532Z",
+  "rows": [
+    {
+      "event": "story-ted-hurst",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}

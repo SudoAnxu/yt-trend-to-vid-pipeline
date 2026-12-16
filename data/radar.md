@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4023 · Updated: 16/12/2026, 14:45:03 (Asia/Kolkata)
+Run #4024 · Updated: 16/12/2026, 14:59:19 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
@@ -29,20 +29,6 @@ Sources this run: trends(40)
 **Competition:** 2 videos in last 6h · TTS ≈ 8.3h · sources: news
 
 **Status:** ARCHIVED
-
-### Nvidia Shares Plunge — 23/100
-
-**Event:** Nvidia Shares Plunge: Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 26 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Nvidia Shares Plunge nvidia shares plunge: watch nvidia shares plunge 50% from high over jensen huang scandals filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
