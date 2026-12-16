@@ -1,0 +1,23 @@
+{
+  "runNo": 3996,
+  "at": "2026-12-16T02:44:42.412Z",
+  "rows": [
+    {
+      "event": "story-bobby-flay",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 17,
+      "window": "closed"
+    },
+    {
+      "event": "story-bobby-flay-s",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
