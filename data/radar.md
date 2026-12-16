@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4011 · Updated: 16/12/2026, 12:34:19 (Asia/Kolkata)
+Run #4012 · Updated: 16/12/2026, 12:45:55 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
@@ -20,11 +20,11 @@ Sources this run: trends(40)
 
 **Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Joe Burrow joe burrow: 2 men plead guilty to charges stemming from burglaries at the homes of joe burrow and ja morant filings actually say — line by line — the other side of the fight
+> What the Joe Burrow joe burrow: 2 men plead guilty to burglarizing homes of joe burrow, ja morant in larger athlete scheme filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Justin Bieber's: Golf, cigars and helicopters: Justin Bieber's ultimate NZ boys' trip
 
-**Why now:** 1 source lane(s): news · momentum 27 (+4 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 24 (-3 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -43,20 +43,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
-
-### United States Ranks — 19/100
-
-**Event:** United States Ranks: The World’s Most Stable Place to Live Isn’t Switzerland, Norway or Even New Zealand, and the United States Ran
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the United States Ranks united states ranks: the world’s most stable place to live isn’t switzerland, norway or even new zealand, and the united states ran filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
