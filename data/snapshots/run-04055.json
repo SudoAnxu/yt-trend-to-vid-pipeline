@@ -1,0 +1,30 @@
+{
+  "runNo": 4055,
+  "at": "2026-12-16T21:17:57.375Z",
+  "rows": [
+    {
+      "event": "story-dominic-zvada",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 29,
+      "window": "closed"
+    },
+    {
+      "event": "story-lewis-pullman",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 33,
+      "window": "closed"
+    },
+    {
+      "event": "story-justin-reid",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 20,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

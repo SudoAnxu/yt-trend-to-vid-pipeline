@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4054 · Updated: 17/12/2026, 02:04:11 (Asia/Kolkata)
+Run #4055 · Updated: 17/12/2026, 02:47:58 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(37)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,35 +12,49 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Jeff Probst — 24/100
+### Dominic Zvada — 22/100
 
-**Event:** Jeff Probst: Reacts to Survivor Player’s Choice to ‘Voluntarily’ Leave Game Despite Being Cleared by Doctor
+**Event:** Dominic Zvada: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (-10 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 29 (+6 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jeff Probst jeff probst: ‘survivor 51’: jeff probst on what the ‘open era’ really means, lewis’ coin flip controversy and why ‘women ar filings actually say — line by line — the detail nobody has explained
+> The Dominic Zvada dominic zvada: giants bench struggling kicker dominic zvada; ben sauls taking over story is actually a money story — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 6 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Robert Pattinson's — 14/100
+### Lewis Pullman — 23/100
 
-**Event:** Robert Pattinson's: Pierce Brosnan reacts to Robert Pattinson's casting as James Bond
+**Event:** Lewis Pullman: Kaia Gerber and Lewis Pullman Split After Nearly 2 Years of Dating, Source Says They Were ‘Drifting Apart’ (Ex
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Robert Pattinson's robert pattinson's: scarlett johansson says she signed on to robert pattinson’s “batman” sequel after trying to work with him ‘for filings actually say — line by line — the other side of the fight
+> The Lewis Pullman lewis pullman: kaia gerber and lewis pullman split after nearly 2 years of dating, source says they were ‘drifting apart’ (ex story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 6 videos in last 6h · TTS ≈ 6.6h · sources: news
+
+**Status:** RESEARCH
+
+### Justin Reid — 18/100
+
+**Event:** Justin Reid: NFL trade deadline: 3 teams that could deal for Saints DB Justin Reid
+
+**Why now:** 2 source lane(s): news, trends · momentum 20 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Justin Reid justin reid: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 9h · sources: news, trends
 
 **Status:** ARCHIVED
 
