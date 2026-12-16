@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4043 · Updated: 16/12/2026, 22:58:07 (Asia/Kolkata)
+Run #4044 · Updated: 16/12/2026, 23:13:03 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,15 +12,15 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Anthony Mackie — 23/100
+### Anthony Mackie — 22/100
 
 **Event:** Anthony Mackie: Avengers Star Anthony Mackie Says He'll Film Secret Wars When He's Done on Broadway Playing Macbeth — a Run Th
 
-**Why now:** 2 source lane(s): trends, news · momentum 27 (+17 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-4 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Tom Brady: ‘looked like a cancer patient’ during last NFL mistake
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,47 +44,19 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Travis Kelce — 19/100
+### Jennifer Hale — 22/100
 
-**Event:** Travis Kelce: Taylor Swift Ponzi
+**Event:** Jennifer Hale: Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Travis Kelce travis kelce: jason kelce parenting filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Jason Kelce — 17/100
-
-**Event:** Jason Kelce: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Jason Kelce jason kelce: travis kelce jason kelce parenting filings actually say — line by line — the other side of the fight
+> The Jennifer Hale story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
-**Status:** ARCHIVED
-
-### Jason Kelce's — 17/100
-
-**Event:** Jason Kelce's: Travis Kelce and Jason Kelce’s $200 million brand announces unusual wedding opportunity as the TE remains
-
-**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jason Kelce's jason kelce's: ar-15-style laser tag gifts leave kylie fuming filings actually say — line by line — the other side of the fight
-
-**Competition:** 10 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
