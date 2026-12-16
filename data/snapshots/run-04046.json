@@ -1,0 +1,16 @@
+{
+  "runNo": 4046,
+  "at": "2026-12-16T18:41:54.245Z",
+  "rows": [
+    {
+      "event": "story-riley-green",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
