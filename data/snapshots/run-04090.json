@@ -1,0 +1,16 @@
+{
+  "runNo": 4090,
+  "at": "2026-12-17T12:41:26.834Z",
+  "rows": [
+    {
+      "event": "story-child-actor",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
