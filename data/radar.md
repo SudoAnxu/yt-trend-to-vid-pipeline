@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4072 · Updated: 17/12/2026, 07:15:06 (Asia/Kolkata)
+Run #4073 · Updated: 17/12/2026, 07:22:30 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,17 +16,17 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Anthony Davis — 29/100
+### Anthony Davis — 22/100
 
 **Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
 
-**Why now:** 2 source lane(s): trends, news · momentum 27 (+17 vs prev run) · spice 21 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-4 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Anthony Davis story is a proxy fight about something bigger — the detail nobody has explained
+> The Anthony Davis filing that will matter in six months — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -48,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
