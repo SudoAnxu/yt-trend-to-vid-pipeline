@@ -1,0 +1,23 @@
+{
+  "runNo": 4101,
+  "at": "2026-12-17T17:16:46.042Z",
+  "rows": [
+    {
+      "event": "story-austin-butler",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 12,
+      "window": "closed"
+    },
+    {
+      "event": "story-harry-hamlin",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

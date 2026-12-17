@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4100 · Updated: 17/12/2026, 22:36:02 (Asia/Kolkata)
+Run #4101 · Updated: 17/12/2026, 22:46:46 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,21 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Mark Kelly — 13/100
+### Austin Butler — 17/100
 
-**Event:** Mark Kelly: Says Trump ‘Always’ Finds Money For His Priorities, But Not Working Families: ‘That’s a Decision’
+**Event:** Austin Butler: See Michael B. Jordan, Austin Butler in 1st look at 'Miami Vice '85'
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 12 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Mark Kelly mark kelly: sen. mark kelly introduces sweeping ai safeguards as he sees potential for ‘serious harm’ story is actually a money story — the other side of the fight
+> What the Austin Butler austin butler: and michael b. jordan are already our 2028 crushes filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Harry Hamlin — 22/100
+
+**Event:** Harry Hamlin: Delilah Belle Hamlin, Lisa Rinna and Harry Hamlin Star in Express Holiday Campaign (Exclusive)
+
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Harry Hamlin harry hamlin: how harry hamlin got caught up in a maga merger story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
