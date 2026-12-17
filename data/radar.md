@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4111 · Updated: 18/12/2026, 02:11:51 (Asia/Kolkata)
+Run #4112 · Updated: 18/12/2026, 02:33:38 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,33 +12,61 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Jordan Porter — 17/100
+### Mark Zuckerberg — 20/100
 
-**Event:** Jordan Porter: trial: Jury deliberates fate of man charged with killing Tyler, Susan, son Miles Campbell in Memorial Day 2024
+**Event:** Mark Zuckerberg: Exclusive Mark Zuckerberg interview: New audio glasses, Muse and AI killing us all
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (-12 vs prev run) · spice 4 · risk 86 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 23 (+17 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jordan Porter jordan porter: trial: jury deliberates fate of man charged with killing tyler, susan, son miles campbell in memorial day 2024 filings actually say — line by line — what happens next
+> What the Mark Zuckerberg mark zuckerberg: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 13 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Will End — 22/100
+### Ryan Seacrest — 19/100
 
-**Event:** Will End: You Don’t Know How ‘The Legend of Vox Machina’ Will End
+**Event:** Ryan Seacrest: Fans React to Shocking Way He Eats His Pizza
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ryan Seacrest ryan seacrest: wheel of fortune story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 9.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Kate Middleton — 15/100
+
+**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
+
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Kate Middleton kate middleton: and prince william arrive at buckingham palace in style for royal family’s annual pre-christmas lunch filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### William Arrive — 22/100
+
+**Event:** William Arrive: Kate Middleton and Prince William Arrive at Buckingham Palace in Style for Royal Family’s Annual Pre-Christmas
 
 **Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Will End will end: you don’t know how ‘the legend of vox machina’ will end filings actually say — line by line — the other side of the fight
+> What the William Arrive william arrive: kate middleton and prince william arrive at buckingham palace in style for royal family’s annual pre-christmas filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
