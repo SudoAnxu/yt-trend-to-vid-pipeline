@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4097 · Updated: 17/12/2026, 21:25:30 (Asia/Kolkata)
+Run #4098 · Updated: 17/12/2026, 21:50:43 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -16,33 +16,33 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Mike Waltz — 13/100
+### Paul Finebaum — 20/100
 
-**Event:** Mike Waltz: trending now
+**Event:** Paul Finebaum: deion sanders colorado
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mike Waltz mike waltz: top trump official announces exit after months of clashes with mike waltz, vows to tell her story filings actually say — line by line — the other side of the fight
+> What the Paul Finebaum paul finebaum: viral video sparks katie britt presidential buzz: ‘she stands out,’ paul finebaum says filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Mike Waltz — 17/100
+
+**Event:** Mike Waltz: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mike Waltz mike waltz: top trump official fired after months of clashes with mike waltz, vows to tell her story filings actually say — line by line — what happens next
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Mark Warner — 17/100
-
-**Event:** Mark Warner: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-3 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Mark Warner mark warner: exclusive: sen. mark warner plans a 60-day "ai sprint" as new senate intel chair story is actually a money story — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 7.5h · sources: trends, news
-
-**Status:** BOOSTED
 
 
 </details>
