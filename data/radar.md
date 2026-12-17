@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4094 · Updated: 17/12/2026, 20:24:47 (Asia/Kolkata)
+Run #4095 · Updated: 17/12/2026, 20:48:25 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (8)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Joe Buck — 29/100
+### Mark Warner — 17/100
+
+**Event:** Mark Warner: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mark Warner mark warner: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** RESEARCH
+
+### Joe Buck — 27/100
 
 **Event:** Joe Buck: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+7 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 13 (-1 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Mike Tirico — 21/100
+### Mike Tirico — 19/100
 
 **Event:** Mike Tirico: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-22 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,11 +58,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Joe Buck's — 20/100
+### Joe Buck's — 18/100
 
 **Event:** Joe Buck's: A Deep Dive Into ESPN Announcer Joe Buck’s Wife & Their Family
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Jim Mora's: CSU expected to name Montana State’s Brent Vigen as Jim Mora’s replacement, sources say
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -71,62 +85,6 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
-
-### Tim Scott — 17/100
-
-**Event:** Tim Scott: NRSC Chair Tim Scott leaves Georgia, North Carolina off his list of top Senate targets
-
-**Why now:** 2 source lane(s): news, trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Tim Scott tim scott: senator filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Alex Drummond — 19/100
-
-**Event:** Alex Drummond: 20 Cute Stocking Stuffers Inspired by Alex Drummond
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Alex Drummond alex drummond: 20 cute stocking stuffers inspired by alex drummond filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Robert Eggers — 20/100
-
-**Event:** Robert Eggers: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 25 (-4 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Robert Eggers robert eggers: shares an update on ‘romeo and juliet’: “we’re working on it” filings actually say — line by line — the other side of the fight
-
-**Competition:** 14 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** BOOSTED
-
-### Robert Eggers' — 13/100
-
-**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
-
-**Why now:** 1 source lane(s): news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Robert Eggers' robert eggers': ‘romeo and juliet' shoots july 6, and jarin blaschke is out — ‘leviathan’ and ‘minotaur’ dp mikhail krichman r story is actually a money story — the other side of the fight
-
-**Competition:** 20 videos in last 6h · TTS ≈ 5.1h · sources: news
-
-**Status:** KEPT
 
 
 </details>
