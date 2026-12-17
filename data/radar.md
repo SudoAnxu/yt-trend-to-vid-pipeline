@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4105 · Updated: 18/12/2026, 00:05:38 (Asia/Kolkata)
+Run #4106 · Updated: 18/12/2026, 00:18:19 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(39)
 
@@ -12,49 +12,21 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Austin Butler's — 20/100
+### Michael Durrell — 32/100
 
-**Event:** Austin Butler's: Austin Butler’s Oiled-Up Abs & Ripped Torso Are on Full Display on ‘Miami Vice ’85’ Set (New Photos)
+**Event:** Michael Durrell: , ‘Beverly Hills, 90210’ Actor, Dies at 87
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 64 · external momentum 17 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Austin Butler's austin butler's: austin butler’s oiled-up abs & ripped torso are on full display on ‘miami vice ’85’ set (new photos) filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Austin Butler — 18/100
-
-**Event:** Austin Butler: See Michael B. Jordan, Austin Butler in 1st look at 'Miami Vice '85'
-
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Austin Butler austin butler: and michael b. jordan are already our 2028 crushes filings actually say — line by line — the other side of the fight
+> The Michael Durrell story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Jordan Are — 19/100
-
-**Event:** Jordan Are: Austin Butler and Michael B. Jordan Are Already Our 2028 Crushes
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Jordan Are jordan are: austin butler and michael b. jordan are already our 2028 crushes filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 4 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** RESEARCH
 
