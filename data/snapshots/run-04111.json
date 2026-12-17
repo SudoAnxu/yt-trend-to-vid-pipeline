@@ -1,0 +1,23 @@
+{
+  "runNo": 4111,
+  "at": "2026-12-17T20:41:50.998Z",
+  "rows": [
+    {
+      "event": "story-jordan-porter",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 24,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-end",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
