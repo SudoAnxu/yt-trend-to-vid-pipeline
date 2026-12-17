@@ -1,0 +1,23 @@
+{
+  "runNo": 4083,
+  "at": "2026-12-17T08:45:39.442Z",
+  "rows": [
+    {
+      "event": "story-joe-root",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-stephen-fleming",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 18,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
