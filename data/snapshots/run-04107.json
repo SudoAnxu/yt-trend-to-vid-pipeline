@@ -1,0 +1,16 @@
+{
+  "runNo": 4107,
+  "at": "2026-12-17T19:10:07.606Z",
+  "rows": [
+    {
+      "event": "story-michael-durrell",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 30,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
