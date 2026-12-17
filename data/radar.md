@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4083 · Updated: 17/12/2026, 14:15:39 (Asia/Kolkata)
+Run #4084 · Updated: 17/12/2026, 14:31:29 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Joe Root — 22/100
+### Will Shut — 23/100
 
-**Event:** Joe Root: South Africa v England: Joe Root and Stephen Fleming era begins in Johannesburg
+**Event:** Will Shut: 'The Internet Will Shut Down': Viral Skynet Warning Draws 22 Million Views
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 13 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Joe Root joe root: south africa v england: joe root and stephen fleming era begins in johannesburg filings actually say — line by line — the other side of the fight
+> What the Will Shut will shut: 'the internet will shut down': viral skynet warning draws 22 million views filings actually say — line by line — the number behind the headline
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Stephen Fleming — 22/100
+### Matthew Gray — 18/100
 
-**Event:** Stephen Fleming: South Africa v England: Joe Root and Stephen Fleming era begins in Johannesburg
+**Event:** Matthew Gray: Gubler Had No Idea 'Criminal Minds' Was Canceled Again—and His Reaction Is Absolutely Priceless
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Stephen Fleming stephen fleming: south africa v england: joe root and stephen fleming era begins in johannesburg filings actually say — line by line — the other side of the fight
+> The Matthew Gray matthew gray: gubler had no idea 'criminal minds' was canceled again—and his reaction is absolutely priceless story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
 

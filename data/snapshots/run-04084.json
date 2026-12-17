@@ -1,0 +1,23 @@
+{
+  "runNo": 4084,
+  "at": "2026-12-17T09:01:28.815Z",
+  "rows": [
+    {
+      "event": "story-will-shut",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-matthew-gray",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
