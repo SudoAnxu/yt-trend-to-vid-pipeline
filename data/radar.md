@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4066 · Updated: 17/12/2026, 05:15:35 (Asia/Kolkata)
+Run #4067 · Updated: 17/12/2026, 06:01:56 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,51 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Spurs Hit With — 19/100
+### Austin Reaves — 15/100
 
-**Event:** Spurs Hit With: Victor Wembanyama Injury News Hours After 39-Point Night
+**Event:** Austin Reaves: Matisse Thybulle Knows Guarding Luka Doncic & Austin Reaves In Practice Will Make Him Better
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Spurs Hit With spurs hit with: victor wembanyama injury news hours after 39-point night filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Steve Burton — 31/100
-
-**Event:** Steve Burton: Shares Which ‘General Hospital’ Icon He Feels ‘Blessed and Grateful’ to Still Act Alongside
-
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 5 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Steve Burton story is a proxy fight about something bigger — the other side of the fight
+> What the Austin Reaves austin reaves: scores 31 as lakers overcome more late struggles to beat pelicans filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Alicia Tournebize — 23/100
+### Paul George — 20/100
 
-**Event:** Alicia Tournebize: trending now
+**Event:** Paul George: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Alicia Tournebize alicia tournebize: trending now filings actually say — line by line — the other side of the fight
+> The Paul George filing that will matter in six months — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
