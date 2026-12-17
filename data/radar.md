@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4098 · Updated: 17/12/2026, 21:50:43 (Asia/Kolkata)
+Run #4099 · Updated: 17/12/2026, 22:15:10 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,33 +12,47 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Paul Finebaum — 20/100
+### Harry Hamlin — 25/100
 
-**Event:** Paul Finebaum: deion sanders colorado
+**Event:** Harry Hamlin: Delilah Belle Hamlin, Lisa Rinna and Harry Hamlin Star in Express Holiday Campaign (Exclusive)
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Paul Finebaum paul finebaum: viral video sparks katie britt presidential buzz: ‘she stands out,’ paul finebaum says filings actually say — line by line — the other side of the fight
+> The Harry Hamlin harry hamlin: how harry hamlin got caught up in a maga merger story is actually a money story — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Mike Waltz — 17/100
+### Mark Kelly — 12/100
 
-**Event:** Mike Waltz: trending now
+**Event:** Mark Kelly: Says Trump ‘Always’ Finds Money For His Priorities, But Not Working Families: ‘That’s a Decision’
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-20 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mike Waltz mike waltz: top trump official fired after months of clashes with mike waltz, vows to tell her story filings actually say — line by line — what happens next
+> The Mark Kelly mark kelly: sen. mark kelly introduces sweeping ai safeguards as he sees potential for ‘serious harm’ story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Mike Waltz — 14/100
+
+**Event:** Mike Waltz: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mike Waltz mike waltz: top trump official announces exit after months of clashes with mike waltz, vows to tell her story filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
