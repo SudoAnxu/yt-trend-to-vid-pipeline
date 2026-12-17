@@ -1,0 +1,37 @@
+{
+  "runNo": 4076,
+  "at": "2026-12-17T03:00:38.752Z",
+  "rows": [
+    {
+      "event": "story-joe-mazzulla",
+      "alert": "ARCHIVE",
+      "opportunity": 28,
+      "momentum": 22,
+      "window": "closed"
+    },
+    {
+      "event": "story-anthony-edwards-",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 22,
+      "window": "closed"
+    },
+    {
+      "event": "story-howard-lutnick",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 9,
+      "window": "closed"
+    },
+    {
+      "event": "story-tim-allen",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 31,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
