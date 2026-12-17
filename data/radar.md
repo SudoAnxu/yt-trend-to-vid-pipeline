@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4115 · Updated: 18/12/2026, 03:54:11 (Asia/Kolkata)
+Run #4116 · Updated: 18/12/2026, 04:06:39 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
+
+### Josh Allen — 19/100
+
+**Event:** Josh Allen: injury
+
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-10 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Josh Allen story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### James Jr. — 19/100
 
 **Event:** James Jr.: Derwin James Jr. Activated from IR
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -30,11 +44,25 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Scott Jennings — 15/100
+### Kevin Feige — 21/100
+
+**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
+
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+10 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kevin Feige story is a proxy fight about something bigger — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.4h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Scott Jennings — 13/100
 
 **Event:** Scott Jennings: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,19 +72,19 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Mike Evans — 17/100
+### Oscar Naasei — 16/100
 
-**Event:** Mike Evans: Injury 49ers
+**Event:** Oscar Naasei: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mike Evans mike evans: , deebo samuel questionable for tnf filings actually say — line by line — the other side of the fight
+> The Oscar Naasei oscar naasei: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
