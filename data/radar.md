@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4085 · Updated: 17/12/2026, 15:53:38 (Asia/Kolkata)
+Run #4086 · Updated: 17/12/2026, 16:11:14 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,15 +12,15 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Joel Embiid's — 21/100
+### Joel Embiid's — 18/100
 
 **Event:** Joel Embiid's: blunt assessment of the 76ers sounds like a cry for help
 
-**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,25 +30,11 @@ Sources this run: trends(39)
 
 **Status:** ARCHIVED
 
-### Anthony Davis — 18/100
-
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-18 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Anthony Davis story is a proxy fight about something bigger — the number behind the headline
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
 ### Nick Nurse — 24/100
 
 **Event:** Nick Nurse: New-look Sixers roster should allow Nick Nurse to get into his ‘bag’ on defense
 
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+1 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,7 +48,7 @@ Sources this run: trends(39)
 
 **Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -72,17 +58,17 @@ Sources this run: trends(39)
 
 **Status:** ARCHIVED
 
-### Josh Hokit — 14/100
+### Anthony Davis — 18/100
 
-**Event:** Josh Hokit: Video: Josh Hokit drops new rap song targeting Ciryl Gane, Jon Jones, and more ahead of UFC 334 title fight
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Josh Hokit josh hokit: raf 18 targets josh hokit for fresno wrestling event filings actually say — line by line — the other side of the fight
+> The Anthony Davis story is a proxy fight about something bigger — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
