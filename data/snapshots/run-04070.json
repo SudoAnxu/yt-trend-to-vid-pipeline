@@ -1,0 +1,16 @@
+{
+  "runNo": 4070,
+  "at": "2026-12-17T01:20:00.668Z",
+  "rows": [
+    {
+      "event": "story-mike-conley",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 4,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

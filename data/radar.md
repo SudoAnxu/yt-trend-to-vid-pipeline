@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4069 · Updated: 17/12/2026, 06:28:47 (Asia/Kolkata)
+Run #4070 · Updated: 17/12/2026, 06:50:00 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,21 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Victor Wembanyama — 15/100
+### Mike Conley — 17/100
 
-**Event:** Victor Wembanyama: trending now
+**Event:** Mike Conley: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Victor Wembanyama victor wembanyama: scores 15 of spurs' last 16 points to close out cavs filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Victor Wembanyama's — 19/100
-
-**Event:** Victor Wembanyama's: Mavs' Rebounding Struggles Before Facing Victor Wembanyama's Spurs
-
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-22 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Victor Wembanyama's story is a proxy fight about something bigger — the other side of the fight
+> What the Mike Conley mike conley: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** KEPT
-
-### Ryan Seacrest — 18/100
-
-**Event:** Ryan Seacrest: Fans React to Shocking Way He Eats His Pizza
-
-**Why now:** 2 source lane(s): trends, news · momentum 3 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ryan Seacrest ryan seacrest: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Anthony Black — 19/100
-
-**Event:** Anthony Black: Orlando Magic's Anthony Black begins big season with a new contract looming
-
-**Why now:** 2 source lane(s): news, trends · momentum 19 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Anthony Black anthony black: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 19 videos in last 6h · TTS ≈ 3.7h · sources: news, trends
+**Competition:** 1 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
