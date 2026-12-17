@@ -1,0 +1,30 @@
+{
+  "runNo": 4091,
+  "at": "2026-12-17T13:38:16.225Z",
+  "rows": [
+    {
+      "event": "story-robert-downey",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 1,
+      "window": "closed"
+    },
+    {
+      "event": "story-mike-johnson",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 19,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-go",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
