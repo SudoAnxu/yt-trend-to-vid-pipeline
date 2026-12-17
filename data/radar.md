@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4077 · Updated: 17/12/2026, 08:54:32 (Asia/Kolkata)
+Run #4078 · Updated: 17/12/2026, 10:16:09 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,33 +16,33 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Aaron Gordon — 16/100
+### Jonathan Kuminga — 21/100
 
-**Event:** Aaron Gordon: trending now
+**Event:** Jonathan Kuminga: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Aaron Gordon aaron gordon: trending now filings actually say — line by line — the other side of the fight
+> The Jonathan Kuminga situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 11 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+**Competition:** 17 videos in last 6h · TTS ≈ 4.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Rita Moreno — 28/100
+### Jake Laravia — 17/100
 
-**Event:** Rita Moreno: ‘West Side Story’ Stars Russ Tamblyn, Rita Moreno and George Chakiris Share Sweet Reunion 65 Years Later
+**Event:** Jake Laravia: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): trends · momentum 9 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Rita Moreno story is a proxy fight about something bigger — the other side of the fight
+> What the Jake Laravia jake laravia: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
