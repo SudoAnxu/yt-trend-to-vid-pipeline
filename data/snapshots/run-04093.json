@@ -1,0 +1,37 @@
+{
+  "runNo": 4093,
+  "at": "2026-12-17T14:31:58.751Z",
+  "rows": [
+    {
+      "event": "story-tim-scott",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 9,
+      "window": "closed"
+    },
+    {
+      "event": "story-robert-eggers",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 29,
+      "window": "closed"
+    },
+    {
+      "event": "story-robert-eggers-",
+      "alert": "ARCHIVE",
+      "opportunity": 12,
+      "momentum": 9,
+      "window": "closed"
+    },
+    {
+      "event": "story-anthony-mackie",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 21,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4092 · Updated: 17/12/2026, 19:25:41 (Asia/Kolkata)
+Run #4093 · Updated: 17/12/2026, 20:01:59 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,15 +12,57 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Anthony Mackie — 23/100
+### Tim Scott — 17/100
+
+**Event:** Tim Scott: NRSC Chair Tim Scott leaves Georgia, North Carolina off his list of top Senate targets
+
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tim Scott tim scott: senator filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Robert Eggers — 19/100
+
+**Event:** Robert Eggers: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 29 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Robert Eggers robert eggers: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** BOOSTED
+
+### Robert Eggers' — 12/100
+
+**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
+
+**Why now:** 1 source lane(s): news · momentum 9 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Robert Eggers' robert eggers': ‘romeo and juliet' shoots july 6, and jarin blaschke is out — ‘leviathan’ and ‘minotaur’ dp mikhail krichman r story is actually a money story — the other side of the fight
+
+**Competition:** 20 videos in last 6h · TTS ≈ 5.1h · sources: news
+
+**Status:** KEPT
+
+### Anthony Mackie — 21/100
 
 **Event:** Anthony Mackie: Avengers Star Anthony Mackie Says He'll Film Secret Wars When He's Done on Broadway Playing Macbeth — a Run Th
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (+18 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -29,62 +71,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 7h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Andrew Garfield — 15/100
-
-**Event:** Andrew Garfield: Luca Guadagnino's 'Artificial' Red Carpet Premiere Photos: Andrew Garfield, Jason Schwartzman, Billie Lourd, I
-
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Andrew Garfield story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Robert Downey — 14/100
-
-**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
-
-**Why now:** 2 source lane(s): news, trends · momentum 3 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Robert Downey story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Mike Johnson — 12/100
-
-**Event:** Mike Johnson: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Mike Johnson mike johnson: house speaker mike johnson filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Mike Johnson's — 22/100
-
-**Event:** Mike Johnson's: Mike Johnson’s Tumultuous Run as House Speaker Concludes
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Mike Johnson's mike johnson's: mike johnson’s tumultuous run as house speaker concludes filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
