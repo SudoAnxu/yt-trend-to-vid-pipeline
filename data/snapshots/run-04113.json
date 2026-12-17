@@ -1,0 +1,16 @@
+{
+  "runNo": 4113,
+  "at": "2026-12-17T21:25:01.894Z",
+  "rows": [
+    {
+      "event": "story-thomas-reis",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
