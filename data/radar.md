@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4113 · Updated: 18/12/2026, 02:55:02 (Asia/Kolkata)
+Run #4114 · Updated: 18/12/2026, 03:17:26 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,19 +16,19 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Thomas Reis — 19/100
+### David Letterman — 19/100
 
-**Event:** Thomas Reis: "Bu onları daha tehlikeli hale getiriyor"
+**Event:** David Letterman: trending now
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+8 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Thomas Reis thomas reis: "fenerbahçe maçından daha iyi olmalıyız" filings actually say — line by line — the other side of the fight
+> The David Letterman david letterman: makes feelings clear on sports media’s biggest stars story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 21 videos in last 6h · TTS ≈ 6.1h · sources: trends, news
 
-**Status:** KEPT
+**Status:** BOOSTED
 
 
 </details>

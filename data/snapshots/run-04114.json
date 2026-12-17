@@ -1,0 +1,16 @@
+{
+  "runNo": 4114,
+  "at": "2026-12-17T21:47:25.404Z",
+  "rows": [
+    {
+      "event": "story-david-letterman",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 20,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
