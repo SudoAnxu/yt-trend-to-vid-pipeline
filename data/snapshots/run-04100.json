@@ -1,0 +1,16 @@
+{
+  "runNo": 4100,
+  "at": "2026-12-17T17:06:02.538Z",
+  "rows": [
+    {
+      "event": "story-mark-kelly",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 9,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
