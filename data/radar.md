@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4073 · Updated: 17/12/2026, 07:22:30 (Asia/Kolkata)
+Run #4074 · Updated: 17/12/2026, 07:32:00 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,51 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Anthony Davis — 22/100
+### Timothy Olyphant's — 22/100
 
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+**Event:** Timothy Olyphant's: Timothy Olyphant’s R-Rated Thriller Loses 187 Theaters In Its Third Weekend
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (-4 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Anthony Davis filing that will matter in six months — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Nick Nurse — 20/100
-
-**Event:** Nick Nurse: New-look Sixers roster should allow Nick Nurse to get into his ‘bag’ on defense
-
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Nick Nurse nick nurse: 76ers' nick nurse dismisses joel embiid trade narrative amid anthony davis rumor filings actually say — line by line — the detail nobody has explained
+> What the Timothy Olyphant's timothy olyphant's: timothy olyphant’s r-rated thriller loses 187 theaters in its third weekend filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
-
-### Joel Embiid — 19/100
-
-**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
-
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Joel Embiid joel embiid: 76ers' nick nurse dismisses joel embiid trade narrative amid anthony davis rumor filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
-
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>

@@ -1,0 +1,16 @@
+{
+  "runNo": 4074,
+  "at": "2026-12-17T02:02:00.220Z",
+  "rows": [
+    {
+      "event": "story-timothy-olyphant-s",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
