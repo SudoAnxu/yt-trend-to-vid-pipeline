@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4135 · Updated: 18/12/2026, 16:15:06 (Asia/Kolkata)
+Run #4136 · Updated: 18/12/2026, 16:25:54 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,17 +16,17 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Michael Vick — 27/100
+### Michael Vick — 25/100
 
 **Event:** Michael Vick: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+10 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Michael Vick michael vick: , desean jackson set coaching clash for 2027 filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 3h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,7 +34,7 @@ Sources this run: trends(39)
 
 **Event:** Chris Noth: Exclusive | Chris Noth responds to 'deeply offensive' cheating allegations by former Harvard student
 
-**Why now:** 2 source lane(s): news, trends · momentum 27 (-1 vs prev run) · spice 18 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 23 (-4 vs prev run) · spice 18 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,17 +44,17 @@ Sources this run: trends(39)
 
 **Status:** RESEARCH
 
-### Stephen Fleming — 24/100
+### Melissa Mccarthy — 17/100
 
-**Event:** Stephen Fleming: South Africa v England: Joe Root and Stephen Fleming era begins in Johannesburg
+**Event:** Melissa Mccarthy: trending now
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Stephen Fleming stephen fleming: south africa vs england: anrich nortje and bazball errors derail start to stephen fleming era story is actually a money story — the other side of the fight
+> What the Melissa Mccarthy melissa mccarthy: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** RESEARCH
 
