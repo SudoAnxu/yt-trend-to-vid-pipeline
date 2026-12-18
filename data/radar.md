@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4158 · Updated: 19/12/2026, 01:44:07 (Asia/Kolkata)
+Run #4159 · Updated: 19/12/2026, 02:13:15 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -30,15 +30,15 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Trailer Drops Ahead — 20/100
+### Scheyer Said After — 18/100
 
-**Event:** Trailer Drops Ahead: Astartes II Final Trailer Drops Ahead of December 18 Warhammer+ Premiere
+**Event:** Scheyer Said After: What Scheyer Said After The Grambling Game
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 7 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Trailer Drops Ahead trailer drops ahead: astartes ii final trailer drops ahead of december 18 warhammer+ premiere story is actually a money story — the part that was not supposed to be public
+> The Scheyer Said After scheyer said after: what scheyer said after the grambling game story is actually a money story — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
