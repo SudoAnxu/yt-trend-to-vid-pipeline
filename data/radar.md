@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4146 · Updated: 18/12/2026, 21:36:42 (Asia/Kolkata)
+Run #4147 · Updated: 18/12/2026, 21:54:25 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,17 +16,17 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Trevor Lawrence — 18/100
+### Trevor Lawrence — 20/100
 
 **Event:** Trevor Lawrence: WATCH: Trevor Lawrence connects with Josh Cameron for TD vs Patriots
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-18 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+10 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Trevor Lawrence story is a proxy fight about something bigger — the other side of the fight
+> The Trevor Lawrence trevor lawrence: injury update, latest on quinn ewers, jaguars qb1 vs. texans amid nfl playoff race story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Ted Cruz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
