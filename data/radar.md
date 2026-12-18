@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4151 · Updated: 18/12/2026, 23:17:48 (Asia/Kolkata)
+Run #4152 · Updated: 18/12/2026, 23:28:22 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Harry Bring: Meghan Markle and Prince Harry Bring Archie and Lilibet to West End Show as Royals Gather 2 Miles Away
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -30,7 +30,7 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Bruce Springsteen — 14/100
+### Bruce Springsteen — 15/100
 
 **Event:** Bruce Springsteen: to miss 'Jimmy Kimmel' appearance with Tom Morello
 
@@ -48,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Steve Nash: visits ASU football to ‘break up the monotony’ of Kenny Dillingham’s voice
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
