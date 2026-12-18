@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4150 · Updated: 18/12/2026, 22:33:50 (Asia/Kolkata)
+Run #4151 · Updated: 18/12/2026, 23:17:48 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,21 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Will Be — 16/100
+### Harry Bring — 19/100
 
-**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
+**Event:** Harry Bring: Meghan Markle and Prince Harry Bring Archie and Lilibet to West End Show as Royals Gather 2 Miles Away
 
-**Why now:** 1 source lane(s): news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Will Be will be: prediction: a $5,000 investment in nvidia now will be worth this much by the end of 2027 filings actually say — line by line — the other side of the fight
+> What the Harry Bring harry bring: meghan markle and prince harry bring archie and lilibet to west end show as royals gather 2 miles away filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Bruce Springsteen — 14/100
+
+**Event:** Bruce Springsteen: to miss 'Jimmy Kimmel' appearance with Tom Morello
+
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Bruce Springsteen bruce springsteen: pat murphy on meeting bruce springsteen filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Steve Nash — 14/100
+
+**Event:** Steve Nash: visits ASU football to ‘break up the monotony’ of Kenny Dillingham’s voice
+
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Steve Nash steve nash: , bob brenly among arizona sports hall of fame’s newest class filings actually say — line by line — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
