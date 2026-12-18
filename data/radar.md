@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4137 · Updated: 18/12/2026, 17:03:34 (Asia/Kolkata)
+Run #4138 · Updated: 18/12/2026, 17:47:54 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(37)
 
@@ -12,21 +12,35 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Diego County — 17/100
+### Jake Dickert — 20/100
 
-**Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
+**Event:** Jake Dickert: FSU head coach candidate Jake Dickert discussing contract extension
 
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Diego County diego county: highly mutated covid-19 variant, perijove, is dominant in san diego county filings actually say — line by line — the other side of the fight
+> What the Jake Dickert jake dickert: wife filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Ted Cruz — 19/100
+
+**Event:** Ted Cruz: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ted Cruz story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
