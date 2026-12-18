@@ -1,0 +1,23 @@
+{
+  "runNo": 4158,
+  "at": "2026-12-18T20:14:06.750Z",
+  "rows": [
+    {
+      "event": "story-jon-scheyer",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 8,
+      "window": "closed"
+    },
+    {
+      "event": "story-trailer-drops-ahead",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
