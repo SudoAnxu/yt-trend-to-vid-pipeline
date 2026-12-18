@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4139 · Updated: 18/12/2026, 18:40:55 (Asia/Kolkata)
+Run #4140 · Updated: 18/12/2026, 19:02:50 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,47 +16,47 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Robert Downey — 14/100
+### Stephen King — 17/100
 
-**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
+**Event:** Stephen King: Asks Why Taylor Sheridan's Hit Western Series Was Snubbed By The Emmys
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (-15 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Robert Downey robert downey: ready to watch robert downey jr. return in 'avengers: doomsday' at home? here's when it should be on disney+ filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Thomas Castellanos — 16/100
-
-**Event:** Thomas Castellanos: Texas Tech football to start Thomas Castellanos at QB against Arizona
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-16 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Thomas Castellanos thomas castellanos: judge grants tro to texas tech's thomas castellanos, clearing qb to play in cfp filings actually say — line by line — the other side of the fight
+> What the Stephen King stephen king: hbo’s best stephen king adaptation highlights what stranger things was missing filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 8 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
-### Max Purcell — 20/100
+### Luke Fahey — 18/100
 
-**Event:** Max Purcell: Nonthaburi 3: Yaroslav Demin vs Max Purcell
+**Event:** Luke Fahey: Who is Luke Fahey? Meet the 3-star freshman Ohio State’s CFP hopes could be riding on - The Athletic
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-16 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+5 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Max Purcell story is a proxy fight about something bigger — the other side of the fight
+> The Luke Fahey situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 11 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
+
+### Ryan Fox — 31/100
+
+**Event:** Ryan Fox: slams Bryson DeChambeau's conduct and makes Rory McIlroy comparison
+
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Ryan Fox ryan fox: slams bryson dechambeau's conduct and makes rory mcilroy comparison story is actually a money story — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
