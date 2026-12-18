@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4129 · Updated: 18/12/2026, 12:19:45 (Asia/Kolkata)
+Run #4130 · Updated: 18/12/2026, 13:06:18 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,75 +16,75 @@ Sources this run: trends(38)
 
 <details><summary>show</summary>
 
-### Steve Rogers — 18/100
+### Chris Pratt — 21/100
 
-**Event:** Steve Rogers: Thor & Steve Rogers Come Face-To-Face With Doom for the First Time in New 'Avengers' Teaser
+**Event:** Chris Pratt: Says Marvel Has Taken “Hard Action” To Bring Star-Lord Back: “He’s Not Going Anywhere” [Interview]
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Steve Rogers steve rogers: didn’t cause the multiverse to collapse in doomsday, let me explain story is actually a money story — the other side of the fight
+> The Chris Pratt story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Seth Meyers — 20/100
+### Chris Pratt's — 16/100
 
-**Event:** Seth Meyers: Welcomes Tina Fey and Amy Poehler, Changing 13-Year Thanksgiving Tradition
+**Event:** Chris Pratt's: Inside Chris Pratt's 'Terminal List' fight with real Navy SEAL Jack Carr
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 12 (-10 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Seth Meyers seth meyers: trending now story is actually a money story — the other side of the fight
+> The Chris Pratt's story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: news
 
 **Status:** ARCHIVED
 
-### Tom Hiddleston — 15/100
+### Chris Hemsworth — 19/100
 
-**Event:** Tom Hiddleston: In ‘Much Ado,’ Tom Hiddleston and Hayley Atwell Will Make You Swoon
+**Event:** Chris Hemsworth: ‘Thor’ Meets ‘The Iron Man’: Chris Hemsworth Gets Surprise Visit From Rodtang While Filming In Thailand
 
-**Why now:** 2 source lane(s): news, trends · momentum 14 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Tom Hiddleston tom hiddleston: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** KEPT
-
-### Tom Hiddleston's — 19/100
-
-**Event:** Tom Hiddleston's: All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+6 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Tom Hiddleston's tom hiddleston's: all about tom hiddleston’s black fiance zawe ashton’s love story filings actually say — line by line — the other side of the fight
+> What the Chris Hemsworth chris hemsworth: elsa pataky, 50, shows off a sultry side in sheer embellished outfit as chris hemsworth marriage rumors swirl filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Peter Thiel — 27/100
+
+**Event:** Peter Thiel: buys troubled Bel-Air mega-mansion for $130 million
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (-7 vs prev run) · spice 18 · risk 26 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Peter Thiel peter thiel: saudi firm backed by peter thiel fund draws new money during war filings actually say — line by line — the number behind the headline
+
+**Competition:** 17 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Tony Stark — 19/100
+
+**Event:** Tony Stark: why does doom look like tony stark
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tony Stark story is a proxy fight about something bigger — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** RESEARCH
-
-### Jacob Elordi — 19/100
-
-**Event:** Jacob Elordi: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jacob Elordi jacob elordi: kendall jenner and jacob elordi enjoy ski date in aspen filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
