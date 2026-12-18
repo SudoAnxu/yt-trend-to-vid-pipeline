@@ -1,0 +1,16 @@
+{
+  "runNo": 4155,
+  "at": "2026-12-18T19:05:47.031Z",
+  "rows": [
+    {
+      "event": "story-nick-cushing",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}

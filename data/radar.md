@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4154 · Updated: 19/12/2026, 00:04:37 (Asia/Kolkata)
+Run #4155 · Updated: 19/12/2026, 00:35:47 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,49 +12,21 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### William Quietly — 19/100
+### Nick Cushing — 17/100
 
-**Event:** William Quietly: Prince William Quietly Attends Memorial for Childhood Nanny Without Prince Harry
+**Event:** Nick Cushing: Arsenal appoint WSL-winner Nick Cushing as head coach
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the William Quietly william quietly: prince william quietly attends memorial for childhood nanny without prince harry filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Bruce Springsteen — 15/100
-
-**Event:** Bruce Springsteen: to miss 'Jimmy Kimmel' appearance with Tom Morello
-
-**Why now:** 2 source lane(s): news, trends · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Bruce Springsteen bruce springsteen: pat murphy on meeting bruce springsteen filings actually say — line by line — the other side of the fight
+> The Nick Cushing nick cushing: arsenal appoint wsl-winner nick cushing as head coach story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Tim St — 22/100
-
-**Event:** Tim St: ützle is the toast of Germany, Ottawa and the NHL: ‘He can really do it all’
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Tim St story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 12 videos in last 6h · TTS ≈ 6.6h · sources: news
 
 **Status:** RESEARCH
 
