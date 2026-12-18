@@ -1,0 +1,37 @@
+{
+  "runNo": 4160,
+  "at": "2026-12-18T21:01:40.853Z",
+  "rows": [
+    {
+      "event": "story-jay-hill",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 25,
+      "window": "closed"
+    },
+    {
+      "event": "story-eric-weinberg",
+      "alert": "ARCHIVE",
+      "opportunity": 33,
+      "momentum": 36,
+      "window": "closed"
+    },
+    {
+      "event": "story-jon-scheyer",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 8,
+      "window": "closed"
+    },
+    {
+      "event": "story-scheyer-said-after",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 18,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
