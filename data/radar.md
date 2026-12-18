@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4163 · Updated: 19/12/2026, 03:50:28 (Asia/Kolkata)
+Run #4164 · Updated: 19/12/2026, 04:01:37 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
+
+### Ted Scott — 17/100
+
+**Event:** Ted Scott: Scottie Scheffler to play Hero World Challenge without longtime caddie Ted Scott
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ted Scott ted scott: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
 
 ### Will Be — 18/100
 
 **Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
 
-**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 13 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,17 +44,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Will Automatically — 19/100
+### Joey Votto's — 19/100
 
-**Event:** Will Automatically: The U.S. Will Automatically Register All Young Men in the Military Draft Database Starting Soon—Here’s What to
+**Event:** Joey Votto's: “I don’t care how hard you throw” - Chipper Jones clarifies Joey Votto’s important question about modern pitch
 
 **Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Will Automatically story is a proxy fight about something bigger — the other side of the fight
+> What the Joey Votto's joey votto's: “i don’t care how hard you throw” - chipper jones clarifies joey votto’s important question about modern pitch filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
