@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4176 · Updated: 19/12/2026, 11:28:35 (Asia/Kolkata)
+Run #4177 · Updated: 19/12/2026, 12:03:14 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,91 +12,105 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Emma Stone — 21/100
+### Chris Hemsworth — 21/100
 
-**Event:** Emma Stone: trending now
+**Event:** Chris Hemsworth: ‘Thor’ Meets ‘The Iron Man’: Chris Hemsworth Gets Surprise Visit From Rodtang While Filming In Thailand
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+6 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Emma Stone emma stone: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Emma Stone's — 16/100
-
-**Event:** Emma Stone's: R-Rated Cult Classic Officially Returns as a Streaming Hit
-
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+7 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Emma Stone's emma stone's: emma stone’s new rom-com officially removed from 2027 release date filings actually say — line by line — the other side of the fight
+> What the Chris Hemsworth chris hemsworth: is chris hemsworth returning as thor in ‘avengers: secret wars’? filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Liu Says He — 19/100
+### Tom Hiddleston — 18/100
 
-**Event:** Liu Says He: Simu Liu Says He Was ‘a Little Anxious’ About Joining ‘Avengers: Doomsday’ (Exclusive)
+**Event:** Tom Hiddleston: In ‘Much Ado,’ Tom Hiddleston and Hayley Atwell Will Make You Swoon
+
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tom Hiddleston tom hiddleston: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** BOOSTED
+
+### Tom Hiddleston's — 19/100
+
+**Event:** Tom Hiddleston's: All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story
 
 **Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Liu Says He liu says he: 'this unfortunately went on for a really long time' — simu liu says he taught angelina jolie about league of l filings actually say — line by line — the other side of the fight
+> What the Tom Hiddleston's tom hiddleston's: all about tom hiddleston’s black fiance zawe ashton’s love story filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Anthony Mackie's — 19/100
+### Jack Smith — 16/100
 
-**Event:** Anthony Mackie's: Simu Liu addresses Anthony Mackie’s comment about hating an Avengers: Doomsday costar
+**Event:** Jack Smith: Live updates: Jack Smith testifies before the Senate Judiciary Committee
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Anthony Mackie's story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
-
-### Anthony Mackie — 16/100
-
-**Event:** Anthony Mackie: Avengers Star Anthony Mackie Says He'll Film Secret Wars When He's Done on Broadway Playing Macbeth — a Run Th
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-15 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Anthony Mackie story is a proxy fight about something bigger — the other side of the fight
+> The Jack Smith jack smith: trump administration claims jack smith needs doj permission to publish book story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Kevin Feige — 18/100
+### Jack Smith's — 22/100
 
-**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
+**Event:** Jack Smith's: Eric Schmitt defends mix-up that led to viral gaffe during Jack Smith’s hearing
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Kevin Feige story is a proxy fight about something bigger — the detail nobody has explained
+> What the Jack Smith's jack smith's: doj demands to review jack smith's upcoming memoir before publication filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.4h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Owen Wilson — 24/100
+
+**Event:** Owen Wilson: Supreme ball-knower Owen Wilson on "Stick" Season 2 and his near eagle on one of golf's most iconic holes
+
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+7 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 8.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Owen Wilson owen wilson: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 8.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Owen Wilson's — 18/100
+
+**Event:** Owen Wilson's: Stick review – you really need Owen Wilson’s beautiful golf comedy in your life
+
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Owen Wilson's owen wilson's: apple tv officially decides the fate of owen wilson's 'ted lasso' replacement before season 2's finale story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
