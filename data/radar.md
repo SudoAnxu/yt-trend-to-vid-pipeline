@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4172 · Updated: 19/12/2026, 07:24:32 (Asia/Kolkata)
+Run #4173 · Updated: 19/12/2026, 07:57:19 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,77 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Jennifer Garner — 17/100
+### Billy Bob — 25/100
 
-**Event:** Jennifer Garner: Ben Affleck Explains Shared Custody Arrangement With Ex-Wife Jennifer Garner Over Their 3 Kids
+**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jennifer Garner jennifer garner: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 13 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Ben Affleck — 16/100
-
-**Event:** Ben Affleck: Reveals Sudden Casting Change Behind His New Netflix Crime Thriller
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 22 (+5 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 4.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ben Affleck ben affleck: exclusive | inside ben affleck and jennifer garner’s private reunion as child fin follows in their footsteps filings actually say — line by line — the other side of the fight
+> The Billy Bob situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Brandon Miller — 23/100
-
-**Event:** Brandon Miller: NBA rumors, news roundup: Brandon Miller a $200 million man? No Anthony Black extension.
-
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-7 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Brandon Miller brandon miller: drains 3 vs. washington wizards story is actually a money story — the other side of the fight
-
-**Competition:** 10 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
+**Competition:** 16 videos in last 6h · TTS ≈ 4.7h · sources: news
 
 **Status:** ARCHIVED
 
-### Brandon Miller's — 22/100
+### Mark Wahlberg — 22/100
 
-**Event:** Brandon Miller's: The Hornets Must Find an Answer to Brandon Miller’s Growing Concerns
+**Event:** Mark Wahlberg: & Ridley Scott's 135-Minute Crime Thriller Surges on Netflix 9 Years Later
 
 **Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Brandon Miller's brandon miller's: the hornets must find an answer to brandon miller’s growing concerns filings actually say — line by line — the other side of the fight
+> What the Mark Wahlberg mark wahlberg: & ridley scott's 135-minute crime thriller surges on netflix 9 years later filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Josh Hoover — 15/100
+### Mark Wahlberg's — 17/100
 
-**Event:** Josh Hoover: Indiana's Curt Cignetti blasts 'unfair scrutiny' of QB Josh Hoover
+**Event:** Mark Wahlberg's: New FBI Crime Thriller Officially Releases On Digital This Week
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Josh Hoover josh hoover: referee under fire for actions toward josh hoover on byu interception return filings actually say — line by line — the other side of the fight
+> What the Mark Wahlberg's mark wahlberg's: ridley scott & mark wahlberg's oscar-nominated crime thriller is a netflix hit 9 years later filings actually say — line by line — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 15 videos in last 6h · TTS ≈ 3.7h · sources: news
+
+**Status:** ARCHIVED
+
+### Will There — 17/100
+
+**Event:** Will There: ‘The Diplomat’: Will There Be a Season 5?
+
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Will There will there: 'chor nikal ke bhaga 2' ending explained, who betrayed neha over the diamonds, will there be part 3? story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
