@@ -1,0 +1,30 @@
+{
+  "runNo": 4168,
+  "at": "2026-12-19T00:15:14.172Z",
+  "rows": [
+    {
+      "event": "story-david-letterman",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-kevin-durant",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 6,
+      "window": "closed"
+    },
+    {
+      "event": "story-andrew-garfield",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 1,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
