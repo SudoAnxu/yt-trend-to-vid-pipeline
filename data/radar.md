@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4171 · Updated: 19/12/2026, 07:01:48 (Asia/Kolkata)
+Run #4172 · Updated: 19/12/2026, 07:24:32 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,63 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
+
+### Jennifer Garner — 17/100
+
+**Event:** Jennifer Garner: Ben Affleck Explains Shared Custody Arrangement With Ex-Wife Jennifer Garner Over Their 3 Kids
+
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jennifer Garner jennifer garner: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Ben Affleck — 16/100
+
+**Event:** Ben Affleck: Reveals Sudden Casting Change Behind His New Netflix Crime Thriller
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ben Affleck ben affleck: exclusive | inside ben affleck and jennifer garner’s private reunion as child fin follows in their footsteps filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Brandon Miller — 23/100
+
+**Event:** Brandon Miller: NBA rumors, news roundup: Brandon Miller a $200 million man? No Anthony Black extension.
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-7 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Brandon Miller brandon miller: drains 3 vs. washington wizards story is actually a money story — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Brandon Miller's — 22/100
+
+**Event:** Brandon Miller's: The Hornets Must Find an Answer to Brandon Miller’s Growing Concerns
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Brandon Miller's brandon miller's: the hornets must find an answer to brandon miller’s growing concerns filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
 
 ### Josh Hoover — 15/100
 
 **Event:** Josh Hoover: Indiana's Curt Cignetti blasts 'unfair scrutiny' of QB Josh Hoover
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Josh Hoover josh hoover: 'byu took it to him': indiana qb josh hoover has a chance for redemption filings actually say — line by line — the other side of the fight
+> What the Josh Hoover josh hoover: referee under fire for actions toward josh hoover on byu interception return filings actually say — line by line — the other side of the fight
 
 **Competition:** 8 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Nathan Smith — 12/100
-
-**Event:** Nathan Smith: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Nathan Smith nathan smith: and travis head leave adelaide test evenly poised story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Harry Potter — 15/100
-
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
-
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Harry Potter harry potter: first reactions to hbo's harry potter tv series have critics and fans united filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Steven Spielberg — 17/100
-
-**Event:** Steven Spielberg: Tom Cruise Leads Toasts for Steven Spielberg at MoMa Film Gala
-
-**Why now:** 2 source lane(s): news, trends · momentum 22 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Steven Spielberg story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
 
 **Status:** ARCHIVED
 
