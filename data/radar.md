@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4187 · Updated: 19/12/2026, 18:09:03 (Asia/Kolkata)
+Run #4188 · Updated: 19/12/2026, 18:23:26 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,77 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Kate Middleton — 19/100
+### Paul Goldschmidt — 21/100
 
-**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
+**Event:** Paul Goldschmidt: How Yankees’ Paul Goldschmidt can join Rickey Henderson, other former stars in MLB history vs. Red Sox
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-2 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kate Middleton kate middleton: trending now filings actually say — line by line — the other side of the fight
+> What the Paul Goldschmidt paul goldschmidt: facing retirement decision after unfortunate news filings actually say — line by line — what happens next
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 9 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Kate Middleton's — 20/100
+### Todd Bowles — 14/100
 
-**Event:** Kate Middleton's: Kensington Palace Releases New Photo of Prince William and Kate Middleton's Kids
+**Event:** Todd Bowles: trending now
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kate Middleton's kate middleton's: forget sequins: kate middleton's christmas lunch look is the cozy-chic formula of the season filings actually say — line by line — the other side of the fight
+> What the Todd Bowles todd bowles: on bucky irving filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 9 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Fans Say It's — 19/100
+### Christopher Guest — 28/100
 
-**Event:** Fans Say It's: A First-Of-Its-Kind Oreo Just Hit Store Shelves—And Fans Say It’s a ‘GAME CHANGER’
+**Event:** Christopher Guest: Jamie Lee Curtis shares rare photo with husband Christopher Guest for 42nd wedding anniversary
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Fans Say It's fans say it's: disney world is finally calling out line cutters, and fans say it’s about time filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Andrew Garfield — 25/100
-
-**Event:** Andrew Garfield: Luca Guadagnino's 'Artificial' Red Carpet Premiere Photos: Andrew Garfield, Jason Schwartzman, Billie Lourd, I
-
-**Why now:** 2 source lane(s): news, trends · momentum 19 (+18 vs prev run) · spice 13 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Andrew Garfield andrew garfield: how andrew garfield says he prepared to play openai ceo sam altman in new film story is actually a money story — the other side of the fight
+> What the Christopher Guest christopher guest: jamie lee curtis shares rare photo with husband christopher guest for 42nd wedding anniversary filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Sam Altman — 14/100
+### Lee Curtis — 23/100
 
-**Event:** Sam Altman: to Decoded: ‘The world should accept some bad things happening’ for the benefits of AI
+**Event:** Lee Curtis: 'Sender', Starring Britt Lower & Jamie Lee Curtis, Gets US Deal
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-13 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-5 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Sam Altman sam altman: how andrew garfield says he prepared to play openai ceo sam altman in new film story is actually a money story — the other side of the fight
+> What the Lee Curtis lee curtis: jamie lee curtis shares rare photo with husband christopher guest for 42nd wedding anniversary filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
