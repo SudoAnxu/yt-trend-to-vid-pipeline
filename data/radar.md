@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4213 · Updated: 20/12/2026, 03:54:30 (Asia/Kolkata)
+Run #4214 · Updated: 20/12/2026, 04:21:42 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,35 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Thomas Castellanos — 18/100
+### Joe Milton — 17/100
 
-**Event:** Thomas Castellanos: Texas Tech football to start Thomas Castellanos at QB against Arizona
+**Event:** Joe Milton: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (+10 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Thomas Castellanos thomas castellanos: ncaa loses appeal of texas tech qb thomas castellanos ruling story is actually a money story — the other side of the fight
+> The Joe Milton story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Eli Stowers — 23/100
+### John Harbaugh's — 18/100
 
-**Event:** Eli Stowers: trending now
+**Event:** John Harbaugh's: Cam Skattebo Reacts to Najee Harris Being Released by John Harbaugh's Giants, 'Nobody Is Safe'
 
-**Why now:** 2 source lane(s): trends, news · momentum 27 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Eli Stowers story is a proxy fight about something bigger — the other side of the fight
+> What the John Harbaugh's john harbaugh's: presser points: coach john harbaugh's postgame quotes & takeaways filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 3.9h · sources: news
+
+**Status:** ARCHIVED
+
+### Will Shipley — 22/100
+
+**Event:** Will Shipley: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Will Shipley story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### James Cook — 19/100
+
+**Event:** James Cook: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The James Cook story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: trends, news
 
 **Status:** ARCHIVED
 
