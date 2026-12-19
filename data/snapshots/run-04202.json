@@ -1,0 +1,16 @@
+{
+  "runNo": 4202,
+  "at": "2026-12-19T18:00:51.463Z",
+  "rows": [
+    {
+      "event": "story-will-lankshear",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
