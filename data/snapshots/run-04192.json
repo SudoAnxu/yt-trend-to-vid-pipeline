@@ -1,0 +1,23 @@
+{
+  "runNo": 4192,
+  "at": "2026-12-19T14:46:13.861Z",
+  "rows": [
+    {
+      "event": "story-be-lost-after",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-daniel-farke",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
