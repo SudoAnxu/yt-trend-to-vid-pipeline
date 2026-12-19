@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4183 · Updated: 19/12/2026, 15:45:52 (Asia/Kolkata)
+Run #4184 · Updated: 19/12/2026, 15:57:48 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Jeff Bezos': Day 1 Families Fund awards $1.25 million to Milwaukee homeless shelter
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 16 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 16 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -57,34 +57,6 @@ Sources this run: trends(40)
 **Competition:** 8 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Will Be — 17/100
-
-**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
-
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Will Be will be: prediction: spacex will be the most-watched stock of 2027, and elon musk is only part of the reason filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Ray Gunn — 18/100
-
-**Event:** Ray Gunn: Scarlett Johansson Reveals the Most Challenging Song She Recorded for Ray Gunn : ‘A Pain in the Ass’ (Exclusiv
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Ray Gunn ray gunn: scarlett johansson reveals the most challenging song she recorded for ray gunn : ‘a pain in the ass’ (exclusiv story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
