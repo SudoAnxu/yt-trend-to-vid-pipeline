@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4214 · Updated: 20/12/2026, 04:21:42 (Asia/Kolkata)
+Run #4215 · Updated: 20/12/2026, 04:44:22 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Joe Milton — 17/100
+### Nick Sirianni — 19/100
 
-**Event:** Joe Milton: trending now
+**Event:** Nick Sirianni: explains why Makai Lemon’s role could grow with Eagles
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Joe Milton story is a proxy fight about something bigger — the other side of the fight
+> What the Nick Sirianni nick sirianni: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### John Harbaugh's — 18/100
+### David Gonz — 19/100
 
-**Event:** John Harbaugh's: Cam Skattebo Reacts to Najee Harris Being Released by John Harbaugh's Giants, 'Nobody Is Safe'
+**Event:** David Gonz: Primer parte médico de figura de América de Cali que preocupa a David González: no va contra Millonarios
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the John Harbaugh's john harbaugh's: presser points: coach john harbaugh's postgame quotes & takeaways filings actually say — line by line — the other side of the fight
+> What the David Gonz david gonz: ález confía en el plan del américa para ganar la copa betplay en manizales contra once caldas filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.9h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Will Shipley — 22/100
+### Kevin Burkhardt — 22/100
 
-**Event:** Will Shipley: trending now
+**Event:** Kevin Burkhardt: ‘You Don’t Have To Be Best Friends,’ ‘We Are Super Close’ — Kevin Burkhardt Peels Back The Curtain on Working 
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Will Shipley story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### James Cook — 19/100
-
-**Event:** James Cook: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The James Cook story is a proxy fight about something bigger — the other side of the fight
+> What the Kevin Burkhardt kevin burkhardt: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
