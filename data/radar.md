@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4209 · Updated: 20/12/2026, 01:55:20 (Asia/Kolkata)
+Run #4210 · Updated: 20/12/2026, 02:23:38 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,65 +12,37 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Martin Sheen — 13/100
+### Kirk Ferentz — 20/100
 
-**Event:** Martin Sheen: Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in ‘Happy Jack’ at AMC
+**Event:** Kirk Ferentz: trending now
 
-**Why now:** 1 source lane(s): news · momentum 13 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Martin Sheen martin sheen: praises son charlie sheen’s healing and sobriety: ‘you’ve become your true self now more than ever’ story is actually a money story — the other side of the fight
+> What the Kirk Ferentz kirk ferentz: oldest coaches in college football: where kirk ferentz, curt cignetti, more rank in 2026 filings actually say — line by line — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 5.6h · sources: news
+**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Ben Affleck — 20/100
+### Hank Brown — 16/100
 
-**Event:** Ben Affleck: Reveals Sudden Casting Change Behind His New Netflix Crime Thriller
+**Event:** Hank Brown: Kirk Ferentz -- Iowa can't count on Hank Brown being ready Fri.
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 6 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Ben Affleck story is a proxy fight about something bigger — the other side of the fight
+> What the Hank Brown hank brown: iowa qb hank brown filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
-
-### Matt Damon — 24/100
-
-**Event:** Matt Damon: Casey Affleck on Matt Damon Rivalry, a Chris Nolan Phone Call and Being a Proud “Hollywood Outsider”
-
-**Why now:** 2 source lane(s): news, trends · momentum 16 (-1 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Matt Damon story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Actor Than Ben — 25/100
-
-**Event:** Actor Than Ben: Matt Damon Says He's a Better Actor Than Ben Affleck Per Netflix Data
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Actor Than Ben story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 5.3h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
