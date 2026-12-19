@@ -1,0 +1,23 @@
+{
+  "runNo": 4213,
+  "at": "2026-12-19T22:24:29.877Z",
+  "rows": [
+    {
+      "event": "story-thomas-castellanos",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 20,
+      "window": "closed"
+    },
+    {
+      "event": "story-eli-stowers",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 27,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
