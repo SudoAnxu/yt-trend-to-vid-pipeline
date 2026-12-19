@@ -1,0 +1,16 @@
+{
+  "runNo": 4207,
+  "at": "2026-12-19T19:55:54.687Z",
+  "rows": [
+    {
+      "event": "story-james-marsden",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 16,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
