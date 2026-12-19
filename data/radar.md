@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4182 · Updated: 19/12/2026, 15:14:52 (Asia/Kolkata)
+Run #4183 · Updated: 19/12/2026, 15:45:52 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,11 +16,39 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Stephen King — 17/100
+
+**Event:** Stephen King: Asks Why Taylor Sheridan's Hit Western Series Was Snubbed By The Emmys
+
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Stephen King stephen king: hbo’s best stephen king adaptation highlights what stranger things was missing filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
+
+### Jeff Bezos' — 25/100
+
+**Event:** Jeff Bezos': Day 1 Families Fund awards $1.25 million to Milwaukee homeless shelter
+
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 16 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jeff Bezos' story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
+
 ### Paul Rudd — 16/100
 
 **Event:** Paul Rudd: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,59 +58,31 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Nick Fury — 30/100
+### Will Be — 17/100
 
-**Event:** Nick Fury: Samuel L. Jackson Calls Out Marvel Over Lack of Nick Fury in Avengers Movies: ‘They Know How I Feel About It’
+**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
 
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Nick Fury story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news
-
-**Status:** RESEARCH
-
-### Pedro Pascal — 20/100
-
-**Event:** Pedro Pascal: We’re Dangerously Close to Another #OscarsSoWhite Year. Can Zendaya, Colman Domingo, Pedro Pascal and More Pre
-
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+0 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Pedro Pascal story is a proxy fight about something bigger — the other side of the fight
+> What the Will Be will be: prediction: spacex will be the most-watched stock of 2027, and elon musk is only part of the reason filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Robert Downey — 16/100
+### Ray Gunn — 18/100
 
-**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
+**Event:** Ray Gunn: Scarlett Johansson Reveals the Most Challenging Song She Recorded for Ray Gunn : ‘A Pain in the Ass’ (Exclusiv
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Robert Downey robert downey: "super cupids": the fantastic four and robert downey jr. on joining the doomsday family filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Reed Richards — 21/100
-
-**Event:** Reed Richards: actor Pedro Pascal says Marvel would be "crazy" not to play off the Mister Fantastic and Doctor Doom comics dy
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Reed Richards story is a proxy fight about something bigger — the other side of the fight
+> The Ray Gunn ray gunn: scarlett johansson reveals the most challenging song she recorded for ray gunn : ‘a pain in the ass’ (exclusiv story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
 
