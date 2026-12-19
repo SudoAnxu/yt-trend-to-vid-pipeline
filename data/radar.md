@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4198 · Updated: 19/12/2026, 21:44:12 (Asia/Kolkata)
+Run #4199 · Updated: 19/12/2026, 22:43:42 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,33 +16,33 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Billy Bob — 15/100
+### Josh Brolin — 16/100
 
-**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
+**Event:** Josh Brolin: trending now
 
-**Why now:** 1 source lane(s): news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Billy Bob billy bob: landman teases who replaces billy bob thornton’s tommy in season 3 filings actually say — line by line — the other side of the fight
+> What the Josh Brolin josh brolin: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 3.9h · sources: news
+**Competition:** 21 videos in last 6h · TTS ≈ 4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Michael Kelly — 24/100
+### Greg Rousseau — 28/100
 
-**Event:** Michael Kelly: 'Landman' S3 has Tommy Norris flying high, facing new rival Michael Kelly
+**Event:** Greg Rousseau: 2026 NFL midseason awards: Joe Burrow, Greg Rousseau and David Bailey among my selections
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 13 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 21 (+14 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Michael Kelly michael kelly: 'landman' s3 has tommy norris flying high, facing new rival michael kelly filings actually say — line by line — the other side of the fight
+> The Greg Rousseau story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 5 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
