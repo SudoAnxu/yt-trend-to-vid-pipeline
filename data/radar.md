@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4173 · Updated: 19/12/2026, 07:57:19 (Asia/Kolkata)
+Run #4174 · Updated: 19/12/2026, 09:28:39 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,49 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Billy Bob — 25/100
+### Kevin Durant — 22/100
 
-**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
+**Event:** Kevin Durant: trending now
 
-**Why now:** 1 source lane(s): news · momentum 22 (+5 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 4.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+14 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Billy Bob situation is weirder than the clips suggest — the other side of the fight
+> The Kevin Durant story is a proxy fight about something bigger — the detail nobody has explained
 
-**Competition:** 16 videos in last 6h · TTS ≈ 4.7h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Mark Wahlberg — 22/100
+### Austin Reaves — 17/100
 
-**Event:** Mark Wahlberg: & Ridley Scott's 135-Minute Crime Thriller Surges on Netflix 9 Years Later
+**Event:** Austin Reaves: Matisse Thybulle Knows Guarding Luka Doncic & Austin Reaves In Practice Will Make Him Better
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Mark Wahlberg mark wahlberg: & ridley scott's 135-minute crime thriller surges on netflix 9 years later filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Mark Wahlberg's — 17/100
-
-**Event:** Mark Wahlberg's: New FBI Crime Thriller Officially Releases On Digital This Week
-
-**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mark Wahlberg's mark wahlberg's: ridley scott & mark wahlberg's oscar-nominated crime thriller is a netflix hit 9 years later filings actually say — line by line — the other side of the fight
+> What the Austin Reaves austin reaves: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 15 videos in last 6h · TTS ≈ 3.7h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Will There — 17/100
+### Kevin Feige — 15/100
 
-**Event:** Will There: ‘The Diplomat’: Will There Be a Season 5?
+**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Will There will there: 'chor nikal ke bhaga 2' ending explained, who betrayed neha over the diamonds, will there be part 3? story is actually a money story — the other side of the fight
+> What the Kevin Feige kevin feige: marvel studios president kevin feige on wanda’s end tag return: 'there was an opportunity’ due to ‘doomsday' filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
