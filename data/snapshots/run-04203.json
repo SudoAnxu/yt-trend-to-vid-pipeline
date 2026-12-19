@@ -1,0 +1,16 @@
+{
+  "runNo": 4203,
+  "at": "2026-12-19T18:38:55.453Z",
+  "rows": [
+    {
+      "event": "story-david-corenswet",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
