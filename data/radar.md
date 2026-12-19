@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4178 · Updated: 19/12/2026, 12:47:49 (Asia/Kolkata)
+Run #4179 · Updated: 19/12/2026, 13:53:37 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,135 +12,79 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (9)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Peter Thiel — 23/100
+### Pedro Pascal — 20/100
 
-**Event:** Peter Thiel: buys troubled Bel-Air mega-mansion for $130 million
+**Event:** Pedro Pascal: We’re Dangerously Close to Another #OscarsSoWhite Year. Can Zendaya, Colman Domingo, Pedro Pascal and More Pre
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (+7 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 6.8h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+7 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Peter Thiel story is a proxy fight about something bigger — the number behind the headline
+> What the Pedro Pascal pedro pascal: there’s nothing pedro pascal loves more than getting to fight with daddy robert on the big screen in 'avengers filings actually say — line by line — the other side of the fight
 
-**Competition:** 17 videos in last 6h · TTS ≈ 6.8h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Peter Thiel's — 21/100
+### Pedro Pascal's — 21/100
 
-**Event:** Peter Thiel's: $17 Billion of SpaceX Stock Left Peter Thiel’s Fund Last Quarter
+**Event:** Pedro Pascal's: Bella Ramsey Is ‘The General’ on The Last of Us Season 3 After Pedro Pascal’s Exit
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 24 (+9 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Peter Thiel's peter thiel's: inside peter thiel’s $225 million-plus property portfolio filings actually say — line by line — the number behind the headline
+> What the Pedro Pascal's pedro pascal's: pedro pascal’s most important avengers: doomsday scene is causing controversy, here’s why filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 16 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### James Marsden — 21/100
+### Robert Downey — 14/100
 
-**Event:** James Marsden: Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’
+**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The James Marsden story is a proxy fight about something bigger — the other side of the fight
+> What the Robert Downey robert downey: pedro pascal’s greeting with robert downey jr. drew ‘creepy’ comments. a photographer had requested the kiss. filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 5.3h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Ethan Klein — 24/100
+
+**Event:** Ethan Klein: Is Trisha Paytas A Witch? From Ethan Klein To Charli D'Amelio, She Has A Knack For Predicting The Future
+
+**Why now:** 2 source lane(s): news, trends · momentum 23 (+9 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Ethan Klein ethan klein: speaks out in deleted livestream after ‘h3’ ex-intern confirms affair filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Ethan Klein's — 26/100
+
+**Event:** Ethan Klein's: estranged wife shows disgraced YouTuber what he's missing after mistress reveals identity
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 12 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Ethan Klein's situation is weirder than the clips suggest — the detail nobody has explained
+
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
 
 **Status:** RESEARCH
-
-### Tony Stark — 14/100
-
-**Event:** Tony Stark: why does doom look like tony stark
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Tony Stark story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Kevin Feige — 21/100
-
-**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
-
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+10 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Kevin Feige situation is weirder than the clips suggest — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Patrick Stewart — 19/100
-
-**Event:** Patrick Stewart: , ‘Star Trek’ Captain and ‘X-Men’ Superhero, Dies at 86
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+2 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Patrick Stewart story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Patrick Stewart's — 14/100
-
-**Event:** Patrick Stewart's: What Patrick Stewart’s ‘brief’ dementia journey reveals about lifespans after diagnosis
-
-**Why now:** 1 source lane(s): news · momentum 15 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Patrick Stewart's patrick stewart's: everything you need to know about patrick stewart’s final performance in ‘doomsday’ filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Colin Farrell — 16/100
-
-**Event:** Colin Farrell: Taylor Swift Drops New 13-Second ‘Patient Zero’ Music Video Tease Featuring Dakota Johnson and Colin Farrell
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Colin Farrell colin farrell: exclusive: avengers doomsday directors address cillian murphy rumours, tease colin farrell team-up filings actually say — line by line — the other side of the fight
-
-**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jake Gyllenhaal's — 19/100
-
-**Event:** Jake Gyllenhaal's: 123-Minute Sci-Fi Action Thriller Is Officially the Biggest Movie on Netflix
-
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jake Gyllenhaal's jake gyllenhaal's: donnie darko sequel plans with jake gyllenhaal's return revealed by original director filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
 
 
 </details>
