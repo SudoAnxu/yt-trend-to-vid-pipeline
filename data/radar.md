@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4168 · Updated: 19/12/2026, 05:45:14 (Asia/Kolkata)
+Run #4169 · Updated: 19/12/2026, 06:19:24 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,45 +16,45 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### David Letterman — 17/100
+### David Muir — 14/100
 
-**Event:** David Letterman: trending now
+**Event:** David Muir: ABC World News Tonight with David Muir Full Broadcast - Nov. 2, 2026
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> The David Letterman david letterman: pat mcafee praised by david letterman: 'in certain contexts, he's excellent' story is actually a money story — the other side of the fight
+> What the David Muir david muir: made in america david muir tonight filings actually say — line by line — the other side of the fight
 
-**Competition:** 21 videos in last 6h · TTS ≈ 6h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** BOOSTED
+**Status:** ARCHIVED
+
+### Thomas Castellanos — 17/100
+
+**Event:** Thomas Castellanos: Texas Tech football to start Thomas Castellanos at QB against Arizona
+
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+10 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Thomas Castellanos thomas castellanos: ncaa loses appeal of texas tech qb thomas castellanos ruling story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### Kevin Durant — 18/100
 
 **Event:** Kevin Durant: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-16 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Kevin Durant kevin durant: grizzlies vs rockets score updates, kevin durant, cedric coward highlights filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Andrew Garfield — 13/100
-
-**Event:** Andrew Garfield: Luca Guadagnino's 'Artificial' Red Carpet Premiere Photos: Andrew Garfield, Jason Schwartzman, Billie Lourd, I
-
-**Why now:** 2 source lane(s): news, trends · momentum 1 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Andrew Garfield story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news, trends
 
 **Status:** ARCHIVED
 
