@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4177 · Updated: 19/12/2026, 12:03:14 (Asia/Kolkata)
+Run #4178 · Updated: 19/12/2026, 12:47:49 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,105 +12,133 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (9)
 
 <details><summary>show</summary>
 
-### Chris Hemsworth — 21/100
+### Peter Thiel — 23/100
 
-**Event:** Chris Hemsworth: ‘Thor’ Meets ‘The Iron Man’: Chris Hemsworth Gets Surprise Visit From Rodtang While Filming In Thailand
+**Event:** Peter Thiel: buys troubled Bel-Air mega-mansion for $130 million
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (+7 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 18 (+7 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 6.8h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Chris Hemsworth chris hemsworth: is chris hemsworth returning as thor in ‘avengers: secret wars’? filings actually say — line by line — the detail nobody has explained
+> The Peter Thiel story is a proxy fight about something bigger — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+**Competition:** 17 videos in last 6h · TTS ≈ 6.8h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Tom Hiddleston — 18/100
+### Peter Thiel's — 21/100
 
-**Event:** Tom Hiddleston: In ‘Much Ado,’ Tom Hiddleston and Hayley Atwell Will Make You Swoon
+**Event:** Peter Thiel's: $17 Billion of SpaceX Stock Left Peter Thiel’s Fund Last Quarter
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Tom Hiddleston tom hiddleston: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** BOOSTED
-
-### Tom Hiddleston's — 19/100
-
-**Event:** Tom Hiddleston's: All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tom Hiddleston's tom hiddleston's: all about tom hiddleston’s black fiance zawe ashton’s love story filings actually say — line by line — the other side of the fight
+> What the Peter Thiel's peter thiel's: inside peter thiel’s $225 million-plus property portfolio filings actually say — line by line — the number behind the headline
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### James Marsden — 21/100
+
+**Event:** James Marsden: Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The James Marsden story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 5.3h · sources: news
 
 **Status:** RESEARCH
 
-### Jack Smith — 16/100
+### Tony Stark — 14/100
 
-**Event:** Jack Smith: Live updates: Jack Smith testifies before the Senate Judiciary Committee
+**Event:** Tony Stark: why does doom look like tony stark
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-15 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jack Smith jack smith: trump administration claims jack smith needs doj permission to publish book story is actually a money story — the other side of the fight
+> The Tony Stark story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Kevin Feige — 21/100
+
+**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
+
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+10 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Kevin Feige situation is weirder than the clips suggest — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Jack Smith's — 22/100
+### Patrick Stewart — 19/100
 
-**Event:** Jack Smith's: Eric Schmitt defends mix-up that led to viral gaffe during Jack Smith’s hearing
+**Event:** Patrick Stewart: , ‘Star Trek’ Captain and ‘X-Men’ Superhero, Dies at 86
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+2 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jack Smith's jack smith's: doj demands to review jack smith's upcoming memoir before publication filings actually say — line by line — the other side of the fight
+> The Patrick Stewart story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Patrick Stewart's — 14/100
+
+**Event:** Patrick Stewart's: What Patrick Stewart’s ‘brief’ dementia journey reveals about lifespans after diagnosis
+
+**Why now:** 1 source lane(s): news · momentum 15 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Patrick Stewart's patrick stewart's: everything you need to know about patrick stewart’s final performance in ‘doomsday’ filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Colin Farrell — 16/100
+
+**Event:** Colin Farrell: Taylor Swift Drops New 13-Second ‘Patient Zero’ Music Video Tease Featuring Dakota Johnson and Colin Farrell
+
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Colin Farrell colin farrell: exclusive: avengers doomsday directors address cillian murphy rumours, tease colin farrell team-up filings actually say — line by line — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jake Gyllenhaal's — 19/100
+
+**Event:** Jake Gyllenhaal's: 123-Minute Sci-Fi Action Thriller Is Officially the Biggest Movie on Netflix
+
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jake Gyllenhaal's jake gyllenhaal's: donnie darko sequel plans with jake gyllenhaal's return revealed by original director filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Owen Wilson — 24/100
-
-**Event:** Owen Wilson: Supreme ball-knower Owen Wilson on "Stick" Season 2 and his near eagle on one of golf's most iconic holes
-
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+7 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 8.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Owen Wilson owen wilson: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 13 videos in last 6h · TTS ≈ 8.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Owen Wilson's — 18/100
-
-**Event:** Owen Wilson's: Stick review – you really need Owen Wilson’s beautiful golf comedy in your life
-
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Owen Wilson's owen wilson's: apple tv officially decides the fate of owen wilson's 'ted lasso' replacement before season 2's finale story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
