@@ -1,0 +1,37 @@
+{
+  "runNo": 4171,
+  "at": "2026-12-19T01:31:47.243Z",
+  "rows": [
+    {
+      "event": "story-josh-hoover",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-nathan-smith",
+      "alert": "ARCHIVE",
+      "opportunity": 12,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-harry-potter",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 9,
+      "window": "closed"
+    },
+    {
+      "event": "story-steven-spielberg",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 22,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
