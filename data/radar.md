@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4205 · Updated: 20/12/2026, 00:44:44 (Asia/Kolkata)
+Run #4206 · Updated: 20/12/2026, 00:56:10 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(39)
 
@@ -16,11 +16,25 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
+### Todd Blanche — 19/100
+
+**Event:** Todd Blanche: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Todd Blanche todd blanche: sulks over 'trash talk' as most of dc 'hates' trump's inner circle: nyt filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Ryan Seacrest — 20/100
 
 **Event:** Ryan Seacrest: Fans React to Shocking Way He Eats His Pizza
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,31 +44,17 @@ Sources this run: trends(39)
 
 **Status:** ARCHIVED
 
-### Luke Hughes — 13/100
+### Luke Hughes — 14/100
 
 **Event:** Luke Hughes: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Luke Hughes luke hughes: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 6 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Malik Willis — 20/100
-
-**Event:** Malik Willis: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Malik Willis story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 17 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
