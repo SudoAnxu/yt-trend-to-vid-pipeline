@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4215 · Updated: 20/12/2026, 04:44:22 (Asia/Kolkata)
+Run #4216 · Updated: 20/12/2026, 05:18:45 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,49 +12,35 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Nick Sirianni — 19/100
+### Connor Mcdavid — 18/100
 
-**Event:** Nick Sirianni: explains why Makai Lemon’s role could grow with Eagles
+**Event:** Connor Mcdavid: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 17 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Nick Sirianni nick sirianni: trending now filings actually say — line by line — the other side of the fight
+> What the Connor Mcdavid connor mcdavid: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** ARCHIVED
 
-### David Gonz — 19/100
+### Thomas Castellanos — 22/100
 
-**Event:** David Gonz: Primer parte médico de figura de América de Cali que preocupa a David González: no va contra Millonarios
+**Event:** Thomas Castellanos: Texas Tech football to start Thomas Castellanos at QB against Arizona
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the David Gonz david gonz: ález confía en el plan del américa para ganar la copa betplay en manizales contra once caldas filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Kevin Burkhardt — 22/100
-
-**Event:** Kevin Burkhardt: ‘You Don’t Have To Be Best Friends,’ ‘We Are Super Close’ — Kevin Burkhardt Peels Back The Curtain on Working 
-
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 4 · risk 26 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Kevin Burkhardt kevin burkhardt: trending now filings actually say — line by line — the other side of the fight
+> The Thomas Castellanos thomas castellanos: a long, strange week for texas tech qb thomas castellanos leads him to miami for cfp game story is actually a money story — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
