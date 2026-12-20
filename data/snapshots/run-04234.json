@@ -1,0 +1,23 @@
+{
+  "runNo": 4234,
+  "at": "2026-12-20T11:50:40.650Z",
+  "rows": [
+    {
+      "event": "story-stanley-cup",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 24,
+      "window": "closed"
+    },
+    {
+      "event": "story-joe-root",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
