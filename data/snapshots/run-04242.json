@@ -1,0 +1,16 @@
+{
+  "runNo": 4242,
+  "at": "2026-12-20T15:35:57.989Z",
+  "rows": [
+    {
+      "event": "story-adam-hamilton",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 30,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
