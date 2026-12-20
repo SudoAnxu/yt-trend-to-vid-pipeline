@@ -1,0 +1,16 @@
+{
+  "runNo": 4238,
+  "at": "2026-12-20T14:08:33.907Z",
+  "rows": [
+    {
+      "event": "story-chris-hubbard",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 25,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
