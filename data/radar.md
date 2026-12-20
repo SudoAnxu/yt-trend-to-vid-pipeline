@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4224 · Updated: 20/12/2026, 11:27:52 (Asia/Kolkata)
+Run #4225 · Updated: 20/12/2026, 12:11:46 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,149 +12,163 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (10)
+## ⚫ ARCHIVED (11)
 
 <details><summary>show</summary>
 
-### Stanley Cup — 19/100
+### Hugh Jackman — 17/100
 
-**Event:** Stanley Cup: Benn still ‘putting in the work,’ chasing Stanley Cup with Stars
+**Event:** Hugh Jackman: trending now
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Stanley Cup stanley cup: karel vejmelka’s brilliance powers utah mammoth past reigning stanley cup champions filings actually say — line by line — the other side of the fight
+> The Hugh Jackman story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Lewis Pullman — 13/100
+### Hugh Jackman's — 13/100
 
-**Event:** Lewis Pullman: Kaia Gerber and Lewis Pullman Split After Nearly 2 Years of Dating, Source Says They Were ‘Drifting Apart’ (Ex
+**Event:** Hugh Jackman's: Gritty 126-Minute Thriller Is Officially HBO Max's Biggest Streaming Hit
 
-**Why now:** 1 source lane(s): news · momentum 11 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Lewis Pullman lewis pullman: recalls joseph quinn’s ‘meta’ wellness check on avengers: doomsday set filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** RESEARCH
-
-### John Mulaney — 21/100
-
-**Event:** John Mulaney: Druski, Inde Navarrette & John Mulaney Set As ‘SNL’ Hosts For Season 52
-
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the John Mulaney john mulaney: trending now filings actually say — line by line — the other side of the fight
+> The Hugh Jackman's hugh jackman's: the simpsons role explained story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news
 
 **Status:** ARCHIVED
 
-### Olivia Munn — 18/100
+### Howard Lutnick — 18/100
 
-**Event:** Olivia Munn: trending now
+**Event:** Howard Lutnick: is one big problem for the Trump administration
 
-**Why now:** 2 source lane(s): trends, news · momentum 2 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Olivia Munn olivia munn: not even olivia munn and john mulaney can escape elf on the shelf filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Amanda Seyfried — 14/100
-
-**Event:** Amanda Seyfried: Is Jump-Scared by 9-Year-Old Daughter Nina Wearing Scream Mask in Hilarious Video
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 11 (-7 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Amanda Seyfried amanda seyfried: a certain kind of performer excels at hosting snl. amanda seyfried is further proof of it. story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Amanda Seyfried's — 19/100
-
-**Event:** Amanda Seyfried's: 'Mamma Mia!' Star Amanda Seyfried's Sweet Joni Mitchell Cover Turns Into a Scene From 'Scream' in a Matter of 
-
-**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Amanda Seyfried's amanda seyfried's: watch all of amanda seyfried's snl sketches & monologue from december 5, 2026 filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** ARCHIVED
-
-### Hannah Hidalgo — 21/100
-
-**Event:** Hannah Hidalgo: Notre Dame's Leah Macy emerging as ideal co-star for Hannah Hidalgo ahead of Sweet 16 rematch with Vanderbilt
-
-**Why now:** 2 source lane(s): news, trends · momentum 34 (+15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Hannah Hidalgo story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
-
-**Status:** BOOSTED
-
-### Tom Hiddleston — 17/100
-
-**Event:** Tom Hiddleston: In ‘Much Ado,’ Tom Hiddleston and Hayley Atwell Will Make You Swoon
-
-**Why now:** 2 source lane(s): news, trends · momentum 19 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Tom Hiddleston tom hiddleston: trending now filings actually say — line by line — the other side of the fight
+> What the Howard Lutnick howard lutnick: pete davidson on 'snl': returns as howard lutnick, mocks trump filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
-**Status:** BOOSTED
+**Status:** ARCHIVED
 
-### Tom Hiddleston's — 19/100
+### Tony Stark — 16/100
 
-**Event:** Tom Hiddleston's: All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story
+**Event:** Tony Stark: why does doom look like tony stark
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Tom Hiddleston's tom hiddleston's: all about tom hiddleston’s black fiance zawe ashton’s love story filings actually say — line by line — the other side of the fight
+> The Tony Stark story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** KEPT
+
+### Ethan Hawke — 27/100
+
+**Event:** Ethan Hawke: Explains Why It’s Important to ‘Have a Backbone’ If ‘You’re Going to Be in the Public Sphere’ (Exclusive)
+
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+6 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ethan Hawke ethan hawke: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 14 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Olivia Rodrigo — 20/100
+
+**Event:** Olivia Rodrigo: tour
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Olivia Rodrigo olivia rodrigo: concerts bring fans, drive business in downtown sacramento filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Olivia Rodrigo's — 14/100
+
+**Event:** Olivia Rodrigo's: Chicago opener blossoms into an unforgettable night
+
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Olivia Rodrigo's olivia rodrigo's: meet the all-woman road band powering olivia rodrigo’s world tour filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
+
+### Danny Ramirez — 17/100
+
+**Event:** Danny Ramirez: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Danny Ramirez danny ramirez: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** RESEARCH
+
+### Robert Pattinson — 17/100
+
+**Event:** Robert Pattinson: James Bond Surprise: Robert Pattinson Screen Tested to Play 007
+
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Robert Pattinson robert pattinson: scarlett johansson says she wanted to work with robert pattinson for years before joining ‘the batman part ii’ filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Johansson Says She — 20/100
+
+**Event:** Johansson Says She: Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Johansson Says She johansson says she: scarlett johansson says she wanted to work with robert pattinson for years before joining ‘the batman part ii’ filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** RESEARCH
+
+### Lohan Shares Throwback — 24/100
+
+**Event:** Lohan Shares Throwback: Lindsay Lohan Shares Throwback Photo of Herself, Says ‘If Only She Knew’ the ‘Lessons She’d Learn’
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 4 · risk 64 · external momentum 28 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Lohan Shares Throwback lohan shares throwback: lindsay lohan shares throwback photo of herself, says ‘if only she knew’ the ‘lessons she’d learn’ filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
-
-### Stephen Miller — 22/100
-
-**Event:** Stephen Miller: wife
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-5 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Stephen Miller stephen miller: tucker carlson says trump, stephen miller 'betrayed their voters' over iran war: 'only cared about...' filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
