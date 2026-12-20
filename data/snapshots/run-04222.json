@@ -1,0 +1,30 @@
+{
+  "runNo": 4222,
+  "at": "2026-12-20T03:47:28.664Z",
+  "rows": [
+    {
+      "event": "story-louis-blues",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 6,
+      "window": "closed"
+    },
+    {
+      "event": "story-danny-sprinkle",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-diego-state",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 16,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
