@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4218 · Updated: 20/12/2026, 05:55:49 (Asia/Kolkata)
+Run #4219 · Updated: 20/12/2026, 06:48:36 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,65 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Zach Charbonnet — 17/100
+### Russell Wilson — 22/100
 
-**Event:** Zach Charbonnet: injury update: Seahawks running back set to return to practice
+**Event:** Russell Wilson: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-18 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+13 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Zach Charbonnet story is a proxy fight about something bigger — the other side of the fight
+> The Russell Wilson story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+**Competition:** 15 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Tom Izzo — 25/100
+### Josh Allen — 25/100
 
-**Event:** Tom Izzo: How Tom Izzo Is Pushing Jeremy Fears Jr. To Adopt Killer Mentality for MSU
+**Event:** Josh Allen: injury
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 5 · risk 64 · external momentum 31 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Tom Izzo tom izzo: how tom izzo is pushing jeremy fears jr. to adopt killer mentality for msu filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Jeremy Fears — 24/100
-
-**Event:** Jeremy Fears: How Tom Izzo Is Pushing Jeremy Fears Jr. To Adopt Killer Mentality for MSU
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+10 vs prev run) · spice 14 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jeremy Fears jeremy fears: how tom izzo is pushing jeremy fears jr. to adopt killer mentality for msu filings actually say — line by line — the other side of the fight
+> The Josh Allen story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Jonathan Jones — 32/100
+### Victor Wembanyama — 20/100
 
-**Event:** Jonathan Jones: Vic Fangio gives crucial Jonathan Jones injury update before Eagles-Seahawks clash
+**Event:** Victor Wembanyama: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jonathan Jones jonathan jones: vic fangio gives crucial jonathan jones injury update before eagles-seahawks clash story is actually a money story — the other side of the fight
+> What the Victor Wembanyama victor wembanyama: scores 15 of spurs' last 16 points to close out cavs filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
