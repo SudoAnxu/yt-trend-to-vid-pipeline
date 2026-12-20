@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4256 · Updated: 21/12/2026, 02:01:29 (Asia/Kolkata)
+Run #4257 · Updated: 21/12/2026, 02:08:03 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,11 +12,25 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Seth Mcgowan — 20/100
+### Matt Nagy — 16/100
+
+**Event:** Matt Nagy: john harbaugh matt nagy giants hire
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Matt Nagy matt nagy: new york giants mailbag: j.j. mccarthy, matt nagy, run game, injuries, more story is actually a money story — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 8h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Seth Mcgowan — 18/100
 
 **Event:** Seth Mcgowan: trending now
 
@@ -27,34 +41,6 @@ Sources this run: trends(40)
 > What the Seth Mcgowan seth mcgowan: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** ARCHIVED
-
-### Gary Player — 22/100
-
-**Event:** Gary Player: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 28 (-8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Gary Player gary player: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 2.8h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Travis Etienne — 22/100
-
-**Event:** Travis Etienne: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+4 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Travis Etienne story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
