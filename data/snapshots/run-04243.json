@@ -1,0 +1,23 @@
+{
+  "runNo": 4243,
+  "at": "2026-12-20T15:44:03.800Z",
+  "rows": [
+    {
+      "event": "story-john-kennedy",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 5,
+      "window": "closed"
+    },
+    {
+      "event": "story-adam-hamilton",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
