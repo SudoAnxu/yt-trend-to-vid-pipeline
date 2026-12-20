@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4226 · Updated: 20/12/2026, 12:57:40 (Asia/Kolkata)
+Run #4227 · Updated: 20/12/2026, 14:09:15 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,63 +12,105 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Jake Gyllenhaal — 19/100
+### Ted Bundy — 14/100
 
-**Event:** Jake Gyllenhaal: Donnie Darko Sequel Update Reveals How Jake Gyllenhaal Can Return [EXCLUSIVE]
+**Event:** Ted Bundy: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Jake Gyllenhaal jake gyllenhaal: donnie darko sequel update reveals how jake gyllenhaal can return [exclusive] filings actually say — line by line — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### James Marsden — 18/100
-
-**Event:** James Marsden: Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’
-
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-20 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The James Marsden story is a proxy fight about something bigger — the other side of the fight
+> What the Ted Bundy ted bundy: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 5.3h · sources: news
+**Competition:** 20 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Star Says Goodbye — 21/100
+### Danny Boyle — 26/100
 
-**Event:** Star Says Goodbye: Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday
+**Event:** Danny Boyle: Says Sony Wants To Wait To Make '28 Years Later III'
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 34 · external momentum 28 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Star Says Goodbye story is a proxy fight about something bigger — the other side of the fight
+> The Danny Boyle danny boyle: says sony wants to wait to make '28 years later iii' story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
 
-### Josh Allen — 16/100
+### Paul Rudd — 17/100
 
-**Event:** Josh Allen: injury
+**Event:** Paul Rudd: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Josh Allen josh allen: week 15 rooting guide: 49ers want nothing more than josh allen to dismantle bears filings actually say — line by line — the other side of the fight
+> The Paul Rudd story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 8 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Kevin Feige — 18/100
+
+**Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-10 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kevin Feige story is a proxy fight about something bigger — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.4h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Justin Timberlake — 23/100
+
+**Event:** Justin Timberlake: , Jessica Biel Share Never-Before-Seen Photos on 14th Wedding Anniversary
+
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+6 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Justin Timberlake justin timberlake: says he was abused as a child. why his story matters filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Hugh Jackman's — 15/100
+
+**Event:** Hugh Jackman's: Gritty 126-Minute Thriller Is Officially HBO Max's Biggest Streaming Hit
+
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Hugh Jackman's hugh jackman's: avengers: doomsday finally answers if hugh jackman’s wolverine really returns filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
+
+**Status:** ARCHIVED
+
+### Ryan Reynolds' — 13/100
+
+**Event:** Ryan Reynolds': 106-Minute Sci-Fi Action Film Is Officially One of the Biggest Streaming Hits in History
+
+**Why now:** 1 source lane(s): news · momentum 12 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ryan Reynolds' situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: news
 
 **Status:** ARCHIVED
 
