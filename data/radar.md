@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4244 · Updated: 20/12/2026, 21:27:55 (Asia/Kolkata)
+Run #4245 · Updated: 20/12/2026, 21:46:30 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,15 +12,71 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (10)
 
 <details><summary>show</summary>
+
+### Nick Bosa — 23/100
+
+**Event:** Nick Bosa: injury
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (-4 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.8h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Nick Bosa nick bosa: commanders nick bosa trade rumors filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.8h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Tim Scott — 20/100
+
+**Event:** Tim Scott: NRSC Chair Tim Scott leaves Georgia, North Carolina off his list of top Senate targets
+
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+11 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tim Scott filing that will matter in six months — what happens next
+
+**Competition:** 6 videos in last 6h · TTS ≈ 16h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Howard Lutnick — 16/100
+
+**Event:** Howard Lutnick: is one big problem for the Trump administration
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Howard Lutnick filing that will matter in six months — what happens next
+
+**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### John Kennedy — 20/100
+
+**Event:** John Kennedy: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+5 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the John Kennedy john kennedy: ‘as serious as four heart attacks’: john kennedy warns us has lost control of nvidia chips reaching china as c filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### Brandon Aiyuk — 20/100
 
 **Event:** Brandon Aiyuk: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,11 +86,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Brandon Aiyuk's — 20/100
+### Brandon Aiyuk's — 17/100
 
 **Event:** Brandon Aiyuk's: Former 49ers Teammate Sounds Off on WR's 'Desperate' Antics amid Trade Push
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,7 +118,7 @@ Sources this run: trends(40)
 
 **Event:** Jon Ossoff: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -76,7 +132,7 @@ Sources this run: trends(40)
 
 **Event:** Will Introduce: Avengers: Secret Wars Fans Think Movie Will Introduce an RDJ Who’s More Evil Than Doctor Doom
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 7 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -86,11 +142,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Tony Stark — 13/100
+### Tony Stark — 14/100
 
 **Event:** Tony Stark: why does doom look like tony stark
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (-8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -99,20 +155,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** KEPT
-
-### John Kennedy — 14/100
-
-**Event:** John Kennedy: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the John Kennedy john kennedy: senator john kennedy filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
