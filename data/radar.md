@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4254 · Updated: 21/12/2026, 01:12:06 (Asia/Kolkata)
+Run #4255 · Updated: 21/12/2026, 01:44:26 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Ben Sauls — 19/100
+### Gary Player — 29/100
 
-**Event:** Ben Sauls: trending now
+**Event:** Gary Player: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ben Sauls ben sauls: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** KEPT
-
-### Dominic Zvada — 14/100
-
-**Event:** Dominic Zvada: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Dominic Zvada dominic zvada: giants' dominic zvada: not available for week 15 story is actually a money story — the other side of the fight
+> What the Gary Player gary player: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Kirk Cousins — 16/100
+
+**Event:** Kirk Cousins: Fantasy football free agent pickups: Kirk Cousins, Keon Coleman lead top options
+
+**Why now:** 2 source lane(s): news, trends · momentum 2 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Kirk Cousins kirk cousins: nfc notes: kirk cousins, sonny styles, commanders, cowboys, vikings filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
