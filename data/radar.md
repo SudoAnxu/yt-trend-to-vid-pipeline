@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4260 · Updated: 21/12/2026, 03:29:12 (Asia/Kolkata)
+Run #4261 · Updated: 21/12/2026, 04:07:26 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,121 +12,107 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (8)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Sean Mcvay — 17/100
+### Aaron Donald — 23/100
 
-**Event:** Sean Mcvay: trending now
+**Event:** Aaron Donald: Giants vs. Rams score, live updates: Puka Nacua out, while Aaron Donald makes his return on Monday Night Footb
 
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+9 vs prev run) · spice 0 · risk 26 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Sean Mcvay sean mcvay: trending now filings actually say — line by line — the other side of the fight
+> What the Aaron Donald aaron donald: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Nick Saban's — 22/100
+### Aaron Donald's — 18/100
 
-**Event:** Nick Saban's: Where to watch Nick Saban's 'Saban' docuseries
+**Event:** Aaron Donald's: return fires up Rams in rout of Giants
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Nick Saban's story is a proxy fight about something bigger — the detail nobody has explained
+> What the Aaron Donald's aaron donald's: return from retirement hasn't been what he 'expected.' what's next for rams dt? filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 6.6h · sources: news
+**Competition:** 8 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
-### Mike Mccarthy — 18/100
+### Tyler Higbee — 21/100
 
-**Event:** Mike Mccarthy: ice cream sandwiches
+**Event:** Tyler Higbee: Week 12 Waiver Wire Pickups - Konata Mumpfield, CJ Daniels, Tyler Higbee Fantasy Football Outlooks
 
-**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Mike Mccarthy mike mccarthy: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** KEPT
-
-### Noah Hiles — 19/100
-
-**Event:** Noah Hiles: Like it or not, Mason Rudolph is the Steelers’ only option this year
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 23 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Noah Hiles noah hiles: like it or not, mason rudolph is the steelers’ only option this year filings actually say — line by line — the other side of the fight
+> The Tyler Higbee story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Sean Tucker — 17/100
+
+**Event:** Sean Tucker: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Sean Tucker story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Andrew Wiggins — 22/100
+
+**Event:** Andrew Wiggins: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Andrew Wiggins andrew wiggins: (back) ruled out sunday vs. kings filings actually say — line by line — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Will Aaron — 19/100
+
+**Event:** Will Aaron: Judge be on the Yankees' ALDS roster? Here's the latest
+
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Will Aaron will aaron: glenn's record overshadow jets' recent progress, cost him his job? filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
-
-### Mason Rudolph — 15/100
-
-**Event:** Mason Rudolph: Steelers' Aaron Rodgers replaced by Mason Rudolph vs Bengals on SNF
-
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Mason Rudolph mason rudolph: noah hiles: like it or not, mason rudolph is the steelers’ only option this year filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
 **Status:** ARCHIVED
 
-### Aaron Rodgers' — 15/100
+### Aaron Glenn — 20/100
 
-**Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
+**Event:** Aaron Glenn: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-6 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Aaron Rodgers' situation is weirder than the clips suggest — the other side of the fight
+> What the Aaron Glenn aaron glenn: not certain to be fired at season’s end filings actually say — line by line — what happens next
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.6h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Jonah Coleman — 19/100
-
-**Event:** Jonah Coleman: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-20 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jonah Coleman jonah coleman: broncos are unbeaten when jonah coleman and rj harvey play filings actually say — line by line — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Eric Rosado — 28/100
-
-**Event:** Eric Rosado: franklin lakes nj
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · external momentum 31 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Eric Rosado eric rosado: franklin lakes nj filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** RESEARCH
 
 
 </details>
