@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4225 · Updated: 20/12/2026, 12:11:46 (Asia/Kolkata)
+Run #4226 · Updated: 20/12/2026, 12:57:40 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,163 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (11)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Hugh Jackman — 17/100
+### Jake Gyllenhaal — 19/100
 
-**Event:** Hugh Jackman: trending now
+**Event:** Jake Gyllenhaal: Donnie Darko Sequel Update Reveals How Jake Gyllenhaal Can Return [EXCLUSIVE]
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Hugh Jackman story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Hugh Jackman's — 13/100
-
-**Event:** Hugh Jackman's: Gritty 126-Minute Thriller Is Officially HBO Max's Biggest Streaming Hit
-
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Hugh Jackman's hugh jackman's: the simpsons role explained story is actually a money story — the other side of the fight
+> What the Jake Gyllenhaal jake gyllenhaal: donnie darko sequel update reveals how jake gyllenhaal can return [exclusive] filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news
-
-**Status:** ARCHIVED
-
-### Howard Lutnick — 18/100
-
-**Event:** Howard Lutnick: is one big problem for the Trump administration
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-7 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Howard Lutnick howard lutnick: pete davidson on 'snl': returns as howard lutnick, mocks trump filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Tony Stark — 16/100
-
-**Event:** Tony Stark: why does doom look like tony stark
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Tony Stark story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** KEPT
-
-### Ethan Hawke — 27/100
-
-**Event:** Ethan Hawke: Explains Why It’s Important to ‘Have a Backbone’ If ‘You’re Going to Be in the Public Sphere’ (Exclusive)
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+6 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ethan Hawke ethan hawke: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 14 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Olivia Rodrigo — 20/100
-
-**Event:** Olivia Rodrigo: tour
-
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Olivia Rodrigo olivia rodrigo: concerts bring fans, drive business in downtown sacramento filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Olivia Rodrigo's — 14/100
-
-**Event:** Olivia Rodrigo's: Chicago opener blossoms into an unforgettable night
-
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Olivia Rodrigo's olivia rodrigo's: meet the all-woman road band powering olivia rodrigo’s world tour filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** ARCHIVED
-
-### Danny Ramirez — 17/100
-
-**Event:** Danny Ramirez: trending now
-
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Danny Ramirez danny ramirez: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 9 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Robert Pattinson — 17/100
+### James Marsden — 18/100
 
-**Event:** Robert Pattinson: James Bond Surprise: Robert Pattinson Screen Tested to Play 007
+**Event:** James Marsden: Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Robert Pattinson robert pattinson: scarlett johansson says she wanted to work with robert pattinson for years before joining ‘the batman part ii’ filings actually say — line by line — the other side of the fight
+> The James Marsden story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 5.3h · sources: news
 
 **Status:** ARCHIVED
 
-### Johansson Says She — 20/100
+### Star Says Goodbye — 21/100
 
-**Event:** Johansson Says She: Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’
+**Event:** Star Says Goodbye: Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Johansson Says She johansson says she: scarlett johansson says she wanted to work with robert pattinson for years before joining ‘the batman part ii’ filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** RESEARCH
-
-### Lohan Shares Throwback — 24/100
-
-**Event:** Lohan Shares Throwback: Lindsay Lohan Shares Throwback Photo of Herself, Says ‘If Only She Knew’ the ‘Lessons She’d Learn’
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 4 · risk 64 · external momentum 28 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Lohan Shares Throwback lohan shares throwback: lindsay lohan shares throwback photo of herself, says ‘if only she knew’ the ‘lessons she’d learn’ filings actually say — line by line — the other side of the fight
+> The Star Says Goodbye story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
+
+### Josh Allen — 16/100
+
+**Event:** Josh Allen: injury
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Josh Allen josh allen: week 15 rooting guide: 49ers want nothing more than josh allen to dismantle bears filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
