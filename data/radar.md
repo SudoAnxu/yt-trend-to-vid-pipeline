@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4262 · Updated: 21/12/2026, 04:41:22 (Asia/Kolkata)
+Run #4263 · Updated: 21/12/2026, 05:14:15 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,77 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Alex Singleton — 18/100
+### Jim Cramer — 17/100
 
-**Event:** Alex Singleton: Former CFL star Alex Singleton has been 'the best backer in football for a long time': Broncos DC Vance Joseph
+**Event:** Jim Cramer: Calls Elon Musk Acquiring Lower Frequency Spectrum 'HUGE' for SpaceX; Chamath Palihapitiya Says It's A 'Very B
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Alex Singleton alex singleton: (ankle) questionable to return filings actually say — line by line — the other side of the fight
+> What the Jim Cramer jim cramer: tesla can cut $5 off a ride and “still come out a dollar ahead” of uber, says jim cramer filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Mike Washington — 19/100
+### Ted Hurst — 27/100
 
-**Event:** Mike Washington: trending now
+**Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Mike Washington mike washington: las vegas raiders-denver broncos feed topic: can ashton jeanty, mike washington jr. have success again? story is actually a money story — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jacob Elordi — 18/100
-
-**Event:** Jacob Elordi: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 22 (+9 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jacob Elordi situation is weirder than the clips suggest — the other side of the fight
+> The Ted Hurst story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Joe Buck's — 17/100
-
-**Event:** Joe Buck's: A Deep Dive Into ESPN Announcer Joe Buck’s Wife & Their Family
-
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Joe Buck's joe buck's: troy aikman and joe buck’s breakup was a year in the making story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Joe Buck — 20/100
-
-**Event:** Joe Buck: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+3 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Joe Buck joe buck: reportedly deceived troy aikman about his espn contract extension story is actually a money story — the number behind the headline
-
-**Competition:** 23 videos in last 6h · TTS ≈ 8.8h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 7.7h · sources: news
 
 **Status:** ARCHIVED
 
