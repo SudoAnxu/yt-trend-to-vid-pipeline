@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4245 · Updated: 20/12/2026, 21:46:30 (Asia/Kolkata)
+Run #4246 · Updated: 20/12/2026, 22:00:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -20,13 +20,13 @@ Sources this run: trends(40)
 
 **Event:** Nick Bosa: injury
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-4 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Nick Bosa nick bosa: commanders nick bosa trade rumors filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.8h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Tim Scott: NRSC Chair Tim Scott leaves Georgia, North Carolina off his list of top Senate targets
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+11 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-2 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Howard Lutnick — 16/100
+### Howard Lutnick — 17/100
 
 **Event:** Howard Lutnick: is one big problem for the Trump administration
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -62,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** John Kennedy: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+5 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -76,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Brandon Aiyuk: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -86,11 +86,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Brandon Aiyuk's — 17/100
+### Brandon Aiyuk's — 18/100
 
 **Event:** Brandon Aiyuk's: Former 49ers Teammate Sounds Off on WR's 'Desperate' Antics amid Trade Push
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -104,7 +104,7 @@ Sources this run: trends(40)
 
 **Event:** Adam Peters: 5 questions with Andrew York of Hogs Haven: How is Adam Peters viewed three years in?
 
-**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -128,11 +128,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Will Introduce — 22/100
+### Will Introduce — 21/100
 
 **Event:** Will Introduce: Avengers: Secret Wars Fans Think Movie Will Introduce an RDJ Who’s More Evil Than Doctor Doom
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 7 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
