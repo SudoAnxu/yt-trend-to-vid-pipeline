@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4261 · Updated: 21/12/2026, 04:07:26 (Asia/Kolkata)
+Run #4262 · Updated: 21/12/2026, 04:41:22 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,105 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Aaron Donald — 23/100
+### Alex Singleton — 18/100
 
-**Event:** Aaron Donald: Giants vs. Rams score, live updates: Puka Nacua out, while Aaron Donald makes his return on Monday Night Footb
+**Event:** Alex Singleton: Former CFL star Alex Singleton has been 'the best backer in football for a long time': Broncos DC Vance Joseph
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+9 vs prev run) · spice 0 · risk 26 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Aaron Donald aaron donald: trending now filings actually say — line by line — the other side of the fight
+> What the Alex Singleton alex singleton: (ankle) questionable to return filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Aaron Donald's — 18/100
+### Mike Washington — 19/100
 
-**Event:** Aaron Donald's: return fires up Rams in rout of Giants
+**Event:** Mike Washington: trending now
 
-**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Aaron Donald's aaron donald's: return from retirement hasn't been what he 'expected.' what's next for rams dt? filings actually say — line by line — the other side of the fight
+> The Mike Washington mike washington: las vegas raiders-denver broncos feed topic: can ashton jeanty, mike washington jr. have success again? story is actually a money story — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 7 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Tyler Higbee — 21/100
+### Jacob Elordi — 18/100
 
-**Event:** Tyler Higbee: Week 12 Waiver Wire Pickups - Konata Mumpfield, CJ Daniels, Tyler Higbee Fantasy Football Outlooks
+**Event:** Jacob Elordi: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 23 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Tyler Higbee story is a proxy fight about something bigger — the other side of the fight
+> The Jacob Elordi situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 5.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Sean Tucker — 17/100
+### Joe Buck's — 17/100
 
-**Event:** Sean Tucker: trending now
+**Event:** Joe Buck's: A Deep Dive Into ESPN Announcer Joe Buck’s Wife & Their Family
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Sean Tucker story is a proxy fight about something bigger — the other side of the fight
+> The Joe Buck's joe buck's: troy aikman and joe buck’s breakup was a year in the making story is actually a money story — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Andrew Wiggins — 22/100
+### Joe Buck — 20/100
 
-**Event:** Andrew Wiggins: trending now
+**Event:** Joe Buck: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Andrew Wiggins andrew wiggins: (back) ruled out sunday vs. kings filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Aaron — 19/100
-
-**Event:** Will Aaron: Judge be on the Yankees' ALDS roster? Here's the latest
-
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+3 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Will Aaron will aaron: glenn's record overshadow jets' recent progress, cost him his job? filings actually say — line by line — the other side of the fight
+> The Joe Buck joe buck: reportedly deceived troy aikman about his espn contract extension story is actually a money story — the number behind the headline
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Aaron Glenn — 20/100
-
-**Event:** Aaron Glenn: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-6 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Aaron Glenn aaron glenn: not certain to be fired at season’s end filings actually say — line by line — what happens next
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 23 videos in last 6h · TTS ≈ 8.8h · sources: trends, news
 
 **Status:** ARCHIVED
 
