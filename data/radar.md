@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4229 · Updated: 20/12/2026, 15:11:27 (Asia/Kolkata)
+Run #4230 · Updated: 20/12/2026, 15:20:01 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,31 +16,45 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Stanley Cup — 19/100
+### Angel Reese — 23/100
 
-**Event:** Stanley Cup: Benn still ‘putting in the work,’ chasing Stanley Cup with Stars
+**Event:** Angel Reese: Caitlin Clark, Angel Reese, Paige Bueckers, Azzi Fudd, A'ja Wilson Headline AP All-WNBA Teams
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-4 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Stanley Cup stanley cup: iltalehti: stanley cup -voittaja antti niemi on kuollut 43-vuotiaana filings actually say — line by line — the other side of the fight
+> The Angel Reese story is a proxy fight about something bigger — the number behind the headline
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
 
 **Status:** ARCHIVED
+
+### Kevin Feige's — 22/100
+
+**Event:** Kevin Feige's: Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Kevin Feige's story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
 
 ### Kevin Feige — 18/100
 
 **Event:** Kevin Feige: Avengers: Secret Wars Gets Game-Changing Kevin Feige Update 1 Month Before Doomsday
 
-**Why now:** 2 source lane(s): news, trends · momentum 17 (-8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Kevin Feige kevin feige: admits the mcu’s greatest achievement has become its biggest problem filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Ted Bundy: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Ted Bundy's: Carole Ann Boone: Ted Bundy's courtroom marriage
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -72,11 +86,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Danny Boyle — 23/100
+### Danny Boyle — 22/100
 
 **Event:** Danny Boyle: Says Sony Wants To Wait To Make '28 Years Later III'
 
-**Why now:** 1 source lane(s): news · momentum 23 (-2 vs prev run) · spice 0 · risk 34 · external momentum 23 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 21 (-2 vs prev run) · spice 0 · risk 34 · external momentum 21 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -85,20 +99,6 @@ Sources this run: trends(40)
 **Competition:** 1 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
-
-### Paul Rudd — 17/100
-
-**Event:** Paul Rudd: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Paul Rudd story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 8 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
