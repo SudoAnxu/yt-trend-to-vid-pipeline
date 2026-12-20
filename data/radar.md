@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4259 · Updated: 21/12/2026, 03:22:32 (Asia/Kolkata)
+Run #4260 · Updated: 21/12/2026, 03:29:12 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,21 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Mason Rudolph — 18/100
+### Sean Mcvay — 17/100
 
-**Event:** Mason Rudolph: Steelers' Aaron Rodgers replaced by Mason Rudolph vs Bengals on SNF
+**Event:** Sean Mcvay: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mason Rudolph mason rudolph: 6-yard td run gives steelers 10-7 halftime lead over ravens filings actually say — line by line — the other side of the fight
+> What the Sean Mcvay sean mcvay: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** ARCHIVED
+
+### Nick Saban's — 22/100
+
+**Event:** Nick Saban's: Where to watch Nick Saban's 'Saban' docuseries
+
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Nick Saban's story is a proxy fight about something bigger — the detail nobody has explained
+
+**Competition:** 5 videos in last 6h · TTS ≈ 6.6h · sources: news
 
 **Status:** ARCHIVED
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Noah Hiles: Like it or not, Mason Rudolph is the Steelers’ only option this year
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -58,11 +72,25 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Aaron Rodgers' — 25/100
+### Mason Rudolph — 15/100
+
+**Event:** Mason Rudolph: Steelers' Aaron Rodgers replaced by Mason Rudolph vs Bengals on SNF
+
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mason Rudolph mason rudolph: noah hiles: like it or not, mason rudolph is the steelers’ only option this year filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Aaron Rodgers' — 15/100
 
 **Event:** Aaron Rodgers': “This Is Embarrassing and Cringe”: ESPN Show Blasted for Making Aaron Rodgers’ Brother Discuss Steelers QB
 
-**Why now:** 2 source lane(s): news, trends · momentum 24 (+17 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 5 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -72,47 +100,33 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Hayden Winks' — 19/100
+### Jonah Coleman — 19/100
 
-**Event:** Hayden Winks': Fantasy Football Rankings: Hayden Winks' QB, TE, D/ST, kicker Blueprint for Week 6
+**Event:** Jonah Coleman: trending now
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Hayden Winks' hayden winks': fantasy football rankings: hayden winks' rb blueprint for week 15 filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Mason Taylor — 15/100
-
-**Event:** Mason Taylor: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-23 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-20 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mason Taylor mason taylor: trending now filings actually say — line by line — the other side of the fight
+> What the Jonah Coleman jonah coleman: broncos are unbeaten when jonah coleman and rj harvey play filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Xavier Worthy — 18/100
+### Eric Rosado — 28/100
 
-**Event:** Xavier Worthy: Injury Update: Chiefs WR Hurt in Fourth Quarter vs. Jets
+**Event:** Eric Rosado: franklin lakes nj
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · external momentum 31 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Xavier Worthy story is a proxy fight about something bigger — the other side of the fight
+> What the Eric Rosado eric rosado: franklin lakes nj filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 7h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
