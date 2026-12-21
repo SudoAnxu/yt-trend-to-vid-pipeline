@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4296 · Updated: 22/12/2026, 02:55:58 (Asia/Kolkata)
+Run #4297 · Updated: 22/12/2026, 03:18:51 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,15 +12,57 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
+
+### Jim Hiller — 27/100
+
+**Event:** Jim Hiller: | Pre Game at Vancouver Canucks
+
+**Why now:** 2 source lane(s): news, trends · momentum 27 (+12 vs prev run) · spice 9 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jim Hiller jim hiller: | pre game vs washington capitals | december 21, 2026 filings actually say — line by line — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Tim Sweeney — 14/100
+
+**Event:** Tim Sweeney: Epic CEO Tim Sweeney lambasts “abhorrent” Steam AI Disclosure Policy claiming labels double as “political stat
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-7 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tim Sweeney tim sweeney: cliff bleszinski: “ai is used by almost everyone i know, but nobody wants to admit it”, as epic’s tim sweeney  story is actually a money story — the other side of the fight
+
+**Competition:** 14 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Danny Welbeck — 16/100
+
+**Event:** Danny Welbeck: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Danny Welbeck danny welbeck: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** RESEARCH
 
 ### Kate Middleton — 18/100
 
 **Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,11 +72,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Ben Affleck — 24/100
+### Ben Affleck — 25/100
 
 **Event:** Ben Affleck: Reveals Sudden Casting Change Behind His New Netflix Crime Thriller
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 18 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,11 +86,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Jennifer Lopez — 23/100
+### Jennifer Lopez — 25/100
 
 **Event:** Jennifer Lopez: Ben Affleck makes surprising Jennifer Lopez confession two years after their divorce
 
-**Why now:** 1 source lane(s): news · momentum 21 (-1 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 20 (-1 vs prev run) · spice 18 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
