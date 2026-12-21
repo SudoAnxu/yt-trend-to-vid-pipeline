@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4285 · Updated: 21/12/2026, 22:33:14 (Asia/Kolkata)
+Run #4286 · Updated: 21/12/2026, 23:09:03 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
