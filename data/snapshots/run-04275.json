@@ -1,0 +1,16 @@
+{
+  "runNo": 4275,
+  "at": "2026-12-21T09:28:11.869Z",
+  "rows": [
+    {
+      "event": "story-adam-sandler",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 26,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}

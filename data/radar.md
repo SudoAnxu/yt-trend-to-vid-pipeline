@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4274 · Updated: 21/12/2026, 13:43:58 (Asia/Kolkata)
+Run #4275 · Updated: 21/12/2026, 14:58:12 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,9 +12,23 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (0)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
+
+### Adam Sandler — 23/100
+
+**Event:** Adam Sandler: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 26 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.8h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Adam Sandler story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.8h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
