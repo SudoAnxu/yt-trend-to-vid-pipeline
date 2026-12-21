@@ -1,0 +1,16 @@
+{
+  "runNo": 4271,
+  "at": "2026-12-21T05:58:03.559Z",
+  "rows": [
+    {
+      "event": "story-hannah-hidalgo",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 10,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
