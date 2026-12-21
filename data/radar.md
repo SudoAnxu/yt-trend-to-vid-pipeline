@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4264 · Updated: 21/12/2026, 05:49:57 (Asia/Kolkata)
+Run #4265 · Updated: 21/12/2026, 06:06:36 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,115 +16,115 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Ted Hurst — 20/100
+### Will Aaron — 19/100
 
-**Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
+**Event:** Will Aaron: Judge be on the Yankees' ALDS roster? Here's the latest
 
-**Why now:** 1 source lane(s): news · momentum 11 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ted Hurst ted hurst: bucs’ release week 15 depth chart: ted hurst assumes larger role filings actually say — line by line — the other side of the fight
+> What the Will Aaron will aaron: glenn's record overshadow jets' recent progress, cost him his job? filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 4.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Jason Statham — 19/100
+### Aaron Glenn's — 24/100
 
-**Event:** Jason Statham: scott eastwood action movie
+**Event:** Aaron Glenn's: New NFL Rumors on Aaron Glenn's Jets Hot Seat, Potential Impact of 'Respectable' Finish to Season
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+10 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Jason Statham story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jason Statham's — 19/100
-
-**Event:** Jason Statham's: 107-Minute "John Wick Meets Man on Fire" Action Thriller Is Being Pulled From Streaming
-
-**Why now:** 1 source lane(s): news · momentum 15 (-7 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jason Statham's situation is weirder than the clips suggest — the other side of the fight
+> The Aaron Glenn's story is a proxy fight about something bigger — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: news
-
-**Status:** ARCHIVED
-
-### John Wick — 19/100
-
-**Event:** John Wick: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The John Wick situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Carlos Washington — 19/100
-
-**Event:** Carlos Washington: Jr. or CJ Daniels: Who Should I Start in Week 15? Fantasy Football
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Carlos Washington story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: news
 
 **Status:** RESEARCH
 
-### Max Klare — 21/100
+### Aaron Glenn — 18/100
 
-**Event:** Max Klare: trending now
+**Event:** Aaron Glenn: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · external momentum 25 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Max Klare max klare: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Tyler Higbee — 18/100
-
-**Event:** Tyler Higbee: Week 12 Waiver Wire Pickups - Konata Mumpfield, CJ Daniels, Tyler Higbee Fantasy Football Outlooks
-
-**Why now:** 2 source lane(s): news, trends · momentum 14 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Tyler Higbee tyler higbee: week 15 outlook for fantasy football (2026) filings actually say — line by line — the other side of the fight
+> What the Aaron Glenn aaron glenn: not certain to be fired at season’s end filings actually say — line by line — what happens next
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Harry Potter — 14/100
+### Kirk Cousins — 16/100
 
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
+**Event:** Kirk Cousins: Fantasy football free agent pickups: Kirk Cousins, Keon Coleman lead top options
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 2 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Harry Potter story is a proxy fight about something bigger — the other side of the fight
+> What the Kirk Cousins kirk cousins: stats filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Alex Singleton — 18/100
+
+**Event:** Alex Singleton: Former CFL star Alex Singleton has been 'the best backer in football for a long time': Broncos DC Vance Joseph
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Alex Singleton alex singleton: broncos rule out alex singleton (ankle) in week 15 filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Keith Abney — 19/100
+
+**Event:** Keith Abney: II shines for Lions at position he hadn't played in years
+
+**Why now:** 1 source lane(s): news · momentum 14 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Keith Abney keith abney: lions rookie keith abney active against vikings story is actually a money story — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: news
+
+**Status:** ARCHIVED
+
+### Jerry Jones — 23/100
+
+**Event:** Jerry Jones: won't give George Pickens the contract he wants, and his future may lie outside the Cowboys
+
+**Why now:** 2 source lane(s): news, trends · momentum 24 (+17 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jerry Jones jerry jones: cowboys’ jerry jones projected to make surprise brian schottenheimer move filings actually say — line by line — the part that was not supposed to be public
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Brian Schottenheimer — 18/100
+
+**Event:** Brian Schottenheimer: OK with Cowboys' players-only meeting panned by Mike Tomlin
+
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Brian Schottenheimer brian schottenheimer: cowboys’ jerry jones projected to make surprise brian schottenheimer move filings actually say — line by line — the part that was not supposed to be public
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
