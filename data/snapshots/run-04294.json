@@ -1,0 +1,16 @@
+{
+  "runNo": 4294,
+  "at": "2026-12-21T20:34:17.985Z",
+  "rows": [
+    {
+      "event": "story-jeff-probst",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 12,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
