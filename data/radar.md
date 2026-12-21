@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4291 · Updated: 22/12/2026, 01:22:44 (Asia/Kolkata)
+Run #4292 · Updated: 22/12/2026, 01:35:01 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,59 +16,59 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### William Tyrrell — 28/100
+### Jeff Probst — 18/100
 
-**Event:** William Tyrrell: Why coroner dismissed NSW Police theory on how William Tyrrell vanished
+**Event:** Jeff Probst: Reacts to Survivor Player’s Choice to ‘Voluntarily’ Leave Game Despite Being Cleared by Doctor
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 10 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the William Tyrrell william tyrrell: why coroner dismissed nsw police theory on how william tyrrell vanished filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** RESEARCH
-
-### Kate Middleton — 17/100
-
-**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
-
-**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kate Middleton kate middleton: and prince william reveal christmas card with 6 rare photos of george, charlotte and louis filings actually say — line by line — the other side of the fight
+> The Jeff Probst jeff probst: explains how 2-hour episodes will impact ‘survivor 52’ (exclusive) story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 2 videos in last 6h · TTS ≈ 9.6h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### William Reveal Christmas — 21/100
+### Travis Hunter — 17/100
 
-**Event:** William Reveal Christmas: Kate Middleton and Prince William Reveal Christmas Card with 6 Rare Photos of George, Charlotte and Louis
+**Event:** Travis Hunter: Why are the Jaguars using CB/WR Travis Hunter sparingly?
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the William Reveal Christmas william reveal christmas: kate middleton and prince william reveal christmas card with 6 rare photos of george, charlotte and louis filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Josh Allen — 16/100
-
-**Event:** Josh Allen: injury
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 13 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Josh Allen josh allen: postgame handshake between bills’ josh allen, bears’ jeffery simmons catches attention filings actually say — line by line — the other side of the fight
+> The Travis Hunter story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Travis Hunter's — 18/100
+
+**Event:** Travis Hunter's: first TD of 2026 season trims Texans' lead to 31-27 in London
+
+**Why now:** 1 source lane(s): news · momentum 27 (+8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Travis Hunter's travis hunter's: int seals the afc south for the jaguars story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news
+
+**Status:** ARCHIVED
+
+### William Tyrrell — 17/100
+
+**Event:** William Tyrrell: Why coroner dismissed NSW Police theory on how William Tyrrell vanished
+
+**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the William Tyrrell william tyrrell: australian boy william tyrrell declared dead 12 years after vanishing filings actually say — line by line — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
