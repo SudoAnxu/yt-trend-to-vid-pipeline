@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4290 · Updated: 22/12/2026, 01:12:35 (Asia/Kolkata)
+Run #4291 · Updated: 22/12/2026, 01:22:44 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,59 +16,59 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### William Tyrrell — 28/100
+
+**Event:** William Tyrrell: Why coroner dismissed NSW Police theory on how William Tyrrell vanished
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 10 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the William Tyrrell william tyrrell: why coroner dismissed nsw police theory on how william tyrrell vanished filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** RESEARCH
+
+### Kate Middleton — 17/100
+
+**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
+
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Kate Middleton kate middleton: and prince william reveal christmas card with 6 rare photos of george, charlotte and louis filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### William Reveal Christmas — 21/100
+
+**Event:** William Reveal Christmas: Kate Middleton and Prince William Reveal Christmas Card with 6 Rare Photos of George, Charlotte and Louis
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the William Reveal Christmas william reveal christmas: kate middleton and prince william reveal christmas card with 6 rare photos of george, charlotte and louis filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
 ### Josh Allen — 16/100
 
 **Event:** Josh Allen: injury
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Josh Allen josh allen: postgame handshake between bills’ josh allen, bears’ jeffery simmons catches attention filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Luke Grimes — 20/100
-
-**Event:** Luke Grimes: 'Marshals' Season 2 premiere ends in shocking death, star Luke Grimes explains | Exclusive
-
-**Why now:** 2 source lane(s): news, trends · momentum 5 (+1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Luke Grimes story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 12 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Brittany Mahomes — 17/100
-
-**Event:** Brittany Mahomes: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 4 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Brittany Mahomes brittany mahomes: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Patrick Mahomes' — 17/100
-
-**Event:** Patrick Mahomes': Wife Brittany Gives Fans a Peek at Life Away From the Chiefs
-
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Patrick Mahomes' patrick mahomes': brittany and patrick mahomes’ 3 kids have the ‘best time’ meeting santa at the kansas city chiefs’ holiday par filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3h · sources: news
 
 **Status:** ARCHIVED
 
