@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4289 · Updated: 22/12/2026, 00:46:14 (Asia/Kolkata)
+Run #4290 · Updated: 22/12/2026, 01:12:35 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,11 +16,25 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Josh Allen — 16/100
+
+**Event:** Josh Allen: injury
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Josh Allen josh allen: postgame handshake between bills’ josh allen, bears’ jeffery simmons catches attention filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Luke Grimes — 20/100
 
 **Event:** Luke Grimes: 'Marshals' Season 2 premiere ends in shocking death, star Luke Grimes explains | Exclusive
 
-**Why now:** 2 source lane(s): news, trends · momentum 4 (+2 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 5 (+1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Brittany Mahomes — 16/100
+### Brittany Mahomes — 17/100
 
 **Event:** Brittany Mahomes: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 4 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -55,20 +69,6 @@ Sources this run: trends(40)
 > What the Patrick Mahomes' patrick mahomes': brittany and patrick mahomes’ 3 kids have the ‘best time’ meeting santa at the kansas city chiefs’ holiday par filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3h · sources: news
-
-**Status:** ARCHIVED
-
-### Hannah Brown — 25/100
-
-**Event:** Hannah Brown: ‘The Circle’ Season 8 Cast Revealed: 11 Players Including Hannah Brown, Sasha Farber & More Reality Stars!
-
-**Why now:** 2 source lane(s): news, trends · momentum 30 (+11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Hannah Brown hannah brown: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
