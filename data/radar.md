@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4320 · Updated: 22/12/2026, 12:53:22 (Asia/Kolkata)
+Run #4321 · Updated: 22/12/2026, 13:09:40 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(37)
 
@@ -12,15 +12,15 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Tom Hiddleston — 13/100
+### Tom Hiddleston — 14/100
 
 **Event:** Tom Hiddleston: In ‘Much Ado,’ Tom Hiddleston and Hayley Atwell Will Make You Swoon
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,11 +30,25 @@ Sources this run: trends(37)
 
 **Status:** ARCHIVED
 
+### Megan Thee — 19/100
+
+**Event:** Megan Thee: Stallion and Sasha Obama Share a Rare Holiday Selfie
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Megan Thee megan thee: stallion and sasha obama share a rare holiday selfie filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
 ### Will Want — 19/100
 
 **Event:** Will Want: Nathan Fielder’s Elizabeth Holmes Doc Drops Full Trailer — and You Will Want to See Everything
 
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,11 +58,11 @@ Sources this run: trends(37)
 
 **Status:** ARCHIVED
 
-### Floyd Mayweather — 16/100
+### Floyd Mayweather — 17/100
 
 **Event:** Floyd Mayweather: finally announces his next two fights including 100 million blockbuster
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-8 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -62,7 +76,7 @@ Sources this run: trends(37)
 
 **Event:** Jake Paul: cleared to fight; Canelo, Strickland, others on wish list
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (-1 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 16 (+0 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
