@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4351 · Updated: 23/12/2026, 03:08:10 (Asia/Kolkata)
+Run #4352 · Updated: 23/12/2026, 03:21:25 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -20,13 +20,13 @@ Sources this run: trends(40)
 
 **Event:** Joe Buck: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (+13 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 8.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 9.1h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Joe Buck joe buck: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 23 videos in last 6h · TTS ≈ 8.7h · sources: trends, news
+**Competition:** 23 videos in last 6h · TTS ≈ 9.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
