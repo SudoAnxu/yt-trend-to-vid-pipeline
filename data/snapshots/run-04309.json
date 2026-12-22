@@ -1,0 +1,23 @@
+{
+  "runNo": 4309,
+  "at": "2026-12-22T01:40:51.159Z",
+  "rows": [
+    {
+      "event": "story-mike-vrabel",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 23,
+      "window": "closed"
+    },
+    {
+      "event": "story-steve-spagnuolo",
+      "alert": "ARCHIVE",
+      "opportunity": 28,
+      "momentum": 29,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

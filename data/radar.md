@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4308 · Updated: 22/12/2026, 06:33:49 (Asia/Kolkata)
+Run #4309 · Updated: 22/12/2026, 07:10:51 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Samuel Alito — 19/100
+### Mike Vrabel — 24/100
 
-**Event:** Samuel Alito: trending now
+**Event:** Mike Vrabel: offers blunt review of Drake Maye’s fourth interception
 
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 23 (+17 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Samuel Alito samuel alito: trending now filings actually say — line by line — the other side of the fight
+> What the Mike Vrabel mike vrabel: patriots hc mike vrabel shares update on status for oc josh mcdaniels filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 7 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Tyler Kolek — 27/100
+### Steve Spagnuolo — 28/100
 
-**Event:** Tyler Kolek: trending now
+**Event:** Steve Spagnuolo: discusses Sean Payton taking over play-calling duties
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (+17 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Tyler Kolek story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Robert Downey — 15/100
-
-**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
-
-**Why now:** 2 source lane(s): news, trends · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 29 (+12 vs prev run) · spice 8 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Robert Downey robert downey: trending now filings actually say — line by line — the other side of the fight
+> What the Steve Spagnuolo steve spagnuolo: on the week 14 'cost of doing business' penalties filings actually say — line by line — what happens next
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 2 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
