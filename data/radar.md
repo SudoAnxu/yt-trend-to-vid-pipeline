@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4310 · Updated: 22/12/2026, 07:29:56 (Asia/Kolkata)
+Run #4311 · Updated: 22/12/2026, 07:46:15 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,63 +12,105 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Mike Vrabel — 17/100
+### Kevin Hart — 19/100
 
-**Event:** Mike Vrabel: offers blunt review of Drake Maye’s fourth interception
+**Event:** Kevin Hart: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Mike Vrabel mike vrabel: is mike vrabel taking shots at josh mcdaniels? filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Justin Tucker — 24/100
-
-**Event:** Justin Tucker: , Chiefs Reportedly Agree to Contract Amid Harrison Butker's Struggles
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 15.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-19 vs prev run) · spice 5 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Justin Tucker filing that will matter in six months — the detail nobody has explained
+> The Kevin Hart story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 15.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### John Harbaugh — 18/100
+### Josh Downs' — 27/100
 
-**Event:** John Harbaugh: After Jaxson Dart helped seal Giants recruitment of John Harbaugh, coach now faces bleak debut season
+**Event:** Josh Downs': 5 Colts Things: Josh Downs' chemistry with Daniel Jones shines, DeForest Buckner dominates, Cowboys-Ravens gam
 
-**Why now:** 2 source lane(s): news, trends · momentum 14 (+6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+8 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The John Harbaugh filing that will matter in six months — the other side of the fight
+> What the Josh Downs' josh downs': josh downs filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 10.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Travis Kelce — 18/100
+### Will Josh — 22/100
+
+**Event:** Will Josh: Downs come through for fantasy managers in Week 15?
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Will Josh will josh: downs come through for fantasy managers in week 15? filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Patrick Mahomes — 19/100
+
+**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Patrick Mahomes patrick mahomes: how patrick mahomes became the chiefs' best retriever, and why teammates love it filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Travis Kelce — 22/100
 
 **Event:** Travis Kelce: Taylor Swift Ponzi
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+6 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Travis Kelce travis kelce: taylor swift and travis kelce spotted together for first time since pregnancy rumors filings actually say — line by line — the detail nobody has explained
+> What the Travis Kelce travis kelce: why travis kelce brought a piece of the ’90s to the chiefs locker room - the athletic filings actually say — line by line — the detail nobody has explained
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Travis Kelce's — 16/100
+
+**Event:** Travis Kelce's: sister-in-law issues public invitation to Princess of Wales
+
+**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Travis Kelce's travis kelce's: chiefs te travis kelce's custom locker has n64 with mario kart and more wild features filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Mario Kart — 13/100
+
+**Event:** Mario Kart: World update adds 8 courses and more
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mario Kart mario kart: chiefs te travis kelce's custom locker has n64 with mario kart and more wild features filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
