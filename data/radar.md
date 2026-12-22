@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4350 · Updated: 23/12/2026, 02:40:31 (Asia/Kolkata)
+Run #4351 · Updated: 23/12/2026, 03:08:10 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,63 +12,21 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Jennifer Lawrence — 14/100
+### Joe Buck — 23/100
 
-**Event:** Jennifer Lawrence: Denied Chris Pratt Affair Rumors After Apology
+**Event:** Joe Buck: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Jennifer Lawrence jennifer lawrence: sheridan refunded jennifer lawrence lessons filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Jennifer Lawrence's — 17/100
-
-**Event:** Jennifer Lawrence's: The Hunger Games Producer Reveals Big Regret Over Jennifer Lawrence’s Mockingjay Movies
-
-**Why now:** 1 source lane(s): news · momentum 24 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+13 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 8.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jennifer Lawrence's jennifer lawrence's: taylor sheridan refunded a 17-year-old jennifer lawrence’s acting lessons and predicted she’d win an oscar filings actually say — line by line — the other side of the fight
+> The Joe Buck joe buck: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Hackers Hit French — 21/100
-
-**Event:** Hackers Hit French: Bank in Massive Cyberattack, Causing €220 Million in Losses
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 6 · risk 64 · external momentum 18 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Hackers Hit French hackers hit french: bank in massive cyberattack, causing €220 million in losses filings actually say — line by line — the number behind the headline
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Chris Johnson — 21/100
-
-**Event:** Chris Johnson: opens up about his heartbreaking ALS journey as former NFL star fights for more time with h
-
-**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Chris Johnson chris johnson: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 23 videos in last 6h · TTS ≈ 8.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
