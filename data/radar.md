@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4345 · Updated: 23/12/2026, 01:29:47 (Asia/Kolkata)
+Run #4346 · Updated: 23/12/2026, 01:38:15 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,19 +16,19 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Brian Wright — 24/100
+### Brian Wright — 20/100
 
 **Event:** Brian Wright: football
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 24 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Brian Wright brian wright: football filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 5 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 ### Connor Mcdavid — 18/100
 
@@ -48,11 +48,25 @@ Sources this run: trends(40)
 
 **Event:** Steven Cheung: White House picks new communications director to replace Steven Cheung
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
 > What the Steven Cheung steven cheung: white house picks new communications director to replace steven cheung filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Martin Skyhawks — 23/100
+
+**Event:** Martin Skyhawks: UT Martin Skyhawks vs UAB Blazers | December 22, 2026 | NCAAW Matchup
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Martin Skyhawks martin skyhawks: ut martin skyhawks vs uab blazers | december 22, 2026 | ncaaw matchup filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
@@ -76,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Joe Montana's: passing yard mark surpassed by unsuspecting NFL veteran
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -85,20 +99,6 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
-
-### Robert Downey — 17/100
-
-**Event:** Robert Downey: Jr.’s Son Indio Follows in His Footsteps and Lands First Lead Movie Role
-
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Robert Downey story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
-
-**Status:** ARCHIVED
 
 
 </details>
