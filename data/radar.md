@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4332 · Updated: 22/12/2026, 20:14:41 (Asia/Kolkata)
+Run #4333 · Updated: 22/12/2026, 20:43:26 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
+
+### Jake Garrison — 27/100
+
+**Event:** Jake Garrison: See Lala Kent Hard Launch Romance With Boyfriend Jake Garrison
+
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Jake Garrison jake garrison: see lala kent hard launch romance with boyfriend jake garrison filings actually say — line by line — the other side of the fight
+
+**Competition:** 8 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
 
 ### Harry Potter — 19/100
 
 **Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-5 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,47 +44,47 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Brian Roberts — 22/100
+### Nick Robinson — 19/100
 
-**Event:** Brian Roberts: Comcast’s Brian Roberts Selling Versant Stake To Len Blavatnik
+**Event:** Nick Robinson: ‘In the Olympic Village’: All About Nick Robinson & Bo Bragason’s Rom-Com
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Brian Roberts brian roberts: comcast’s brian roberts selling versant stake to len blavatnik filings actually say — line by line — the other side of the fight
+> What the Nick Robinson nick robinson: ‘in the olympic village’: all about nick robinson & bo bragason’s rom-com filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Sam Neill — 17/100
+### Nick Robinson's — 19/100
 
-**Event:** Sam Neill: trending now
+**Event:** Nick Robinson's: All About Nick Robinson’s ‘In the Olympic Village’ Rom-Com
 
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Sam Neill sam neill: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** ARCHIVED
-
-### Harry Hamlin — 20/100
-
-**Event:** Harry Hamlin: Delilah Belle Hamlin, Lisa Rinna and Harry Hamlin Star in Express Holiday Campaign (Exclusive)
-
-**Why now:** 2 source lane(s): news, trends · momentum 19 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Harry Hamlin harry hamlin: trending now filings actually say — line by line — the other side of the fight
+> What the Nick Robinson's nick robinson's: all about nick robinson’s ‘in the olympic village’ rom-com filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
+
+### Brian Roberts — 27/100
+
+**Event:** Brian Roberts: Comcast’s Brian Roberts Selling Versant Stake To Len Blavatnik
+
+**Why now:** 1 source lane(s): news · momentum 27 (+8 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Brian Roberts brian roberts: comcast ceo brian roberts sells his stake in versant, ms now’s parent company filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** BOOSTED
 
 
 </details>
