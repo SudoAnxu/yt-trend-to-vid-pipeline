@@ -1,0 +1,23 @@
+{
+  "runNo": 4354,
+  "at": "2026-12-22T22:45:02.614Z",
+  "rows": [
+    {
+      "event": "story-adam-jardy",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-brian-burns",
+      "alert": "ARCHIVE",
+      "opportunity": 13,
+      "momentum": 8,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
