@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4311 · Updated: 22/12/2026, 07:46:15 (Asia/Kolkata)
+Run #4312 · Updated: 22/12/2026, 08:07:18 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,101 +16,101 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Kevin Hart — 19/100
+### Jacob Elordi — 18/100
 
-**Event:** Kevin Hart: trending now
+**Event:** Jacob Elordi: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-19 vs prev run) · spice 5 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Kevin Hart story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Josh Downs' — 27/100
-
-**Event:** Josh Downs': 5 Colts Things: Josh Downs' chemistry with Daniel Jones shines, DeForest Buckner dominates, Cowboys-Ravens gam
-
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+8 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Josh Downs' josh downs': josh downs filings actually say — line by line — the other side of the fight
+> What the Jacob Elordi jacob elordi: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Will Josh — 22/100
+### Kate Hudson — 14/100
 
-**Event:** Will Josh: Downs come through for fantasy managers in Week 15?
+**Event:** Kate Hudson: Goldie Hawn and Kate Hudson Could Pass for Sisters in Sparkling Looks at NBC100 Red Carpet
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-20 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Kate Hudson kate hudson: kendall jenner and jacob elordi holiday in aspen, plus kate hudson, elizabeth hurley, billy ray cyrus and more filings actually say — line by line — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 3h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Billy Ray — 13/100
+
+**Event:** Billy Ray: Cyrus Fuels Engagement Rumors After Elizabeth Hurley Flashes Diamond Ring
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Billy Ray billy ray: kendall jenner and jacob elordi holiday in aspen, plus kate hudson, elizabeth hurley, billy ray cyrus and more filings actually say — line by line — the other side of the fight
+
+**Competition:** 22 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Xavier Worthy — 23/100
+
+**Event:** Xavier Worthy: Injury Update: Chiefs WR Hurt in Fourth Quarter vs. Jets
+
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Xavier Worthy story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 7.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Xavier Gipson — 19/100
+
+**Event:** Xavier Gipson: or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football
 
 **Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Will Josh will josh: downs come through for fantasy managers in week 15? filings actually say — line by line — the other side of the fight
+> The Xavier Gipson story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
-### Patrick Mahomes — 19/100
+### Tim Allen — 20/100
 
-**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+**Event:** Tim Allen: Wants This Legendary Marvel Actor To Guest Star On Shifting Gears
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Patrick Mahomes patrick mahomes: how patrick mahomes became the chiefs' best retriever, and why teammates love it filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Travis Kelce — 22/100
-
-**Event:** Travis Kelce: Taylor Swift Ponzi
-
-**Why now:** 2 source lane(s): news, trends · momentum 14 (+6 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Travis Kelce travis kelce: why travis kelce brought a piece of the ’90s to the chiefs locker room - the athletic filings actually say — line by line — the detail nobody has explained
+> What the Tim Allen tim allen: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 5 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Travis Kelce's — 16/100
+### Nick Cannon — 20/100
 
-**Event:** Travis Kelce's: sister-in-law issues public invitation to Princess of Wales
+**Event:** Nick Cannon: trending now
 
-**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Travis Kelce's travis kelce's: chiefs te travis kelce's custom locker has n64 with mario kart and more wild features filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Mario Kart — 13/100
-
-**Event:** Mario Kart: World update adds 8 courses and more
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+18 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mario Kart mario kart: chiefs te travis kelce's custom locker has n64 with mario kart and more wild features filings actually say — line by line — the other side of the fight
+> The Nick Cannon nick cannon: why didn’t brittany bell appear on ‘raising the cannons’? nick cannon explains her absence from netflix realit story is actually a money story — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
