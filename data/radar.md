@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4309 · Updated: 22/12/2026, 07:10:51 (Asia/Kolkata)
+Run #4310 · Updated: 22/12/2026, 07:29:56 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,35 +12,63 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Mike Vrabel — 24/100
+### Mike Vrabel — 17/100
 
 **Event:** Mike Vrabel: offers blunt review of Drake Maye’s fourth interception
 
-**Why now:** 2 source lane(s): news, trends · momentum 23 (+17 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 5 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mike Vrabel mike vrabel: patriots hc mike vrabel shares update on status for oc josh mcdaniels filings actually say — line by line — the other side of the fight
+> What the Mike Vrabel mike vrabel: is mike vrabel taking shots at josh mcdaniels? filings actually say — line by line — the other side of the fight
 
 **Competition:** 7 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Steve Spagnuolo — 28/100
+### Justin Tucker — 24/100
 
-**Event:** Steve Spagnuolo: discusses Sean Payton taking over play-calling duties
+**Event:** Justin Tucker: , Chiefs Reportedly Agree to Contract Amid Harrison Butker's Struggles
 
-**Why now:** 2 source lane(s): news, trends · momentum 29 (+12 vs prev run) · spice 8 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 15.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Steve Spagnuolo steve spagnuolo: on the week 14 'cost of doing business' penalties filings actually say — line by line — what happens next
+> The Justin Tucker filing that will matter in six months — the detail nobody has explained
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 15.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### John Harbaugh — 18/100
+
+**Event:** John Harbaugh: After Jaxson Dart helped seal Giants recruitment of John Harbaugh, coach now faces bleak debut season
+
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The John Harbaugh filing that will matter in six months — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 10.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Travis Kelce — 18/100
+
+**Event:** Travis Kelce: Taylor Swift Ponzi
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Travis Kelce travis kelce: taylor swift and travis kelce spotted together for first time since pregnancy rumors filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
