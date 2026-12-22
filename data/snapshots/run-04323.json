@@ -1,0 +1,16 @@
+{
+  "runNo": 4323,
+  "at": "2026-12-22T09:24:41.531Z",
+  "rows": [
+    {
+      "event": "story-scott-koblish",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
