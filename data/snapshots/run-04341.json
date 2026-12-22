@@ -1,0 +1,23 @@
+{
+  "runNo": 4341,
+  "at": "2026-12-22T18:05:23.871Z",
+  "rows": [
+    {
+      "event": "story-sam-kerr",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 21,
+      "window": "closed"
+    },
+    {
+      "event": "story-mike-tomlin",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 9,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
