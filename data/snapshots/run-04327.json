@@ -1,0 +1,23 @@
+{
+  "runNo": 4327,
+  "at": "2026-12-22T11:59:10.820Z",
+  "rows": [
+    {
+      "event": "story-alan-ritchson",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 5,
+      "window": "closed"
+    },
+    {
+      "event": "story-alan-ritchson-s",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 23,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
