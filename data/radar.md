@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4399 · Updated: 24/12/2026, 02:56:38 (Asia/Kolkata)
+Run #4400 · Updated: 24/12/2026, 03:23:02 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,39 +16,39 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Will Shipley — 23/100
+### Will Shipley — 25/100
 
 **Event:** Will Shipley: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Will Shipley will shipley: trending now story is actually a money story — the other side of the fight
+> The Will Shipley story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 9.6h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Joe Milton — 14/100
+### Joe Milton — 17/100
 
 **Event:** Joe Milton: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Joe Milton story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Trevor Lawrence — 14/100
+### Trevor Lawrence — 15/100
 
 **Event:** Trevor Lawrence: WATCH: Trevor Lawrence connects with Josh Cameron for TD vs Patriots
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -58,19 +58,19 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### David Benedict — 23/100
+### Joe Milton's — 18/100
 
-**Event:** David Benedict: trending now
+**Event:** Joe Milton's: Sources: Eagles QB Joe Milton's season over due to high ankle sprain
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the David Benedict david benedict: sources - texas a&m hiring uconn ad david benedict filings actually say — line by line — the other side of the fight
+> The Joe Milton's joe milton's: sources: eagles qb joe milton's season over due to high ankle sprain story is actually a money story — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
