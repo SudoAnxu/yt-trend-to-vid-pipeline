@@ -1,0 +1,23 @@
+{
+  "runNo": 4384,
+  "at": "2026-12-23T16:03:46.745Z",
+  "rows": [
+    {
+      "event": "story-robert-eggers-",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-sinatra-says-goodbye",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 18,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
