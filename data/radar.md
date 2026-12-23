@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4398 · Updated: 24/12/2026, 02:29:09 (Asia/Kolkata)
+Run #4399 · Updated: 24/12/2026, 02:56:38 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,59 +16,59 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Jordan Burns — 19/100
+### Will Shipley — 23/100
 
-**Event:** Jordan Burns: Tennessee LB Jordan Burns plans to enter transfer portal
+**Event:** Will Shipley: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Jordan Burns jordan burns: tennessee lb jordan burns plans to enter transfer portal filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Doomsday Director's — 20/100
-
-**Event:** Doomsday Director's: Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut
-
-**Why now:** 1 source lane(s): news · momentum 19 (-1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Doomsday Director's doomsday director's: russo brothers officially address a possible avengers: doomsday director’s cut story is actually a money story — the detail nobody has explained
+> The Will Shipley will shipley: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news
+**Competition:** 9 videos in last 6h · TTS ≈ 9.6h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Tony Stark — 19/100
+### Joe Milton — 14/100
 
-**Event:** Tony Stark: why does doom look like tony stark
+**Event:** Joe Milton: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Tony Stark tony stark: russo brothers say ‘avengers: doomsday’ director’s cut doesn’t exist, explain tony stark variant and tease tom story is actually a money story — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
-
-**Status:** KEPT
-
-### Tom Holland — 20/100
-
-**Event:** Tom Holland: How Zendaya Really Feels About Law Roach Announcing Her Wedding to Tom Holland
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 3 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Tom Holland tom holland: russo brothers say ‘avengers: doomsday’ director’s cut doesn’t exist, explain tony stark variant and tease tom story is actually a money story — the detail nobody has explained
+> The Joe Milton story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Trevor Lawrence — 14/100
+
+**Event:** Trevor Lawrence: WATCH: Trevor Lawrence connects with Josh Cameron for TD vs Patriots
+
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Trevor Lawrence story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### David Benedict — 23/100
+
+**Event:** David Benedict: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the David Benedict david benedict: sources - texas a&m hiring uconn ad david benedict filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
