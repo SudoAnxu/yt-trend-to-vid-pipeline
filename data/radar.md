@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4403 · Updated: 24/12/2026, 04:55:30 (Asia/Kolkata)
+Run #4404 · Updated: 24/12/2026, 05:05:27 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,35 +12,49 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Roger Goodell — 18/100
+### Joel Embiid — 20/100
 
-**Event:** Roger Goodell: trending now
+**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Roger Goodell roger goodell: troy aikman roger goodell calls story is actually a money story — the other side of the fight
+> What the Joel Embiid joel embiid: 76ers, already without joel embiid, rule lebron james out wednesday vs. rockets filings actually say — line by line — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Sam Altman — 20/100
+### Anthony Davis — 23/100
 
-**Event:** Sam Altman: to Decoded: ‘The world should accept some bad things happening’ for the benefits of AI
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+6 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+13 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Sam Altman sam altman: proposes a new federal agency, says ai safety 'requires the attention of the federal government' story is actually a money story — the other side of the fight
+> The Anthony Davis story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Anthony Davis' — 22/100
+
+**Event:** Anthony Davis': Anthony Davis’ 44 points upstaged by Wizards’ woes: ‘It’s everything right now’ - The Athletic
+
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Anthony Davis' anthony davis': wizards make call on anthony davis' injury status before cavaliers game filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
