@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4372 · Updated: 23/12/2026, 14:50:48 (Asia/Kolkata)
+Run #4373 · Updated: 23/12/2026, 16:13:55 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,17 +16,17 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Travis Scott — 14/100
+### Justin Boone's — 22/100
 
-**Event:** Travis Scott: Reveals Limited-Edition Nike Air Force 1 Low "GTA 6"
+**Event:** Justin Boone's: Fantasy Football Waiver Wire: Justin Boone's top defenses to stream for Week 3
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Travis Scott travis scott: ye & bianca censori host star-studded vow renewal ceremony with travis scott, don toliver, 2 chainz & more in  story is actually a money story — the other side of the fight
+> What the Justin Boone's justin boone's: week 16 fantasy football full ppr flex rankings filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: news
 
 **Status:** ARCHIVED
 
