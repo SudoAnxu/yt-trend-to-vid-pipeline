@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4361 · Updated: 23/12/2026, 07:04:53 (Asia/Kolkata)
+Run #4362 · Updated: 23/12/2026, 07:27:32 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,19 +16,19 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Jason Zucker — 30/100
+### Andrew Gross — 21/100
 
-**Event:** Jason Zucker: Sabres give injury update on veteran Jason Zucker
+**Event:** Andrew Gross: It's always a treat when the Islanders' Matthew Schaefer and the Sharks' Macklin Celebrini face each other
 
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 4 · risk 64 · external momentum 33 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jason Zucker jason zucker: sabres give injury update on veteran jason zucker filings actually say — line by line — the other side of the fight
+> What the Andrew Gross andrew gross: quinn finley showing why he belongs on islanders filings actually say — line by line — the detail nobody has explained
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>

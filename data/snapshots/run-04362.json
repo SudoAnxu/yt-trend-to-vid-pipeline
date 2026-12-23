@@ -1,0 +1,16 @@
+{
+  "runNo": 4362,
+  "at": "2026-12-23T01:57:32.018Z",
+  "rows": [
+    {
+      "event": "story-andrew-gross",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 16,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
