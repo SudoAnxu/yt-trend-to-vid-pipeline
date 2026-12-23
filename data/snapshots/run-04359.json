@@ -1,0 +1,16 @@
+{
+  "runNo": 4359,
+  "at": "2026-12-23T00:35:36.789Z",
+  "rows": [
+    {
+      "event": "story-matthew-schaefer",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 11,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
