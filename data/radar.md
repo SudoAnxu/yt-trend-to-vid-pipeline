@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4387 · Updated: 23/12/2026, 22:58:40 (Asia/Kolkata)
+Run #4388 · Updated: 23/12/2026, 23:15:34 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,15 +12,113 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (9)
 
 <details><summary>show</summary>
 
-### David Benedict — 29/100
+### Mike Mccarthy — 18/100
+
+**Event:** Mike Mccarthy: ice cream sandwiches
+
+**Why now:** 1 source lane(s): trends · momentum 8 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mike Mccarthy mike mccarthy: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** KEPT
+
+### Will Howard — 18/100
+
+**Event:** Will Howard: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+10 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Will Howard story is a proxy fight about something bigger — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Mason Rudolph — 15/100
+
+**Event:** Mason Rudolph: Steelers' Aaron Rodgers replaced by Mason Rudolph vs Bengals on SNF
+
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mason Rudolph mason rudolph: steelers turn to will howard as qb1 with mason rudolph out with hamstring injury filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Joe Russo — 17/100
+
+**Event:** Joe Russo: says there are only two MCU projects you actually need to see before Avengers: Doomsday
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Joe Russo joe russo: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** RESEARCH
+
+### Tony Stark — 18/100
+
+**Event:** Tony Stark: why does doom look like tony stark
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tony Stark tony stark: russo brothers say ‘avengers: doomsday’ director’s cut doesn’t exist, explain tony stark variant and tease tom story is actually a money story — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
+
+**Status:** KEPT
+
+### Tom Holland — 18/100
+
+**Event:** Tom Holland: How Zendaya Really Feels About Law Roach Announcing Her Wedding to Tom Holland
+
+**Why now:** 2 source lane(s): news, trends · momentum 5 (-9 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tom Holland tom holland: russo brothers say ‘avengers: doomsday’ director’s cut doesn’t exist, explain tony stark variant and tease tom story is actually a money story — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Patrick Stewart — 21/100
+
+**Event:** Patrick Stewart: , ‘Star Trek’ Captain and ‘X-Men’ Superhero, Dies at 86
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-5 vs prev run) · spice 5 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Patrick Stewart story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### David Benedict — 23/100
 
 **Event:** David Benedict: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · external momentum 36 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 28 (-8 vs prev run) · spice 0 · risk 64 · external momentum 28 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -30,75 +128,19 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Ivan Toney — 23/100
+### Athletic Director — 18/100
 
-**Event:** Ivan Toney: trending now
+**Event:** Athletic Director: Texas A&M Hiring UConn's David Benedict as New Athletic Director
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Ivan Toney ivan toney: trending now filings actually say — line by line — the other side of the fight
+> What the Athletic Director athletic director: texas a&m hiring uconn's david benedict as new athletic director filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 14 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** RESEARCH
-
-### Michelle Yeoh — 18/100
-
-**Event:** Michelle Yeoh: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Michelle Yeoh story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 18 videos in last 6h · TTS ≈ 7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Bobby Shantz — 24/100
-
-**Event:** Bobby Shantz: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 0 · risk 34 · external momentum 23 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Bobby Shantz story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 6h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Nick Cannon — 14/100
-
-**Event:** Nick Cannon: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Nick Cannon nick cannon: on michelle obama talking about vibrators: ‘i just don't want to hear that’ filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Michelle Obama — 17/100
-
-**Event:** Michelle Obama: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Michelle Obama michelle obama: nick cannon on michelle obama talking about vibrators: ‘i just don't want to hear that’ filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
