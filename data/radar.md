@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4370 · Updated: 23/12/2026, 13:38:48 (Asia/Kolkata)
+Run #4371 · Updated: 23/12/2026, 14:29:36 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,61 +16,61 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Kevin Feige's — 22/100
+### Jason Momoa — 22/100
 
-**Event:** Kevin Feige's: Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over
+**Event:** Jason Momoa: trending now
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Kevin Feige's story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
-
-### Jon Bernthal — 21/100
-
-**Event:** Jon Bernthal: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-3 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+9 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jon Bernthal jon bernthal: hbo's elite ww2 miniseries starring jon bernthal remains 1 of tv's only flawless war shows story is actually a money story — the other side of the fight
+> What the Jason Momoa jason momoa: and adria arjona's couple shoe style [photos] filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 9h · sources: trends, news
+**Competition:** 16 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jon Bernthal's — 20/100
+### Jerry Jones — 21/100
 
-**Event:** Jon Bernthal's: Brad Pitt, Jon Bernthal’s ‘Fury’ climbs Apple TV chart
+**Event:** Jerry Jones: won't give George Pickens the contract he wants, and his future may lie outside the Cowboys
 
-**Why now:** 1 source lane(s): news · momentum 23 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-6 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jon Bernthal's jon bernthal's: ‘john wick’ meets ‘jason bourne’ in jon bernthal’s 122-minute spy sensation on hbo max filings actually say — line by line — the other side of the fight
+> What the Jerry Jones jerry jones: drops telling hint about brian schottenheimer's future as cowboys coach filings actually say — line by line — the part that was not supposed to be public
 
-**Competition:** 3 videos in last 6h · TTS ≈ 4.2h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Paul Atreides — 17/100
+### Brian Schottenheimer's — 21/100
 
-**Event:** Paul Atreides: trending now
+**Event:** Brian Schottenheimer's: Jerry Jones drops telling hint about Brian Schottenheimer's future as Cowboys coach
 
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Paul Atreides paul atreides: trending now filings actually say — line by line — the other side of the fight
+> What the Brian Schottenheimer's brian schottenheimer's: jerry jones drops telling hint about brian schottenheimer's future as cowboys coach filings actually say — line by line — the part that was not supposed to be public
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 9 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** RESEARCH
+
+### Travis Scott — 13/100
+
+**Event:** Travis Scott: Reveals Limited-Edition Nike Air Force 1 Low "GTA 6"
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-22 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Travis Scott travis scott: ye & bianca censori host star-studded vow renewal ceremony with travis scott, don toliver, 2 chainz & more in  story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+
+**Status:** ARCHIVED
 
 
 </details>
