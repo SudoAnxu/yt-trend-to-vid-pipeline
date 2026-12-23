@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4402 · Updated: 24/12/2026, 04:05:18 (Asia/Kolkata)
+Run #4403 · Updated: 24/12/2026, 04:55:30 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,23 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Will Destroy — 23/100
+### Roger Goodell — 18/100
 
-**Event:** Will Destroy: CIA Chief Reportedly Erupts at Fellow Trump Official in Fiery Mar-a-Lago Clash: ‘I Will Destroy You’
+**Event:** Roger Goodell: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Will Destroy filing that will matter in six months — the other side of the fight
+> The Roger Goodell roger goodell: troy aikman roger goodell calls story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 16h · sources: news
+**Competition:** 7 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### Sam Altman — 20/100
+
+**Event:** Sam Altman: to Decoded: ‘The world should accept some bad things happening’ for the benefits of AI
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+6 vs prev run) · spice 4 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Sam Altman sam altman: proposes a new federal agency, says ai safety 'requires the attention of the federal government' story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
