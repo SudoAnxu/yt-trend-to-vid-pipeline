@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4396 · Updated: 24/12/2026, 01:54:10 (Asia/Kolkata)
+Run #4397 · Updated: 24/12/2026, 02:21:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (8)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Doomsday Director's: Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut
 
-**Why now:** 1 source lane(s): news · momentum 21 (-2 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 20 (-1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -48,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Tom Holland: How Zendaya Really Feels About Law Roach Announcing Her Wedding to Tom Holland
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -58,39 +58,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Mason Rudolph — 16/100
-
-**Event:** Mason Rudolph: Steelers' Aaron Rodgers replaced by Mason Rudolph vs Bengals on SNF
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Mason Rudolph mason rudolph: steelers sign veteran quarterback following mason rudolph injury filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Ben Johnson — 17/100
-
-**Event:** Ben Johnson: and Nick Sirianni face off in Monday's unapologetic bowl | Mike Sielski
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ben Johnson ben johnson: colston loveland “looked normal to me” at tuesday’s practice filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Joel Huiqui — 13/100
+### Joel Huiqui — 14/100
 
 **Event:** Joel Huiqui: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -98,35 +70,7 @@ Sources this run: trends(40)
 
 **Competition:** 14 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
-**Status:** RESEARCH
-
-### Robert Morris — 21/100
-
-**Event:** Robert Morris: (LIVESTREAMs!) Robert Morris vs Buffalo College football Sept. 26: LIVE, Stream
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 5.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Robert Morris robert morris: ohio vs robert morris prediction 12/23/2026 today’s college basketball picks story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Tom Dundon — 28/100
-
-**Event:** Tom Dundon: Faces Portland Backlash Over Blazers Arena Deal
-
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 15 · risk 64 · external momentum 26 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Tom Dundon tom dundon: faces portland backlash over blazers arena deal filings actually say — line by line — the number behind the headline
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
+**Status:** KEPT
 
 
 </details>
