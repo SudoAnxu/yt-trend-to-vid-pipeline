@@ -1,0 +1,16 @@
+{
+  "runNo": 4382,
+  "at": "2026-12-23T15:34:32.214Z",
+  "rows": [
+    {
+      "event": "story-mike-flanagan-s",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
