@@ -1,0 +1,16 @@
+{
+  "runNo": 4361,
+  "at": "2026-12-23T01:34:53.241Z",
+  "rows": [
+    {
+      "event": "story-jason-zucker",
+      "alert": "ARCHIVE",
+      "opportunity": 30,
+      "momentum": 33,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
