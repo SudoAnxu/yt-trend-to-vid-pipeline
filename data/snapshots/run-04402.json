@@ -1,0 +1,16 @@
+{
+  "runNo": 4402,
+  "at": "2026-12-23T22:35:18.150Z",
+  "rows": [
+    {
+      "event": "story-will-destroy",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
