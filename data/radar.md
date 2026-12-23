@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4374 · Updated: 23/12/2026, 16:33:26 (Asia/Kolkata)
+Run #4375 · Updated: 23/12/2026, 17:15:55 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
