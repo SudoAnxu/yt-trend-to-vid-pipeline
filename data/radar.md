@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4365 · Updated: 23/12/2026, 08:59:18 (Asia/Kolkata)
+Run #4366 · Updated: 23/12/2026, 10:25:04 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,77 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### James Marsden — 22/100
+### Stephen Curry — 20/100
 
-**Event:** James Marsden: Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+5 vs prev run) · spice 14 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 22 (+9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The James Marsden story is a proxy fight about something bigger — the other side of the fight
+> The Stephen Curry story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 5.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Star Says Goodbye — 21/100
+### James Harden — 13/100
 
-**Event:** Star Says Goodbye: Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday
+**Event:** James Harden: How James Harden facilitated Cleveland’s biggest offseason splash
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Star Says Goodbye story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
-
-### Hayden Panettiere — 24/100
-
-**Event:** Hayden Panettiere: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+17 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 2 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Hayden Panettiere hayden panettiere: faces 4-figure creditor’s claim over unpaid bill following death story is actually a money story — what happens next
+> The James Harden story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Hayden Panettiere's — 20/100
+### Anthony Davis — 19/100
 
-**Event:** Hayden Panettiere's: ex-fiance files petition over daughter's estate
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
 
-**Why now:** 1 source lane(s): news · momentum 5 (-9 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-14 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Hayden Panettiere's hayden panettiere's: verizon seeks payment from hayden panettiere’s $6.2 million estate filings actually say — line by line — the number behind the headline
+> What the Anthony Davis anthony davis: tallies 15/16 double-double vs. tor filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Michael Jordan — 14/100
+
+**Event:** Michael Jordan: "Isn't that wild?!" – Michael Jordan explained why Clyde Drexler was an easier opponent than Reggie Miller and
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Michael Jordan michael jordan: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Michael Jordan's — 20/100
+
+**Event:** Michael Jordan's: Ferrari 550 Maranello Sets Auction Record At $2.7 Million
+
+**Why now:** 1 source lane(s): news · momentum 28 (+14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Michael Jordan's michael jordan's: daughter jasmine announces engagement to kimmy: 'only one answer to give' filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
