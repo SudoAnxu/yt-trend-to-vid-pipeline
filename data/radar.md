@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4384 · Updated: 23/12/2026, 21:33:47 (Asia/Kolkata)
+Run #4385 · Updated: 23/12/2026, 22:16:17 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -12,33 +12,61 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Robert Eggers' — 18/100
+### Bobby Shantz — 31/100
 
-**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
+**Event:** Bobby Shantz: trending now
 
-**Why now:** 1 source lane(s): news · momentum 10 (-10 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 34 · external momentum 31 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Robert Eggers' robert eggers': werwulf review – robert eggers’ muddy, bloody folk-horror rampages through medieval england filings actually say — line by line — the other side of the fight
+> What the Bobby Shantz bobby shantz: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Robert Eggers' — 23/100
+
+**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
+
+**Why now:** 1 source lane(s): news · momentum 25 (+15 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Robert Eggers' robert eggers': robert eggers’ ‘werwulf’: first reactions filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
 
 **Status:** BOOSTED
 
-### Sinatra Says Goodbye — 19/100
+### Travis Kelce — 22/100
 
-**Event:** Sinatra Says Goodbye: Nancy Sinatra Says Goodbye to Her ‘Great Friend of Over 50 Years’
+**Event:** Travis Kelce: Taylor Swift Ponzi
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 22 (+16 vs prev run) · spice 10 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Sinatra Says Goodbye sinatra says goodbye: nancy sinatra says goodbye to her ‘great friend of over 50 years’ filings actually say — line by line — the other side of the fight
+> The Travis Kelce travis kelce: explains what happened on chiefs' failed fourth-and-1 play: 'i gotta make a play' story is actually a money story — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Robert Eggers's — 19/100
+
+**Event:** Robert Eggers's: 'Werwulf' review: Robert Eggers's follow-up to 'Nosferatu' is a total bore that does not deliver what it promi
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Robert Eggers's robert eggers's: 'werwulf' review: robert eggers's follow-up to 'nosferatu' is a total bore that does not deliver what it promi filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
