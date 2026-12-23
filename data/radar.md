@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4363 · Updated: 23/12/2026, 08:15:07 (Asia/Kolkata)
+Run #4364 · Updated: 23/12/2026, 08:35:08 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,11 +16,81 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Bruce Willis — 20/100
+### Stephen Curry — 20/100
+
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
+
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Stephen Curry stephen curry: warriors rule out stephen curry for tuesday's game vs. cooper flagg, mavericks due to 'injury management' filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Ryan Fitzpatrick — 25/100
+
+**Event:** Ryan Fitzpatrick: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 26 (+12 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ryan Fitzpatrick ryan fitzpatrick: vince wilfork, ryan fitzpatrick bring food rivalry to boston in new discovery channel series story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Matt Hasselbeck — 20/100
+
+**Event:** Matt Hasselbeck: Ryan Fitzpatrick Gets Torched Over Patriots Failures As Matt Hasselbeck Unloads In Men V. Food
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Matt Hasselbeck matt hasselbeck: ryan fitzpatrick gets torched over patriots failures as matt hasselbeck unloads in men v. food story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
+
+### Nick Saban — 19/100
+
+**Event:** Nick Saban: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Nick Saban nick saban: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 21 videos in last 6h · TTS ≈ 9.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Paul Finebaum — 18/100
+
+**Event:** Paul Finebaum: deion sanders colorado
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Paul Finebaum paul finebaum: nick saban, paul finebaum trolled for pregame remarks after iowa cfp win filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Bruce Willis — 13/100
 
 **Event:** Bruce Willis: Smiles in Rare New Photo Amid His Dementia Battle
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 3 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,87 +100,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Bruce Willis' — 19/100
+### Bruce Willis' — 16/100
 
 **Event:** Bruce Willis': wife makes emotional promise as actor enters 'next chapter'
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Bruce Willis' bruce willis': why bruce willis' family are bracing for a 'difficult christmas' filings actually say — line by line — the detail nobody has explained
+> What the Bruce Willis' bruce willis': bruce willis’ daughter rumer faces mounting debt in bitter custody battle filings actually say — line by line — what happens next
 
 **Competition:** 16 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** ARCHIVED
-
-### Will Ferrell — 12/100
-
-**Event:** Will Ferrell: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-18 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Will Ferrell will ferrell: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jessica Biel — 24/100
-
-**Event:** Jessica Biel: Justin Timberlake, Jessica Biel Share Never-Before-Seen Photos on 14th Wedding Anniversary
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+10 vs prev run) · spice 12 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jessica Biel jessica biel: breaks silence on justin timberlake’s 2019 alleged cheating scandal, reveals part that ‘broke my heart’ filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Justin Timberlake's — 22/100
-
-**Event:** Justin Timberlake's: Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Justin Timberlake's justin timberlake's: jessica biel breaks silence on justin timberlake’s 2019 alleged cheating scandal, reveals part that ‘broke my  filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Justin Timberlake — 18/100
-
-**Event:** Justin Timberlake: , Jessica Biel Share Never-Before-Seen Photos on 14th Wedding Anniversary
-
-**Why now:** 2 source lane(s): news, trends · momentum 12 (-5 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Justin Timberlake story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Anthony Davis — 26/100
-
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+13 vs prev run) · spice 18 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Anthony Davis story is a proxy fight about something bigger — the number behind the headline
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
