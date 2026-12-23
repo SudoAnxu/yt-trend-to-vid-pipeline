@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4386 · Updated: 23/12/2026, 22:35:24 (Asia/Kolkata)
+Run #4387 · Updated: 23/12/2026, 22:58:40 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,43 +12,71 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Michelle Yeoh — 13/100
+### David Benedict — 29/100
 
-**Event:** Michelle Yeoh: trending now
+**Event:** David Benedict: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Michelle Yeoh michelle yeoh: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 18 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Bobby Shantz — 25/100
-
-**Event:** Bobby Shantz: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 34 · external momentum 26 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · external momentum 36 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Bobby Shantz bobby shantz: trending now filings actually say — line by line — the other side of the fight
+> The David Benedict filing that will matter in six months — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 16h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Nick Cannon — 13/100
+### Ivan Toney — 23/100
+
+**Event:** Ivan Toney: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Ivan Toney ivan toney: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Michelle Yeoh — 18/100
+
+**Event:** Michelle Yeoh: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Michelle Yeoh story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 18 videos in last 6h · TTS ≈ 7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Bobby Shantz — 24/100
+
+**Event:** Bobby Shantz: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 0 · risk 34 · external momentum 23 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Bobby Shantz story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 6h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Nick Cannon — 14/100
 
 **Event:** Nick Cannon: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-19 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -62,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Michelle Obama: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -71,20 +99,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Robert Eggers' — 21/100
-
-**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
-
-**Why now:** 1 source lane(s): news · momentum 17 (-8 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Robert Eggers' robert eggers': robert eggers’ ‘werwulf’: first reactions filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
-
-**Status:** BOOSTED
 
 
 </details>
