@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4382 · Updated: 23/12/2026, 21:04:32 (Asia/Kolkata)
+Run #4383 · Updated: 23/12/2026, 21:26:54 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,23 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Mike Flanagan's — 22/100
+### Robert Eggers' — 21/100
 
-**Event:** Mike Flanagan's: ‘Battlestar Galactica’ Stars Officially Reunite in Mike Flanagan’s New Stephen King Series
+**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 20 (+10 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mike Flanagan's mike flanagan's: 8-part netflix miniseries is the unofficial third part in mike flanagan's 'the haunting of' franchise filings actually say — line by line — the other side of the fight
+> What the Robert Eggers' robert eggers': werwulf review – robert eggers’ muddy, bloody folk-horror rampages through medieval england filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
+
+**Status:** BOOSTED
+
+### Sinatra Says Goodbye — 19/100
+
+**Event:** Sinatra Says Goodbye: Nancy Sinatra Says Goodbye to Her ‘Great Friend of Over 50 Years’
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Sinatra Says Goodbye sinatra says goodbye: nancy sinatra says goodbye to her ‘great friend of over 50 years’ filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
