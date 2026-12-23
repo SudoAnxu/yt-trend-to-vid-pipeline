@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4397 · Updated: 24/12/2026, 02:21:28 (Asia/Kolkata)
+Run #4398 · Updated: 24/12/2026, 02:29:09 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,11 +16,25 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Jordan Burns — 19/100
+
+**Event:** Jordan Burns: Tennessee LB Jordan Burns plans to enter transfer portal
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Jordan Burns jordan burns: tennessee lb jordan burns plans to enter transfer portal filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
 ### Doomsday Director's — 20/100
 
 **Event:** Doomsday Director's: Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut
 
-**Why now:** 1 source lane(s): news · momentum 20 (-1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (-1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Tom Holland: How Zendaya Really Feels About Law Roach Announcing Her Wedding to Tom Holland
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 7 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -57,20 +71,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
-
-### Joel Huiqui — 14/100
-
-**Event:** Joel Huiqui: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Joel Huiqui joel huiqui: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 14 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** KEPT
 
 
 </details>
