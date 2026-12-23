@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4366 · Updated: 23/12/2026, 10:25:04 (Asia/Kolkata)
+Run #4367 · Updated: 23/12/2026, 11:49:42 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,77 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Stephen Curry — 20/100
+### Ralph Fiennes — 25/100
 
-**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
+**Event:** Ralph Fiennes: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 22 (+9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 29 (+17 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Stephen Curry story is a proxy fight about something bigger — the other side of the fight
+> The Ralph Fiennes story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news, trends
+**Competition:** 9 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### James Harden — 13/100
+### Will Smith — 15/100
 
-**Event:** James Harden: How James Harden facilitated Cleveland’s biggest offseason splash
+**Event:** Will Smith: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 2 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The James Harden story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Anthony Davis — 19/100
-
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-14 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Anthony Davis anthony davis: tallies 15/16 double-double vs. tor filings actually say — line by line — the other side of the fight
+> What the Will Smith will smith: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Michael Jordan — 14/100
+### Will Smith's — 15/100
 
-**Event:** Michael Jordan: "Isn't that wild?!" – Michael Jordan explained why Clyde Drexler was an easier opponent than Reggie Miller and
+**Event:** Will Smith's: How a controversial lift on 'Dancing With the Stars' and a reference to Will Smith's Oscars slap led to pro da
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Michael Jordan michael jordan: trending now filings actually say — line by line — the other side of the fight
+> The Will Smith's will smith's: apple tv's 3-part sci-fi epic redeems will smith's $353 million movie story is actually a money story — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news
 
 **Status:** ARCHIVED
 
-### Michael Jordan's — 20/100
+### Alex Murdaugh — 20/100
 
-**Event:** Michael Jordan's: Ferrari 550 Maranello Sets Auction Record At $2.7 Million
+**Event:** Alex Murdaugh: due back in court amid defense questions about police handling of missing murder weapons
 
-**Why now:** 1 source lane(s): news · momentum 28 (+14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+15 vs prev run) · spice 4 · risk 86 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Michael Jordan's michael jordan's: daughter jasmine announces engagement to kimmy: 'only one answer to give' filings actually say — line by line — the other side of the fight
+> What the Alex Murdaugh alex murdaugh: curtis ‘eddie’ smith, charged in the 2021 roadside shooting of alex murdaugh, dies filings actually say — line by line — what happens next
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
