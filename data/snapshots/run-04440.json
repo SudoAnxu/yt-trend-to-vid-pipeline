@@ -1,0 +1,16 @@
+{
+  "runNo": 4440,
+  "at": "2026-12-24T19:21:55.636Z",
+  "rows": [
+    {
+      "event": "story-ray-gunn",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 16,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
