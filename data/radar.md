@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4410 · Updated: 24/12/2026, 07:43:04 (Asia/Kolkata)
+Run #4411 · Updated: 24/12/2026, 08:23:12 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,45 +16,45 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Ted Cruz's — 22/100
+### Stephen Curry — 16/100
 
-**Event:** Ted Cruz's: Opinion | The curious timing of Ted Cruz’s Protect College Sports Act
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 12 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Ted Cruz's story is a proxy fight about something bigger — the other side of the fight
+> What the Stephen Curry stephen curry: , draymond green injury updates for clippers game filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Ted Cruz — 22/100
+### Hugh Grant — 17/100
 
-**Event:** Ted Cruz: trending now
+**Event:** Hugh Grant: nicole kidman, hugh grant series
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Ted Cruz story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jacob Misiorowski — 29/100
-
-**Event:** Jacob Misiorowski: Pete Crow-Armstrong wins Baseball Digest player of the year. Jacob Misiorowski voted top pitcher
-
-**Why now:** 2 source lane(s): news, trends · momentum 25 (+8 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jacob Misiorowski story is a proxy fight about something bigger — the other side of the fight
+> What the Hugh Grant hugh grant: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** BOOSTED
+
+### Andrew Garfield — 18/100
+
+**Event:** Andrew Garfield: Luca Guadagnino's 'Artificial' Red Carpet Premiere Photos: Andrew Garfield, Jason Schwartzman, Billie Lourd, I
+
+**Why now:** 2 source lane(s): news, trends · momentum 16 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Andrew Garfield story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
 
 **Status:** ARCHIVED
 
