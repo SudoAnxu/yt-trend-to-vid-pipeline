@@ -1,0 +1,16 @@
+{
+  "runNo": 4424,
+  "at": "2026-12-24T12:07:01.734Z",
+  "rows": [
+    {
+      "event": "story-tony-danza",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
