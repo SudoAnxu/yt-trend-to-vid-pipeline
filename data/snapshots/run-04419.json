@@ -1,0 +1,30 @@
+{
+  "runNo": 4419,
+  "at": "2026-12-24T09:11:39.872Z",
+  "rows": [
+    {
+      "event": "story-ben-murphy",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "unknown"
+    },
+    {
+      "event": "story-alex-bruesewitz",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-jennifer-lopez",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
