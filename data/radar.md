@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4441 · Updated: 25/12/2026, 01:08:47 (Asia/Kolkata)
+Run #4442 · Updated: 25/12/2026, 01:15:20 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
+
+### Gunn' Hits Netflix — 19/100
+
+**Event:** Gunn' Hits Netflix: ‘Ray Gunn’ Hits Netflix Top Movies List in First Week
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Gunn' Hits Netflix story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
 
 ### Ray Gunn — 19/100
 
 **Event:** Ray Gunn: Scarlett Johansson Reveals the Most Challenging Song She Recorded for Ray Gunn : ‘A Pain in the Ass’ (Exclusiv
 
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -29,48 +43,6 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** KEPT
-
-### Hegseth Leads Troops — 19/100
-
-**Event:** Hegseth Leads Troops: Pete Hegseth Leads Troops in Prayer, Vows to ‘Hunt Down and Kill’ Smugglers
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Hegseth Leads Troops hegseth leads troops: pete hegseth leads troops in prayer, vows to ‘hunt down and kill’ smugglers filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Markle Gives New — 21/100
-
-**Event:** Markle Gives New: Meghan Markle Gives New Glimpse of Princess Lilibet, 5, in Cozy Holiday Video
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Markle Gives New markle gives new: meghan markle gives new glimpse of princess lilibet, 5, in cozy holiday video filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Jordan Love — 19/100
-
-**Event:** Jordan Love: Pete Dougherty Packers mailbag | Readers weigh in on offensive line, Jordan Love
-
-**Why now:** 1 source lane(s): news · momentum 14 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jordan Love story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** ARCHIVED
 
 
 </details>

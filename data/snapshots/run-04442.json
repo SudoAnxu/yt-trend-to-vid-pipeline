@@ -1,0 +1,23 @@
+{
+  "runNo": 4442,
+  "at": "2026-12-24T19:45:20.516Z",
+  "rows": [
+    {
+      "event": "story-gunn-hits-netflix",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-ray-gunn",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
