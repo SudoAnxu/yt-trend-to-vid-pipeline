@@ -1,0 +1,16 @@
+{
+  "runNo": 4407,
+  "at": "2026-12-24T00:32:45.655Z",
+  "rows": [
+    {
+      "event": "story-stephen-graham",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
