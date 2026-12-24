@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4405 · Updated: 24/12/2026, 05:17:26 (Asia/Kolkata)
+Run #4406 · Updated: 24/12/2026, 05:31:04 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,9 +12,23 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
+
+### Travis Barker — 23/100
+
+**Event:** Travis Barker: Shares Photo from the Hospital, Says ‘Beautiful Wife’ Kourtney Kardashian Is ‘by My Side’
+
+**Why now:** 2 source lane(s): news, trends · momentum 29 (+16 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Travis Barker travis barker: shares emotional speech during daughter alabama barker’s 21st birthday dinner filings actually say — line by line — the other side of the fight
+
+**Competition:** 14 videos in last 6h · TTS ≈ 3h · sources: news, trends
+
+**Status:** ARCHIVED
 
 ### Joel Embiid — 20/100
 
@@ -30,31 +44,45 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Anthony Davis — 17/100
+### Paul Giamatti — 16/100
 
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+**Event:** Paul Giamatti: Julianne Moore Goes Full Method Opposite Paul Giamatti in A24's 'The Debut' Trailer
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (-8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 9 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Anthony Davis anthony davis: is anthony davis playing tonight filings actually say — line by line — the other side of the fight
+> What the Paul Giamatti paul giamatti: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Anthony Davis' — 19/100
+### Jesse Eisenberg's — 19/100
 
-**Event:** Anthony Davis': Anthony Davis’ 44 points upstaged by Wizards’ woes: ‘It’s everything right now’ - The Athletic
+**Event:** Jesse Eisenberg's: ‘The Debut’ review: It’s Julianne Moore’s show in Jesse Eisenberg’s dramedy
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Anthony Davis' anthony davis': wizards make call on anthony davis' injury status before cavaliers game filings actually say — line by line — the other side of the fight
+> What the Jesse Eisenberg's jesse eisenberg's: ‘the debut’ review: it’s julianne moore’s show in jesse eisenberg’s dramedy filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Jesse Eisenberg — 19/100
+
+**Event:** Jesse Eisenberg: , Julianne Moore on The Debut, AI and Now You See Me 4
+
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-9 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jesse Eisenberg story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
