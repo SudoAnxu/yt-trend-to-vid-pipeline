@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4409 · Updated: 24/12/2026, 07:12:20 (Asia/Kolkata)
+Run #4410 · Updated: 24/12/2026, 07:43:04 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Harry Potter — 22/100
+### Ted Cruz's — 22/100
 
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
+**Event:** Ted Cruz's: Opinion | The curious timing of Ted Cruz’s Protect College Sports Act
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Harry Potter story is a proxy fight about something bigger — the other side of the fight
+> The Ted Cruz's story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** ARCHIVED
 
-### Dylan Harper's — 19/100
+### Ted Cruz — 22/100
 
-**Event:** Dylan Harper's: high school jersey retired
+**Event:** Ted Cruz: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Dylan Harper's dylan harper's: high school jersey retired filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Dylan Harper — 16/100
-
-**Event:** Dylan Harper: NBA All-Breakout Team, starring Cooper Flagg, Dylan Harper and … Leonard Miller?
-
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Dylan Harper dylan harper: wemby, ace bailey show up for dylan harper story is actually a money story — the other side of the fight
+> The Ted Cruz story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.2h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Rick Pitino — 17/100
+### Jacob Misiorowski — 29/100
 
-**Event:** Rick Pitino: College basketball rankings: St. John's coach Rick Pitino gets shot at Louisville after it fired him in 2017
+**Event:** Jacob Misiorowski: Pete Crow-Armstrong wins Baseball Digest player of the year. Jacob Misiorowski voted top pitcher
 
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 25 (+8 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Rick Pitino rick pitino: says big east coaches ‘make a mistake on seton hall every year’ filings actually say — line by line — the other side of the fight
+> The Jacob Misiorowski story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
 
 **Status:** ARCHIVED
 

@@ -1,0 +1,30 @@
+{
+  "runNo": 4410,
+  "at": "2026-12-24T02:13:03.856Z",
+  "rows": [
+    {
+      "event": "story-ted-cruz-s",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-ted-cruz",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-jacob-misiorowski",
+      "alert": "ARCHIVE",
+      "opportunity": 29,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
