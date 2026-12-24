@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4442 · Updated: 25/12/2026, 01:15:20 (Asia/Kolkata)
+Run #4443 · Updated: 25/12/2026, 01:34:08 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
+
+### Jake Paul — 12/100
+
+**Event:** Jake Paul: cleared to fight; Canelo, Strickland, others on wish list
+
+**Why now:** 2 source lane(s): news, trends · momentum 2 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Jake Paul jake paul: alistair overeem to face fellow kickboxer errol zimmerman on jake paul undercard story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** ARCHIVED
 
 ### Gunn' Hits Netflix — 19/100
 
 **Event:** Gunn' Hits Netflix: ‘Ray Gunn’ Hits Netflix Top Movies List in First Week
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Ray Gunn: Scarlett Johansson Reveals the Most Challenging Song She Recorded for Ray Gunn : ‘A Pain in the Ass’ (Exclusiv
 
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 

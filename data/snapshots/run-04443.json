@@ -1,0 +1,30 @@
+{
+  "runNo": 4443,
+  "at": "2026-12-24T20:04:08.183Z",
+  "rows": [
+    {
+      "event": "story-jake-paul",
+      "alert": "ARCHIVE",
+      "opportunity": 12,
+      "momentum": 2,
+      "window": "closed"
+    },
+    {
+      "event": "story-gunn-hits-netflix",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 18,
+      "window": "unknown"
+    },
+    {
+      "event": "story-ray-gunn",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
