@@ -1,0 +1,16 @@
+{
+  "runNo": 4428,
+  "at": "2026-12-24T14:34:05.848Z",
+  "rows": [
+    {
+      "event": "story-ben-arbuckle",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 22,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
