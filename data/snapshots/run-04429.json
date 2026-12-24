@@ -1,0 +1,16 @@
+{
+  "runNo": 4429,
+  "at": "2026-12-24T14:59:51.979Z",
+  "rows": [
+    {
+      "event": "story-mark-consuelos",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 4,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}

@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4428 · Updated: 24/12/2026, 20:04:06 (Asia/Kolkata)
+Run #4429 · Updated: 24/12/2026, 20:29:52 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,17 +16,17 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Ben Arbuckle — 25/100
+### Mark Consuelos — 18/100
 
-**Event:** Ben Arbuckle: trending now
+**Event:** Mark Consuelos: Announces ‘Major Surgery’ in ‘Live’ Health Update
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 13.8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Ben Arbuckle filing that will matter in six months — the other side of the fight
+> What the Mark Consuelos mark consuelos: kelly ripa fell in love with mark consuelos on set — but their love scenes were 'always awkward' filings actually say — line by line — the other side of the fight
 
-**Competition:** 24 videos in last 6h · TTS ≈ 13.8h · sources: trends, news
+**Competition:** 19 videos in last 6h · TTS ≈ 4h · sources: trends, news
 
 **Status:** ARCHIVED
 
