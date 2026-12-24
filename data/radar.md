@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4426 · Updated: 24/12/2026, 19:02:11 (Asia/Kolkata)
+Run #4427 · Updated: 24/12/2026, 19:44:01 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Ryan Gosling — 13/100
+### Jason Witten — 13/100
 
-**Event:** Ryan Gosling: star wars: starfighter
+**Event:** Jason Witten: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Ryan Gosling story is a proxy fight about something bigger — the other side of the fight
+> What the Jason Witten jason witten: as jason witten lays foundation for 2027, how different will oklahoma's offense look in citrus bowl? filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 23 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Kate Middleton — 17/100
+### John Mateer's — 16/100
 
-**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
+**Event:** John Mateer's: OU mailbag: What is John Mateer's legacy at Oklahoma?
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (+9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 10 (-18 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 5.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Kate Middleton kate middleton: races to finish one big task before william becomes king story is actually a money story — the other side of the fight
+> The John Mateer's john mateer's: brent venables explains why john mateer's bowl presence matters story is actually a money story — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 5 videos in last 6h · TTS ≈ 5.6h · sources: news
 
 **Status:** ARCHIVED
 
