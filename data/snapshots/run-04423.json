@@ -1,0 +1,16 @@
+{
+  "runNo": 4423,
+  "at": "2026-12-24T11:52:14.663Z",
+  "rows": [
+    {
+      "event": "story-joel-klatt",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 13,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
