@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4449 · Updated: 25/12/2026, 03:36:26 (Asia/Kolkata)
+Run #4450 · Updated: 25/12/2026, 04:00:08 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,21 +12,77 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (9)
 
 <details><summary>show</summary>
 
-### Michael Lewis — 15/100
+### Will Ferrell — 17/100
+
+**Event:** Will Ferrell: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Will Ferrell story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Will Ferrell's — 19/100
+
+**Event:** Will Ferrell's: Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Will Ferrell's will ferrell's: zac efron takes will ferrell’s tv judge hostage in ‘judgment day’ first look (exclusive) filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Joe Milton — 14/100
+
+**Event:** Joe Milton: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Joe Milton joe milton: eagles place saquon barkley, joe milton, and byron young on injured reserve filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Police Say Man — 26/100
+
+**Event:** Police Say Man: Was Fatally Attacked on Subway in Late November
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 34 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Police Say Man police say man: was fatally attacked on subway in late november filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Michael Lewis — 21/100
 
 **Event:** Michael Lewis: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Michael Lewis michael lewis: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,13 +90,13 @@ Sources this run: trends(38)
 
 **Event:** Martin Short: , Meg Stalter Star In Verizon's Holiday Ads 11/06/2026
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Martin Short martin short: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -62,7 +118,7 @@ Sources this run: trends(38)
 
 **Event:** James Bond: jack lowden james bond
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -72,7 +128,7 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Robert Pattinson's — 14/100
+### Robert Pattinson's — 15/100
 
 **Event:** Robert Pattinson's: Pierce Brosnan reacts to Robert Pattinson's casting as James Bond
 
@@ -85,20 +141,6 @@ Sources this run: trends(38)
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
-
-### Secretary Loses Bid — 18/100
-
-**Event:** Secretary Loses Bid: USDA Secretary Loses Bid to Send Religious Christmas Emails (1)
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Secretary Loses Bid secretary loses bid: usda secretary loses bid to send religious christmas emails (1) story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
