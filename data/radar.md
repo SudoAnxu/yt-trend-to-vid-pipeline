@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4448 · Updated: 25/12/2026, 03:25:13 (Asia/Kolkata)
+Run #4449 · Updated: 25/12/2026, 03:36:26 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,15 +12,15 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Michael Lewis — 17/100
+### Michael Lewis — 15/100
 
 **Event:** Michael Lewis: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -34,17 +34,17 @@ Sources this run: trends(39)
 
 **Event:** Martin Short: , Meg Stalter Star In Verizon's Holiday Ads 11/06/2026
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Martin Short martin short: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 4h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Steve Martin — 18/100
+### Steve Martin — 19/100
 
 **Event:** Steve Martin: , Sting, Cash Money top must-see St. Louis concerts in October
 
@@ -58,11 +58,11 @@ Sources this run: trends(39)
 
 **Status:** ARCHIVED
 
-### James Bond — 15/100
+### James Bond — 16/100
 
 **Event:** James Bond: jack lowden james bond
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -85,6 +85,20 @@ Sources this run: trends(39)
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
+
+### Secretary Loses Bid — 18/100
+
+**Event:** Secretary Loses Bid: USDA Secretary Loses Bid to Send Religious Christmas Emails (1)
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Secretary Loses Bid secretary loses bid: usda secretary loses bid to send religious christmas emails (1) story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
