@@ -1,0 +1,16 @@
+{
+  "runNo": 4439,
+  "at": "2026-12-24T19:03:43.711Z",
+  "rows": [
+    {
+      "event": "story-alex-singleton",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 7,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
