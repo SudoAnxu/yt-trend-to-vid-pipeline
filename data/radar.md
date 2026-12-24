@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4436 · Updated: 24/12/2026, 23:04:18 (Asia/Kolkata)
+Run #4437 · Updated: 24/12/2026, 23:21:42 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** John Wick: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Netflix Hit After: 'John Wick' Icon's New 100% Rated 98-Minute Action Thriller Is a Netflix Hit After Just 1 Day
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -48,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Netflix Hit With: 'John Wick' Star's New R-Rated Action Thriller is an Instant Netflix Hit With a Perfect Rotten Tomatoes Score
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -62,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Jake Harris: One Last Shot Ending Explained: Does Jake Harris Kill Elliot Carter?
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -76,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Viyaskanth Reveals Advice: ‘He Told Me To Stick To Basics’: SL’s Viyaskanth Reveals Advice From Chakravarthy During T20I Series
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -90,13 +90,13 @@ Sources this run: trends(40)
 
 **Event:** Chris Jericho: Results of Chris Jericho vs. Nick Wayne at AEW WrestleDream 2026
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-3 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+3 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Chris Jericho story is a proxy fight about something bigger — the other side of the fight
+> The Chris Jericho chris jericho: aew star chris jericho says clint eastwood 'personally' asked for him to audition for 'american sniper' story is actually a money story — the other side of the fight
 
-**Competition:** 19 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
+**Competition:** 20 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -104,7 +104,7 @@ Sources this run: trends(40)
 
 **Event:** Jericho Says Clint: Chris Jericho Says Clint Eastwood Personally Called Him To Audition For ‘American Sniper’
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -118,7 +118,7 @@ Sources this run: trends(40)
 
 **Event:** Personally Called Him: Chris Jericho Says Clint Eastwood Personally Called Him To Audition For ‘American Sniper’
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
