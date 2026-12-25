@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4476 · Updated: 25/12/2026, 19:56:58 (Asia/Kolkata)
+Run #4477 · Updated: 25/12/2026, 20:30:04 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,29 +12,15 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
-
-### Victor Wembanyama — 18/100
-
-**Event:** Victor Wembanyama: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-16 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Victor Wembanyama victor wembanyama: , spurs return to new york a revolutionized team filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
 
 ### John Stamos — 17/100
 
 **Event:** John Stamos: Says Bob Saget Offered Support at His Lowest Point Following DUI Arrest: ‘He Showed Up and He Loved Me’
 
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 4 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,11 +30,11 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### John Stamos' — 23/100
+### John Stamos' — 20/100
 
 **Event:** John Stamos': son has been channeling his late 'Full House' co-star: 'He's got Bob's humor'
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,7 +44,7 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Stephen Graham — 19/100
+### Stephen Graham — 20/100
 
 **Event:** Stephen Graham: trending now
 
@@ -71,20 +57,6 @@ Sources this run: trends(38)
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Hank Williams — 20/100
-
-**Event:** Hank Williams: Prayers pouring in for country music legend Hank Williams Jr. Here’s why
-
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Hank Williams hank williams: prayers pouring in for country music legend hank williams jr. here’s why filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** RESEARCH
 
 
 </details>
