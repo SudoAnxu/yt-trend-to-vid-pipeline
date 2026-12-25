@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4460 · Updated: 25/12/2026, 08:24:15 (Asia/Kolkata)
+Run #4461 · Updated: 25/12/2026, 08:47:34 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,17 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Jennifer Grey — 23/100
+
+**Event:** Jennifer Grey: Home Instead reunites Jennifer Grey and Charlie Sheen for holiday ad
+
+**Why now:** 1 source lane(s): news · momentum 20 (-8 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jennifer Grey jennifer grey: in 1986, jennifer grey got charlie sheen his famous 'ferris bueller' role and he showed up 2 hours late; it to story is actually a money story — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 8h · sources: news
+
+**Status:** ARCHIVED
+
 ### Zach Ertz — 20/100
 
 **Event:** Zach Ertz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 27 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Zach Ertz zach ertz: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 18 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+**Competition:** 18 videos in last 6h · TTS ≈ 8h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Jason Kelce: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,11 +58,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Gavin Newsom — 16/100
+### Gavin Newsom — 17/100
 
 **Event:** Gavin Newsom: backs measure to kill the billionaire tax and ban future wealth taxes
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,25 +72,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Marvin Harrison — 21/100
-
-**Event:** Marvin Harrison: Where is Marvin Harrison Jr. headed? Inside the mystery surrounding Cardinals' unfinished trade
-
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Marvin Harrison marvin harrison: jr.'s diving catch gets texans to eagles' 39-yard line on first drive filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
-
-**Status:** ARCHIVED
-
 ### Mike Mcdaniel — 17/100
 
 **Event:** Mike Mcdaniel: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 9 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
