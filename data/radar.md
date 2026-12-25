@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4484 · Updated: 25/12/2026, 23:00:05 (Asia/Kolkata)
+Run #4485 · Updated: 25/12/2026, 23:22:50 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(37)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,77 +12,133 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (9)
 
 <details><summary>show</summary>
 
-### Zach Ertz — 13/100
+### James Wiseman — 18/100
 
-**Event:** Zach Ertz: trending now
+**Event:** James Wiseman: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 2 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Zach Ertz zach ertz: gets no targets, denied shot at eagles record in likely home finale filings actually say — line by line — the other side of the fight
+> What the James Wiseman james wiseman: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Nick Sirianni — 15/100
+### Andre Drummond — 17/100
 
-**Event:** Nick Sirianni: explains why Makai Lemon’s role could grow with Eagles
+**Event:** Andre Drummond: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-16 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Nick Sirianni nick sirianni: no targets, no club record for zach ertz. nick sirianni takes 'full responsibility' for all-time eagle's snub. filings actually say — line by line — the other side of the fight
+> What the Andre Drummond andre drummond: knicks’ andre drummond isn’t playing; center has message for mike brown filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 6 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Tony Gonzalez — 16/100
+### Mike Brown — 19/100
 
-**Event:** Tony Gonzalez: Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale
+**Event:** Mike Brown: Knicks' Mike Brown questions FT disparity, Jalen Brunson's zero attempts in loss
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tony Gonzalez tony gonzalez: rips sirianni's eagles over ertz's 0 targets with chance to set record in home finale filings actually say — line by line — the other side of the fight
+> What the Mike Brown mike brown: knicks’ andre drummond isn’t playing; center has message for mike brown filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Dylan Harper — 19/100
+
+**Event:** Dylan Harper: NBA All-Breakout Team, starring Cooper Flagg, Dylan Harper and … Leonard Miller?
+
+**Why now:** 2 source lane(s): news, trends · momentum 16 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Dylan Harper dylan harper: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Dylan Harper's — 19/100
+
+**Event:** Dylan Harper's: high school jersey retired
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Dylan Harper's dylan harper's: high school jersey retired filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Seth Rollins — 14/100
+### Jordan Clarkson — 26/100
 
-**Event:** Seth Rollins: CM Punk Shades Seth Rollins in Comment on Charlotte Flair's Photo Ahead of WWE Survivor Series
+**Event:** Jordan Clarkson: Highlights: Jordan Clarkson (23 PTS) | Knicks vs. Bulls – October 28, 2026 | New York Knicks
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-8 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Seth Rollins seth rollins: trending now story is actually a money story — the other side of the fight
+> The Jordan Clarkson jordan clarkson: (foot) cleared to play vs. spurs story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 6.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Harry Potter — 16/100
+### Tobias Harris — 22/100
 
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
+**Event:** Tobias Harris: (calf) out Tuesday vs. Oklahoma City
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+9 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Harry Potter harry potter: who plays voldemort in new harry potter filings actually say — line by line — the other side of the fight
+> What the Tobias Harris tobias harris: has already shown potential to be missing piece for spurs filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Michael Irvin — 18/100
+
+**Event:** Michael Irvin: “Parking Lot of a Strip Club”: Veteran NFL Reporter Opens Up About Wild Michael Irvin Interview
+
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Michael Irvin michael irvin: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Joe Buck — 19/100
+
+**Event:** Joe Buck: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Joe Buck joe buck: troy aikman is leaving espn after the super bowl. what went wrong with joe buck? story is actually a money story — the other side of the fight
+
+**Competition:** 23 videos in last 6h · TTS ≈ 9.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
