@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4495 · Updated: 26/12/2026, 02:56:04 (Asia/Kolkata)
+Run #4496 · Updated: 26/12/2026, 03:24:33 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,91 +12,147 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (10)
 
 <details><summary>show</summary>
 
-### Alex Singleton — 21/100
+### Kyle Chandler — 22/100
 
-**Event:** Alex Singleton: Former CFL star Alex Singleton has been 'the best backer in football for a long time': Broncos DC Vance Joseph
+**Event:** Kyle Chandler: Lanterns’ Kyle Chandler & Aaron Pierre on the E07 Moment That Changed Everything
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Alex Singleton story is a proxy fight about something bigger — the other side of the fight
+> What the Kyle Chandler kyle chandler: revives ‘friday night lights’ quote for promo from series director (exclusive) filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Trevor Lawrence — 16/100
+### Colin Cowherd — 14/100
 
-**Event:** Trevor Lawrence: WATCH: Trevor Lawrence connects with Josh Cameron for TD vs Patriots
+**Event:** Colin Cowherd: Watch Urban Meyer explains why Ohio State is the best team in the Big Ten - The Herd with Colin Cowherd
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 13 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Trevor Lawrence story is a proxy fight about something bigger — the other side of the fight
+> What the Colin Cowherd colin cowherd: predicts jerry jones will replace brian schottenheimer with sean mcdermott filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 18 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Joe Mixon — 17/100
+### Will Replace — 19/100
 
-**Event:** Joe Mixon: Seahawks GM describes Jadarian Price’s injury prognosis--and looks at Joe Mixon
+**Event:** Will Replace: ‘My Spidey Senses Tell Me’ — Former NFL QB Predicts Hall-of-Fame Quarterback Will Replace Troy Aikman on ESPN’
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Joe Mixon story is a proxy fight about something bigger — the other side of the fight
+> What the Will Replace will replace: colin cowherd predicts jerry jones will replace brian schottenheimer with sean mcdermott filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Zach Charbonnet — 17/100
+### Jerry Jones — 15/100
 
-**Event:** Zach Charbonnet: injury update: Seahawks running back set to return to practice
+**Event:** Jerry Jones: won't give George Pickens the contract he wants, and his future may lie outside the Cowboys
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Zach Charbonnet story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 8 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Patrick Mahomes — 20/100
-
-**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
-
-**Why now:** 2 source lane(s): news, trends · momentum 22 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Patrick Mahomes patrick mahomes: raheem morris believes struggling patrick mahomes is an 'anomaly.' niners dc is prepping for 'the best' filings actually say — line by line — the other side of the fight
+> What the Jerry Jones jerry jones: chris russo predicts cowboys’ next head coach with blunt jerry jones take filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Jonah Coleman — 23/100
+### Sam Leavitt — 29/100
 
-**Event:** Jonah Coleman: trending now
+**Event:** Sam Leavitt: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+7 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 30 (-1 vs prev run) · spice 10 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jonah Coleman jonah coleman: omarion hampton vs. jonah coleman: who has the fantasy football edge in week 16? filings actually say — line by line — the other side of the fight
+> What the Sam Leavitt sam leavitt: lsu qb sam leavitt under fire after leaving future college decision entirely on money filings actually say — line by line — the number behind the headline
 
-**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Josh Allen's — 15/100
+
+**Event:** Josh Allen's: Wife, Hailee Steinfield, Announces Difficult Personal News Before Chargers-Bills
+
+**Why now:** 1 source lane(s): news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Josh Allen's josh allen's: wife hailee steinfeld gets personal in christmas message from buffalo as they celebrate a big year story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news
+
+**Status:** ARCHIVED
+
+### Josh Allen — 24/100
+
+**Event:** Josh Allen: injury
+
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+10 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Josh Allen josh allen: “you do your job!”: cam newton calls out joe brady for choosing josh allen over james cook with rb chasing nfl story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Gary Trent — 18/100
+
+**Event:** Gary Trent: Jr.'s horrific contract made even worse by Bucks G Leaugers
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Gary Trent gary trent: the biggest lesson from the bucks' gary trent jr. salary cap scandal filings actually say — line by line — the number behind the headline
+
+**Competition:** 17 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Joe Brady — 21/100
+
+**Event:** Joe Brady: Bills' Joe Brady has empathetic ear in Rams' Sean McVay, who also got his coaching start in his 30s
+
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+11 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Joe Brady story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### James Cook — 23/100
+
+**Event:** James Cook: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+15 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The James Cook story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
 
 **Status:** ARCHIVED
 
