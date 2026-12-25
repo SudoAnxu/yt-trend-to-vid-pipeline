@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4477 · Updated: 25/12/2026, 20:30:04 (Asia/Kolkata)
+Run #4478 · Updated: 25/12/2026, 21:01:07 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(38)
 
@@ -12,49 +12,35 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### John Stamos — 17/100
+### Robert Irwin — 24/100
 
-**Event:** John Stamos: Says Bob Saget Offered Support at His Lowest Point Following DUI Arrest: ‘He Showed Up and He Loved Me’
+**Event:** Robert Irwin: Australian celebrities Christmas: Kylie Minouge, Jules Neale, Robert Irwin all celebrate in style
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the John Stamos john stamos: wife filings actually say — line by line — the other side of the fight
-
-**Competition:** 10 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### John Stamos' — 20/100
-
-**Event:** John Stamos': son has been channeling his late 'Full House' co-star: 'He's got Bob's humor'
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the John Stamos' john stamos': john stamos’ wife jokes her ‘expectations for christmas have risen’ after he posts festive full house clip filings actually say — line by line — the other side of the fight
+> What the Robert Irwin robert irwin: australian celebrities christmas: kylie minouge, jules neale, robert irwin all celebrate in style filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Stephen Graham — 20/100
+### Mark Consuelos — 16/100
 
-**Event:** Stephen Graham: trending now
+**Event:** Mark Consuelos: Announces ‘Major Surgery’ in ‘Live’ Health Update
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Stephen Graham stephen graham: ‘nocturne’ bosses and stephen graham break down the season 1 finale: from jurek’s ultimate fate to jonah’s tou filings actually say — line by line — the other side of the fight
+> What the Mark Consuelos mark consuelos: kelly ripa fell in love with mark consuelos on set — but their love scenes were 'always awkward' filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 19 videos in last 6h · TTS ≈ 4h · sources: trends, news
 
 **Status:** ARCHIVED
 
