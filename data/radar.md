@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4493 · Updated: 26/12/2026, 02:15:55 (Asia/Kolkata)
+Run #4494 · Updated: 26/12/2026, 02:30:34 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,21 +12,119 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (9)
 
 <details><summary>show</summary>
 
-### Kevin Zeitler — 22/100
+### Kurt Russell — 22/100
 
-**Event:** Kevin Zeitler: trending now
+**Event:** Kurt Russell: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 24 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kevin Zeitler kevin zeitler: trending now filings actually say — line by line — the other side of the fight
+> What the Kurt Russell kurt russell: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Warren Brinson — 26/100
+
+**Event:** Warren Brinson: Packers DT Warren Brinson active for first time this season, will play vs. Bears
+
+**Why now:** 1 source lane(s): news · momentum 27 (+8 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Warren Brinson warren brinson: green bay packers rule out three; warren brinson is questionable vs. bears filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: news
+
+**Status:** BOOSTED
+
+### Kurt Russell's — 17/100
+
+**Event:** Kurt Russell's: Meet Kurt Russell's rarely-seen eldest son — who completely rejected his massive Hollywood dynasty for a quiet
+
+**Why now:** 1 source lane(s): news · momentum 8 (-9 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kurt Russell's filing that will matter in six months — the number behind the headline
+
+**Competition:** 11 videos in last 6h · TTS ≈ 10.4h · sources: news
+
+**Status:** ARCHIVED
+
+### Kate Hudson — 16/100
+
+**Event:** Kate Hudson: Goldie Hawn and Kate Hudson Could Pass for Sisters in Sparkling Looks at NBC100 Red Carpet
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Kate Hudson kate hudson: & dakota johnson bring their families together, including goldie hawn, for aspen dinner! (photos) filings actually say — line by line — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 3h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Justin Timberlake's — 19/100
+
+**Event:** Justin Timberlake's: Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments
+
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Justin Timberlake's justin timberlake's: where ‘nsync’s reunion plans stand after justin timberlake’s docuseries: ‘always holding out hope’ filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Justin Timberlake — 14/100
+
+**Event:** Justin Timberlake: , Jessica Biel Share Never-Before-Seen Photos on 14th Wedding Anniversary
+
+**Why now:** 2 source lane(s): news, trends · momentum 3 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Justin Timberlake justin timberlake: nsync reunion tour stalls as justin timberlake declines commitment filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Harvey Fantasy — 23/100
+
+**Event:** Harvey Fantasy: R.J. Harvey Fantasy Football Week 16: Stats and Projections vs. Bills
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Harvey Fantasy harvey fantasy: r.j. harvey fantasy football week 16: stats and projections vs. bills filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Kevin Zeitler — 26/100
+
+**Event:** Kevin Zeitler: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+3 vs prev run) · spice 11 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Kevin Zeitler kevin zeitler: what happened to kevin zeitler? injury update on packers rg story is actually a money story — the detail nobody has explained
+
+**Competition:** 3 videos in last 6h · TTS ≈ 8h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,83 +132,13 @@ Sources this run: trends(39)
 
 **Event:** Daniel Jones: drops 4 spots in NFL QB rankings entering Week 4
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-3 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Daniel Jones story is a proxy fight about something bigger — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Walter Payton — 19/100
-
-**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
-
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Walter Payton walter payton: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: news, trends
-
-**Status:** BOOSTED
-
-### Marcus Jones' — 16/100
-
-**Event:** Marcus Jones': marcus jones
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Marcus Jones' marcus jones': one of 32 nfl walter payton club honorees, marcus jones chairs covered by music for new england youth; in 2026 story is actually a money story — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Zach Sieler's — 25/100
-
-**Event:** Zach Sieler's: Passion for Service Takes Center Stage With Walter Payton Man of the Year Nomination
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · external momentum 28 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Zach Sieler's zach sieler's: passion for service takes center stage with walter payton man of the year nomination filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Jonah Jackson — 26/100
-
-**Event:** Jonah Jackson: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · external momentum 31 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Jonah Jackson jonah jackson: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Greg Rousseau — 21/100
-
-**Event:** Greg Rousseau: 2026 NFL midseason awards: Joe Burrow, Greg Rousseau and David Bailey among my selections
-
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Greg Rousseau greg rousseau: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 9.6h · sources: news, trends
 
 **Status:** ARCHIVED
 
