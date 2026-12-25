@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4461 · Updated: 25/12/2026, 08:47:34 (Asia/Kolkata)
+Run #4462 · Updated: 25/12/2026, 10:16:40 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,77 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Jennifer Grey — 23/100
+### Nick Sirianni — 27/100
 
-**Event:** Jennifer Grey: Home Instead reunites Jennifer Grey and Charlie Sheen for holiday ad
+**Event:** Nick Sirianni: explains why Makai Lemon’s role could grow with Eagles
 
-**Why now:** 1 source lane(s): news · momentum 20 (-8 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 24 (+7 vs prev run) · spice 18 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jennifer Grey jennifer grey: in 1986, jennifer grey got charlie sheen his famous 'ferris bueller' role and he showed up 2 hours late; it to story is actually a money story — the other side of the fight
+> What the Nick Sirianni nick sirianni: whether nick sirianni deserves to be fired from eagles is a different question than whether he will be filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 6 videos in last 6h · TTS ≈ 8h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Zach Ertz — 20/100
+### Will Anderson — 20/100
 
-**Event:** Zach Ertz: trending now
+**Event:** Will Anderson: Jr.'s strip-sack on Jones results in Indy turnover
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 21 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Zach Ertz zach ertz: trending now story is actually a money story — the other side of the fight
+> The Will Anderson story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 18 videos in last 6h · TTS ≈ 8h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Jason Kelce — 16/100
+### Tom Brady — 19/100
 
-**Event:** Jason Kelce: trending now
+**Event:** Tom Brady: ‘looked like a cancer patient’ during last NFL mistake
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+6 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jason Kelce jason kelce: defends zach ertz's run at harold carmichael's eagles receptions record filings actually say — line by line — the other side of the fight
+> What the Tom Brady tom brady: mixes work with skiing in new christmas eve photos: ‘powder and production meetings’ filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Gavin Newsom — 17/100
+### Tom Brady's — 21/100
 
-**Event:** Gavin Newsom: backs measure to kill the billionaire tax and ban future wealth taxes
+**Event:** Tom Brady's: Drake Maye Looked Like Tom Brady’s Heir. Now, He’s a Disaster.
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Gavin Newsom gavin newsom: gov. gavin newsom declares state of emergency in response to chiquita canyon landfill explosion filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Mike Mcdaniel — 17/100
-
-**Event:** Mike Mcdaniel: trending now
-
-**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mike Mcdaniel mike mcdaniel: trending now filings actually say — line by line — the other side of the fight
+> What the Tom Brady's tom brady's: tom brady’s 3 lookalike kids nearly towered over him in matching christmas pajamas filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
