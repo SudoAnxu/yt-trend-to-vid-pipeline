@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4492 · Updated: 26/12/2026, 01:52:26 (Asia/Kolkata)
+Run #4493 · Updated: 26/12/2026, 02:15:55 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,91 +12,105 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Danny Green — 19/100
+### Kevin Zeitler — 22/100
 
-**Event:** Danny Green: Julian Champagnie has officially outgrown the Danny Green comparisons
+**Event:** Kevin Zeitler: trending now
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Danny Green story is a proxy fight about something bigger — the other side of the fight
+> What the Kevin Zeitler kevin zeitler: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 3 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Josh Allen's — 18/100
+### Daniel Jones — 22/100
 
-**Event:** Josh Allen's: Wife, Hailee Steinfield, Announces Difficult Personal News Before Chargers-Bills
+**Event:** Daniel Jones: drops 4 spots in NFL QB rankings entering Week 4
 
-**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-3 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Josh Allen's story is a proxy fight about something bigger — the other side of the fight
+> The Daniel Jones story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jordan Walsh — 15/100
+### Walter Payton — 19/100
 
-**Event:** Jordan Walsh: trending now
+**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 21 (+13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jordan Walsh jordan walsh: trending now filings actually say — line by line — the other side of the fight
+> The Walter Payton walter payton: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: news, trends
+
+**Status:** BOOSTED
+
+### Marcus Jones' — 16/100
+
+**Event:** Marcus Jones': marcus jones
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Marcus Jones' marcus jones': one of 32 nfl walter payton club honorees, marcus jones chairs covered by music for new england youth; in 2026 story is actually a money story — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Sam Hauser — 18/100
+### Zach Sieler's — 25/100
 
-**Event:** Sam Hauser: trending now
+**Event:** Zach Sieler's: Passion for Service Takes Center Stage With Walter Payton Man of the Year Nomination
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Sam Hauser sam hauser: boston celtics forward sam hauser on spreading some holiday cheer for local youth filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Matthew Wright — 22/100
-
-**Event:** Matthew Wright: Bears Work Out Kickers Harrison Mevis, Matthew Wright
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · external momentum 28 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Matthew Wright matthew wright: bears work out kickers harrison mevis, matthew wright filings actually say — line by line — the other side of the fight
+> What the Zach Sieler's zach sieler's: passion for service takes center stage with walter payton man of the year nomination filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Ben Johnson — 16/100
+### Jonah Jackson — 26/100
 
-**Event:** Ben Johnson: and Nick Sirianni face off in Monday's unapologetic bowl | Mike Sielski
+**Event:** Jonah Jackson: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 7 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · external momentum 31 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Ben Johnson story is a proxy fight about something bigger — the other side of the fight
+> What the Jonah Jackson jonah jackson: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Greg Rousseau — 21/100
+
+**Event:** Greg Rousseau: 2026 NFL midseason awards: Joe Burrow, Greg Rousseau and David Bailey among my selections
+
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Greg Rousseau greg rousseau: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 9.6h · sources: news, trends
 
 **Status:** ARCHIVED
 
