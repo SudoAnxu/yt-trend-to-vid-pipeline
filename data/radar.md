@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4497 · Updated: 26/12/2026, 03:32:08 (Asia/Kolkata)
+Run #4498 · Updated: 26/12/2026, 03:59:41 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(38)
 
@@ -12,161 +12,119 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (11)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Kyle Chandler — 19/100
+### Robert Pattinson — 17/100
 
-**Event:** Kyle Chandler: Lanterns’ Kyle Chandler & Aaron Pierre on the E07 Moment That Changed Everything
+**Event:** Robert Pattinson: James Bond Surprise: Robert Pattinson Screen Tested to Play 007
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+7 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Kyle Chandler kyle chandler: revives ‘friday night lights’ quote for promo from series director (exclusive) filings actually say — line by line — the other side of the fight
+> What the Robert Pattinson robert pattinson: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Sean Mcdermott — 17/100
+### James Bond — 16/100
 
-**Event:** Sean Mcdermott: trending now
+**Event:** James Bond: jack lowden james bond
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Sean Mcdermott sean mcdermott: trending now filings actually say — line by line — the other side of the fight
+> The James Bond situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Robert Pattinson's — 15/100
+
+**Event:** Robert Pattinson's: Pierce Brosnan reacts to Robert Pattinson's casting as James Bond
+
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Robert Pattinson's situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: news
+
+**Status:** ARCHIVED
+
+### Johansson Says She — 16/100
+
+**Event:** Johansson Says She: Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’
+
+**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Johansson Says She johansson says she: scarlett johansson says she wanted to work with robert pattinson for years before joining ‘the batman part ii’ filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
+
+### Bradley Chubb — 29/100
+
+**Event:** Bradley Chubb: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Bradley Chubb bradley chubb: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Colin Cowherd — 15/100
-
-**Event:** Colin Cowherd: Watch Urban Meyer explains why Ohio State is the best team in the Big Ten - The Herd with Colin Cowherd
-
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Colin Cowherd colin cowherd: predicts jerry jones will replace brian schottenheimer with sean mcdermott filings actually say — line by line — the other side of the fight
-
-**Competition:** 18 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Will Replace — 19/100
-
-**Event:** Will Replace: ‘My Spidey Senses Tell Me’ — Former NFL QB Predicts Hall-of-Fame Quarterback Will Replace Troy Aikman on ESPN’
-
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Will Replace will replace: colin cowherd predicts jerry jones will replace brian schottenheimer with sean mcdermott filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Jerry Jones — 15/100
+### Jerry Jones — 21/100
 
 **Event:** Jerry Jones: won't give George Pickens the contract he wants, and his future may lie outside the Cowboys
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 18 (+10 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jerry Jones jerry jones: chris russo predicts cowboys’ next head coach with blunt jerry jones take filings actually say — line by line — the other side of the fight
+> What the Jerry Jones jerry jones: drops telling hint about brian schottenheimer's future as cowboys coach filings actually say — line by line — the part that was not supposed to be public
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Sam Leavitt — 26/100
+### Brian Schottenheimer's — 18/100
 
-**Event:** Sam Leavitt: trending now
+**Event:** Brian Schottenheimer's: Jerry Jones drops telling hint about Brian Schottenheimer's future as Cowboys coach
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (-5 vs prev run) · spice 10 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Sam Leavitt sam leavitt: lsu qb sam leavitt under fire after leaving future college decision entirely on money filings actually say — line by line — the number behind the headline
+> What the Brian Schottenheimer's brian schottenheimer's: jerry jones drops telling hint about brian schottenheimer's future as cowboys coach filings actually say — line by line — the part that was not supposed to be public
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
-### Josh Allen's — 15/100
+### Brian Schottenheimer — 15/100
 
-**Event:** Josh Allen's: Wife, Hailee Steinfield, Announces Difficult Personal News Before Chargers-Bills
+**Event:** Brian Schottenheimer: OK with Cowboys' players-only meeting panned by Mike Tomlin
 
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Josh Allen's josh allen's: wife hailee steinfeld gets personal in christmas message from buffalo as they celebrate a big year story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news
-
-**Status:** ARCHIVED
-
-### Josh Allen — 23/100
-
-**Event:** Josh Allen: injury
-
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Josh Allen josh allen: “you do your job!”: cam newton calls out joe brady for choosing josh allen over james cook with rb chasing nfl story is actually a money story — the other side of the fight
+> What the Brian Schottenheimer brian schottenheimer: nfc notes: brian schottenheimer, von miller, cowboys, eagles, giants filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Gary Trent — 18/100
-
-**Event:** Gary Trent: Jr.'s horrific contract made even worse by Bucks G Leaugers
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-2 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Gary Trent gary trent: the biggest lesson from the bucks' gary trent jr. salary cap scandal filings actually say — line by line — the number behind the headline
-
-**Competition:** 18 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Joe Brady — 21/100
-
-**Event:** Joe Brady: Bills' Joe Brady has empathetic ear in Rams' Sean McVay, who also got his coaching start in his 30s
-
-**Why now:** 2 source lane(s): news, trends · momentum 17 (-2 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Joe Brady story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### James Cook — 23/100
-
-**Event:** James Cook: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (-3 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The James Cook story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
