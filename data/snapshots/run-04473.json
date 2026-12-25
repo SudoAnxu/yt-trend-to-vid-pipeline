@@ -1,0 +1,23 @@
+{
+  "runNo": 4473,
+  "at": "2026-12-25T12:32:18.169Z",
+  "rows": [
+    {
+      "event": "story-greg-abbott",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 25,
+      "window": "unknown"
+    },
+    {
+      "event": "story-thomas-massie",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
