@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4465 · Updated: 25/12/2026, 13:16:50 (Asia/Kolkata)
+Run #4466 · Updated: 25/12/2026, 13:55:49 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,25 +16,25 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Chris Henchy — 23/100
+### Chris Henchy — 24/100
 
 **Event:** Chris Henchy: Exclusive | Brooke Shields’ producer husband Chris Henchy arrested for DWI in the Hamptons
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+2 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Chris Henchy chris henchy: exclusive | brooke shields’ producer husband chris henchy arrested for dwi in the hamptons filings actually say — line by line — what happens next
 
-**Competition:** 11 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 11 videos in last 6h · TTS ≈ 4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Emma Watson — 18/100
+### Emma Watson — 20/100
 
 **Event:** Emma Watson: ‘Beauty and the Beast’ Star Emma Watson Resurfaces at Armani’s Star-Packed Chateau Marmont Bash
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+7 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+7 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,11 +44,11 @@ Sources this run: trends(39)
 
 **Status:** ARCHIVED
 
-### Daniel Radcliffe — 17/100
+### Daniel Radcliffe — 20/100
 
 **Event:** Daniel Radcliffe: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+2 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+10 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -62,7 +62,7 @@ Sources this run: trends(39)
 
 **Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-4 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -90,7 +90,7 @@ Sources this run: trends(39)
 
 **Event:** Jack Black: Dwayne Johnson, Jack Black and Danny DeVito in Final ‘Jumanji’ Photos (Exclusive)
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
