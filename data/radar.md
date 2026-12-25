@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4496 · Updated: 26/12/2026, 03:24:33 (Asia/Kolkata)
+Run #4497 · Updated: 26/12/2026, 03:32:08 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(38)
 
@@ -12,15 +12,15 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (10)
+## ⚫ ARCHIVED (11)
 
 <details><summary>show</summary>
 
-### Kyle Chandler — 22/100
+### Kyle Chandler — 19/100
 
 **Event:** Kyle Chandler: Lanterns’ Kyle Chandler & Aaron Pierre on the E07 Moment That Changed Everything
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,11 +30,25 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Colin Cowherd — 14/100
+### Sean Mcdermott — 17/100
+
+**Event:** Sean Mcdermott: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Sean Mcdermott sean mcdermott: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** RESEARCH
+
+### Colin Cowherd — 15/100
 
 **Event:** Colin Cowherd: Watch Urban Meyer explains why Ohio State is the best team in the Big Ten - The Herd with Colin Cowherd
 
-**Why now:** 1 source lane(s): news · momentum 13 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -48,7 +62,7 @@ Sources this run: trends(38)
 
 **Event:** Will Replace: ‘My Spidey Senses Tell Me’ — Former NFL QB Predicts Hall-of-Fame Quarterback Will Replace Troy Aikman on ESPN’
 
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,7 +76,7 @@ Sources this run: trends(38)
 
 **Event:** Jerry Jones: won't give George Pickens the contract he wants, and his future may lie outside the Cowboys
 
-**Why now:** 2 source lane(s): news, trends · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -72,17 +86,17 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Sam Leavitt — 29/100
+### Sam Leavitt — 26/100
 
 **Event:** Sam Leavitt: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 30 (-1 vs prev run) · spice 10 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (-5 vs prev run) · spice 10 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Sam Leavitt sam leavitt: lsu qb sam leavitt under fire after leaving future college decision entirely on money filings actually say — line by line — the number behind the headline
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -90,7 +104,7 @@ Sources this run: trends(38)
 
 **Event:** Josh Allen's: Wife, Hailee Steinfield, Announces Difficult Personal News Before Chargers-Bills
 
-**Why now:** 1 source lane(s): news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -100,11 +114,11 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Josh Allen — 24/100
+### Josh Allen — 23/100
 
 **Event:** Josh Allen: injury
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+10 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -118,13 +132,13 @@ Sources this run: trends(38)
 
 **Event:** Gary Trent: Jr.'s horrific contract made even worse by Bucks G Leaugers
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-2 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Gary Trent gary trent: the biggest lesson from the bucks' gary trent jr. salary cap scandal filings actually say — line by line — the number behind the headline
 
-**Competition:** 17 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 18 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -132,13 +146,13 @@ Sources this run: trends(38)
 
 **Event:** Joe Brady: Bills' Joe Brady has empathetic ear in Rams' Sean McVay, who also got his coaching start in his 30s
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (+11 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-2 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Joe Brady story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 11 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
+**Competition:** 11 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -146,7 +160,7 @@ Sources this run: trends(38)
 
 **Event:** James Cook: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+15 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 22 (-3 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
