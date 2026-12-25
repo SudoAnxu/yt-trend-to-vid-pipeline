@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4457 · Updated: 25/12/2026, 07:03:27 (Asia/Kolkata)
+Run #4458 · Updated: 25/12/2026, 07:39:01 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,107 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Eli Stowers — 16/100
+### Joe Milton — 14/100
 
-**Event:** Eli Stowers: trending now
+**Event:** Joe Milton: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Eli Stowers eli stowers: ranking eagles rookies. is makai lemon no. 1? where eli stowers stands story is actually a money story — the other side of the fight
+> What the Joe Milton joe milton: injury filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Ryan Clark — 17/100
+### Joe Milton's — 18/100
 
-**Event:** Ryan Clark: again accuses ESPN of leaking his firing to OutKick: Here’s the real story
+**Event:** Joe Milton's: Sources: Eagles QB Joe Milton's season over due to high ankle sprain
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ryan Clark ryan clark: rips eagles’ lack of empathy following jalen hurts’ medical emergency filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jordan Mailata — 21/100
-
-**Event:** Jordan Mailata: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jordan Mailata jordan mailata: trending now story is actually a money story — the other side of the fight
+> The Joe Milton's joe milton's: sources: eagles qb joe milton's season over due to high ankle sprain story is actually a money story — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Landon Dickerson — 19/100
-
-**Event:** Landon Dickerson: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Landon Dickerson landon dickerson: eagles news: landon dickerson says jordan mailata never making a pro bowl is “absurd” story is actually a money story — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jimmy Movie — 20/100
-
-**Event:** Jimmy Movie: trending now
-
-**Why now:** 1 source lane(s): trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jimmy Movie story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: trends
-
-**Status:** ARCHIVED
-
-### Vaughn Shares Daughter's — 19/100
-
-**Event:** Vaughn Shares Daughter's: Vince Vaughn Shares Daughter's Plans for Her First Car
-
-**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Vaughn Shares Daughter's vaughn shares daughter's: vince vaughn shares daughter's plans for her first car filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Vaughn Makes Rare — 22/100
-
-**Event:** Vaughn Makes Rare: Vince Vaughn Makes Rare Comment About His 16-Year-Old Daughter Locklyn Ahead of This Major Teen Milestone
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · external momentum 28 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Vaughn Makes Rare vaughn makes rare: vince vaughn makes rare comment about his 16-year-old daughter locklyn ahead of this major teen milestone filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
+
+### Kirk Ferentz — 22/100
+
+**Event:** Kirk Ferentz: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Kirk Ferentz kirk ferentz: iowa football: kirk ferentz opens up about leadership style, building hawkeye football's culture filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Nathan Fillion's — 19/100
+
+**Event:** Nathan Fillion's: Nathan Fillion’s The Rookie Spinoff Officially Hits Major Filming Milestone Ahead Of January Release
+
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Nathan Fillion's nathan fillion's: nathan fillion’s ‘the rookie’ season 9 officially finds its tim bradford replacement filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
 
 
 </details>
