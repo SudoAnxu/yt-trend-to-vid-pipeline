@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4459 · Updated: 25/12/2026, 08:13:17 (Asia/Kolkata)
+Run #4460 · Updated: 25/12/2026, 08:24:15 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,73 +16,73 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Zach Ertz — 20/100
+
+**Event:** Zach Ertz: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 27 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Zach Ertz zach ertz: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 18 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jason Kelce — 16/100
+
+**Event:** Jason Kelce: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Jason Kelce jason kelce: defends zach ertz's run at harold carmichael's eagles receptions record filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Gavin Newsom — 16/100
+
+**Event:** Gavin Newsom: backs measure to kill the billionaire tax and ban future wealth taxes
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Gavin Newsom gavin newsom: gov. gavin newsom declares state of emergency in response to chiquita canyon landfill explosion filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Marvin Harrison — 21/100
+
+**Event:** Marvin Harrison: Where is Marvin Harrison Jr. headed? Inside the mystery surrounding Cardinals' unfinished trade
+
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Marvin Harrison marvin harrison: jr.'s diving catch gets texans to eagles' 39-yard line on first drive filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
+
+**Status:** ARCHIVED
+
 ### Mike Mcdaniel — 17/100
 
 **Event:** Mike Mcdaniel: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): trends · momentum 9 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Mike Mcdaniel mike mcdaniel: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** ARCHIVED
-
-### Jessica Lange — 16/100
-
-**Event:** Jessica Lange: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jessica Lange story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 4.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Bruce Willis — 17/100
-
-**Event:** Bruce Willis: Smiles in Rare New Photo Amid His Dementia Battle
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-9 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Bruce Willis bruce willis: rumer willis’ ex argues she can borrow money from bruce willis and demi moore for their custody battle. she cl story is actually a money story — the number behind the headline
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.8h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Kate Winslet — 14/100
-
-**Event:** Kate Winslet: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Kate Winslet kate winslet: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jake Dickert — 15/100
-
-**Event:** Jake Dickert: FSU head coach candidate Jake Dickert discussing contract extension
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jake Dickert jake dickert: michigan coaching overhaul filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
