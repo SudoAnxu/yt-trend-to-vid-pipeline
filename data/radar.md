@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4490 · Updated: 26/12/2026, 01:01:58 (Asia/Kolkata)
+Run #4491 · Updated: 26/12/2026, 01:27:45 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,105 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Ben Stiller — 19/100
+### Ryan Clark — 23/100
 
-**Event:** Ben Stiller: Spielberg's forgotten war film launched Christian Bale AND Ben Stiller, and it secretly birthed Tropic Thunder
+**Event:** Ryan Clark: again accuses ESPN of leaking his firing to OutKick: Here’s the real story
 
-**Why now:** 2 source lane(s): news, trends · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+6 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ben Stiller ben stiller: trending now filings actually say — line by line — the other side of the fight
+> The Ryan Clark situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 7 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Ben Stiller's — 19/100
+### Jerry Jones — 14/100
 
-**Event:** Ben Stiller's: Ben Stiller’s ‘Meet the Parents’ Sequel Officially Sets Digital Release Date
+**Event:** Jerry Jones: won't give George Pickens the contract he wants, and his future may lie outside the Cowboys
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Ben Stiller's ben stiller's: ben stiller’s ‘meet the parents’ sequel officially sets digital release date filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Matthew Golden — 16/100
-
-**Event:** Matthew Golden: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 5 (-16 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Matthew Golden matthew golden: trending now filings actually say — line by line — the other side of the fight
+> What the Jerry Jones jerry jones: dallas cowboys news: ceedee lamb, jerry jones sound off filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### James Cook — 14/100
+### Rob Gronkowski — 19/100
 
-**Event:** James Cook: trending now
+**Event:** Rob Gronkowski: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The James Cook story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Victor Wembanyama — 27/100
-
-**Event:** Victor Wembanyama: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 18 (+0 vs prev run) · spice 25 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Victor Wembanyama story is a proxy fight about something bigger — the other side of the fight
+> The Rob Gronkowski story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Victor Wembanyama's — 22/100
-
-**Event:** Victor Wembanyama's: Mavs' Rebounding Struggles Before Facing Victor Wembanyama's Spurs
-
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Victor Wembanyama's victor wembanyama's: secret to victor wembanyama’s durability revealed after injury scare filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** KEPT
-
-### Josh Jacobs — 17/100
-
-**Event:** Josh Jacobs: news
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Josh Jacobs josh jacobs: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 14 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
