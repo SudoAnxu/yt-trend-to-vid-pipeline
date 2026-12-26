@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4511 · Updated: 26/12/2026, 11:50:46 (Asia/Kolkata)
+Run #4512 · Updated: 26/12/2026, 12:32:32 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed · youtube: Error: HTTP 429
 
 Sources this run: trends(38)
 
@@ -12,15 +12,29 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (9)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
+
+### Stephen Curry — 20/100
+
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
+
+**Why now:** 2 source lane(s): news, trends · momentum 29 (+16 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Stephen Curry stephen curry: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** ARCHIVED
 
 ### Seth Meyers — 24/100
 
 **Event:** Seth Meyers: Welcomes Tina Fey and Amy Poehler, Changing 13-Year Thanksgiving Tradition
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,25 +44,11 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Aaron Gordon — 14/100
-
-**Event:** Aaron Gordon: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Aaron Gordon aaron gordon: in nuggets’ first game against aaron gordon, ex-clippers steal the show story is actually a money story — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Martin Short — 19/100
+### Martin Short — 20/100
 
 **Event:** Martin Short: , Meg Stalter Star In Verizon's Holiday Ads 11/06/2026
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,49 +58,7 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Charles Bassey — 21/100
-
-**Event:** Charles Bassey: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 20 (+11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Charles Bassey story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Steve Kerr — 17/100
-
-**Event:** Steve Kerr: Says Warriors Have Fastest Player He’s Ever Coached
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Steve Kerr story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 15 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Stephen Curry — 17/100
-
-**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
-
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Stephen Curry stephen curry: plays through elbow injury as warriors lose to clippers filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Justin Gaethje — 23/100
+### Justin Gaethje — 21/100
 
 **Event:** Justin Gaethje: ilia topuria ufc
 
@@ -114,11 +72,11 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Joe Rogan — 20/100
+### Joe Rogan — 18/100
 
 **Event:** Joe Rogan: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-9 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -132,13 +90,27 @@ Sources this run: trends(38)
 
 **Event:** Stephen Amell: ‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Stephen Amell stephen amell: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** RESEARCH
+
+### Stephen Amell's — 23/100
+
+**Event:** Stephen Amell's: Brooks Nader teases rivalry between her character and Stephen Amell’s on Baywatch : ‘Praying on his downfall’
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Stephen Amell's stephen amell's: brooks nader teases rivalry between her character and stephen amell’s on baywatch : ‘praying on his downfall’ filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
