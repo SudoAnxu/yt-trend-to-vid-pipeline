@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4512 · Updated: 26/12/2026, 12:32:32 (Asia/Kolkata)
+Run #4513 · Updated: 26/12/2026, 12:57:32 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed · youtube: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429 · youtube: Error: HTTP 429
 
 Sources this run: trends(38)
 
@@ -12,29 +12,15 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (9)
 
 <details><summary>show</summary>
 
-### Stephen Curry — 20/100
-
-**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
-
-**Why now:** 2 source lane(s): news, trends · momentum 29 (+16 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Stephen Curry stephen curry: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Seth Meyers — 24/100
+### Seth Meyers — 25/100
 
 **Event:** Seth Meyers: Welcomes Tina Fey and Amy Poehler, Changing 13-Year Thanksgiving Tradition
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -43,6 +29,20 @@ Sources this run: trends(38)
 **Competition:** 12 videos in last 6h · TTS ≈ 7.3h · sources: news, trends
 
 **Status:** ARCHIVED
+
+### Meyers Says His — 21/100
+
+**Event:** Meyers Says His: Seth Meyers Says His Slammed Fingernail Has Become a 'Tattoo'
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Meyers Says His meyers says his: seth meyers says his slammed fingernail has become a 'tattoo' story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
 
 ### Martin Short — 20/100
 
@@ -55,6 +55,20 @@ Sources this run: trends(38)
 > What the Martin Short martin short: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 9 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Stephen Curry — 15/100
+
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-21 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Stephen Curry stephen curry: plays through elbow injury as warriors lose to clippers filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -72,11 +86,11 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Joe Rogan — 18/100
+### Joe Rogan — 19/100
 
 **Event:** Joe Rogan: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -90,7 +104,7 @@ Sources this run: trends(38)
 
 **Event:** Stephen Amell: ‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -98,19 +112,33 @@ Sources this run: trends(38)
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** KEPT
 
 ### Stephen Amell's — 23/100
 
 **Event:** Stephen Amell's: Brooks Nader teases rivalry between her character and Stephen Amell’s on Baywatch : ‘Praying on his downfall’
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
 > What the Stephen Amell's stephen amell's: brooks nader teases rivalry between her character and stephen amell’s on baywatch : ‘praying on his downfall’ filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Masked Singer — 25/100
+
+**Event:** Masked Singer: ITV The Masked Singer star's real identity 'unveiled' after major clue
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 7 · risk 64 · external momentum 28 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Masked Singer story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
