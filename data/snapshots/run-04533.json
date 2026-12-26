@@ -1,0 +1,30 @@
+{
+  "runNo": 4533,
+  "at": "2026-12-26T16:55:58.078Z",
+  "rows": [
+    {
+      "event": "story-jon-gruden",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 6,
+      "window": "closed"
+    },
+    {
+      "event": "story-tom-pelphrey",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-researcher-says-anthropic-s",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 17,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
