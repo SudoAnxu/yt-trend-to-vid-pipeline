@@ -1,0 +1,37 @@
+{
+  "runNo": 4523,
+  "at": "2026-12-26T13:36:11.597Z",
+  "rows": [
+    {
+      "event": "story-paul-finebaum",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-bring",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 15,
+      "window": "closed"
+    },
+    {
+      "event": "story-olivia-ponton",
+      "alert": "ARCHIVE",
+      "opportunity": 34,
+      "momentum": 27,
+      "window": "closed"
+    },
+    {
+      "event": "story-joe-burrow-s",
+      "alert": "ARCHIVE",
+      "opportunity": 30,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}

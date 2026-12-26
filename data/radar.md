@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4522 · Updated: 26/12/2026, 18:11:57 (Asia/Kolkata)
+Run #4523 · Updated: 26/12/2026, 19:06:12 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,51 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### John Wayne — 16/100
+### Paul Finebaum — 18/100
 
-**Event:** John Wayne: turned down movie
+**Event:** Paul Finebaum: deion sanders colorado
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-12 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> The John Wayne story is a proxy fight about something bigger — the other side of the fight
+> What the Paul Finebaum paul finebaum: alabama legend hurls accusations at paul finebaum following curt cignetti controversy filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### James Madison — 23/100
+### Will Bring — 22/100
 
-**Event:** James Madison: How to watch James Madison vs Old Dominion: Live stream NCAA College Football, TV channel
+**Event:** Will Bring: Earthquake Simulator Will Bring Magnitude 7.0 Shaking To LA
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+19 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the James Madison james madison: vs pittsburgh prediction, picks & odds | 26 dec 2026 filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Amazon Scores Big — 19/100
-
-**Event:** Amazon Scores Big: in 2026 With Guy Ritchie's 8-Episode Reboot of a 139-Year-Old Franchise
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Amazon Scores Big amazon scores big: in 2026 with guy ritchie's 8-episode reboot of a 139-year-old franchise filings actually say — line by line — the other side of the fight
+> What the Will Bring will bring: maps show 3 states where covid perijove will bring misery for christmas filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### Olivia Ponton — 34/100
+
+**Event:** Olivia Ponton: Joe Burrow's model girlfriend Olivia Ponton causes a stir with vacation photos
+
+**Why now:** 2 source lane(s): news, trends · momentum 27 (-1 vs prev run) · spice 22 · risk 64 · forecast window elapsed (TTS 17.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Olivia Ponton filing that will matter in six months — the detail nobody has explained
+
+**Competition:** 0 videos in last 6h · TTS ≈ 17.6h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Joe Burrow's — 30/100
+
+**Event:** Joe Burrow's: “I’ve Barely Been Sleeping”: Bengals QB Joe Burrow’s Girlfriend Olivia Ponton Opens Up on Physical Toll Amid H
+
+**Why now:** 1 source lane(s): news · momentum 25 (+15 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Joe Burrow's filing that will matter in six months — the detail nobody has explained
+
+**Competition:** 20 videos in last 6h · TTS ≈ 10.4h · sources: news
+
+**Status:** ARCHIVED
 
 
 </details>
