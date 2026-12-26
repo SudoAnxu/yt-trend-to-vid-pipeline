@@ -1,0 +1,51 @@
+{
+  "runNo": 4546,
+  "at": "2026-12-26T21:24:20.161Z",
+  "rows": [
+    {
+      "event": "story-will-end",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-kirk-cousins",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 7,
+      "window": "closed"
+    },
+    {
+      "event": "story-john-ritter",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-ethan-hawke",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 12,
+      "window": "closed"
+    },
+    {
+      "event": "story-seth-mcgowan",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 9,
+      "window": "closed"
+    },
+    {
+      "event": "story-tyler-warren",
+      "alert": "ARCHIVE",
+      "opportunity": 28,
+      "momentum": 30,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4545 · Updated: 27/12/2026, 02:31:18 (Asia/Kolkata)
+Run #4546 · Updated: 27/12/2026, 02:54:21 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,29 +12,15 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
-
-### Jonathan Taylor — 25/100
-
-**Event:** Jonathan Taylor: Actor Jonathan Taylor Thomas arrested in Malibu traffic stop
-
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 11 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jonathan Taylor story is a proxy fight about something bigger — the number behind the headline
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
 
 ### Will End — 19/100
 
 **Event:** Will End: You Don’t Know How ‘The Legend of Vox Machina’ Will End
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,11 +30,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Kirk Cousins — 14/100
+### Kirk Cousins — 15/100
 
 **Event:** Kirk Cousins: Fantasy football free agent pickups: Kirk Cousins, Keon Coleman lead top options
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -58,33 +44,61 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Jordan Shipp — 24/100
+### John Ritter — 19/100
 
-**Event:** Jordan Shipp: UNC star Jordan Shipp vows Bill Belichick won't outrun post-win mayonnaise bath
+**Event:** John Ritter: Delta Burke asked for Gerald McRaney over John Ritter on ‘Designing Women’ — and ended up marrying him
 
-**Why now:** 2 source lane(s): news, trends · momentum 29 (+11 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jordan Shipp jordan shipp: video: two generations, one unc legacy - interview with hakeem nicks and jordan shipp filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
-
-**Status:** BOOSTED
-
-### David Braun — 17/100
-
-**Event:** David Braun: trending now
-
-**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · external momentum 11 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the David Braun david braun: trending now filings actually say — line by line — the other side of the fight
+> What the John Ritter john ritter: delta burke says she asked for gerald mcraney to be cast in designing women instead of john ritter: ‘been toge filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Ethan Hawke — 22/100
+
+**Event:** Ethan Hawke: Explains Why It’s Important to ‘Have a Backbone’ If ‘You’re Going to Be in the Public Sphere’ (Exclusive)
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (-13 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ethan Hawke story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 14 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Seth Mcgowan — 18/100
+
+**Event:** Seth Mcgowan: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Seth Mcgowan seth mcgowan: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### Tyler Warren — 28/100
+
+**Event:** Tyler Warren: Will Colts TE Tyler Warren play vs. Titans in Week 6?
+
+**Why now:** 2 source lane(s): trends, news · momentum 30 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tyler Warren tyler warren: 3 best colts prop bets vs. bengals: tyler warren is anthony richardson’s guy filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
