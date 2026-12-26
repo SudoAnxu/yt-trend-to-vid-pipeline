@@ -1,0 +1,44 @@
+{
+  "runNo": 4514,
+  "at": "2026-12-26T08:00:35.361Z",
+  "rows": [
+    {
+      "event": "story-noah-jupe-s",
+      "alert": "ARCHIVE",
+      "opportunity": 35,
+      "momentum": 33,
+      "window": "unknown"
+    },
+    {
+      "event": "story-nathan-fillion-s",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 15,
+      "window": "closed"
+    },
+    {
+      "event": "story-seth-meyers",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-meyers-says-his",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 18,
+      "window": "unknown"
+    },
+    {
+      "event": "story-martin-short",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 11,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
