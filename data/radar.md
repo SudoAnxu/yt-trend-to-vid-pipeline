@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4507 · Updated: 26/12/2026, 08:01:57 (Asia/Kolkata)
+Run #4508 · Updated: 26/12/2026, 08:16:08 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed · youtube: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,91 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Joe Mixon — 25/100
+### Andrew Tate — 19/100
+
+**Event:** Andrew Tate: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-2 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Andrew Tate andrew tate: , tristan tate’s lawyer reveals shocking details of 155 days in 5-by-7 cell (exclusive) story is actually a money story — the part that was not supposed to be public
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Scott Caan — 18/100
+
+**Event:** Scott Caan: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Scott Caan scott caan: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Joe Brady — 17/100
+
+**Event:** Joe Brady: Bills' Joe Brady has empathetic ear in Rams' Sean McVay, who also got his coaching start in his 30s
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Joe Brady joe brady: instant reaction to bills christmas win over the denver broncos filings actually say — line by line — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Chris Shula — 17/100
+
+**Event:** Chris Shula: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Chris Shula chris shula: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Joe Mixon — 24/100
 
 **Event:** Joe Mixon: Seahawks GM describes Jadarian Price’s injury prognosis--and looks at Joe Mixon
 
-**Why now:** 2 source lane(s): news, trends · momentum 23 (+15 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 21 (-2 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Joe Mixon joe mixon: “feels like an absolute set up,” “this gotta be a joke”: fans disappointed as seahawks reportedly turn to joe  story is actually a money story — the other side of the fight
+> What the Joe Mixon joe mixon: seahawks elevate rb joe mixon off practice squad to play vs. rams filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Jason Statham — 21/100
-
-**Event:** Jason Statham: scott eastwood action movie
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+6 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Jason Statham story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Rudy Gobert — 27/100
-
-**Event:** Rudy Gobert: corrals 15 rebounds vs. Miami
-
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Rudy Gobert story is a proxy fight about something bigger — the number behind the headline
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Anthony Davis — 18/100
-
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Anthony Davis anthony davis: is an upgrade over rudy gobert, but timberwolves are right to avoid a trade filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Aaron Donald — 17/100
-
-**Event:** Aaron Donald: Giants vs. Rams score, live updates: Puka Nacua out, while Aaron Donald makes his return on Monday Night Footb
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Aaron Donald aaron donald: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Josh Allen — 16/100
-
-**Event:** Josh Allen: injury
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Josh Allen josh allen: instant reaction to bills christmas win over the denver broncos filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
