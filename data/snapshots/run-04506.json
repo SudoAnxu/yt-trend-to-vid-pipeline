@@ -1,0 +1,45 @@
+{
+  "runNo": 4506,
+  "at": "2026-12-26T02:00:58.786Z",
+  "rows": [
+    {
+      "event": "story-rudy-gobert",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 20,
+      "window": "closed"
+    },
+    {
+      "event": "story-anthony-davis",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-mark-daigneault",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-harry-potter",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 8,
+      "window": "closed"
+    },
+    {
+      "event": "story-sean-mcvay",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 10,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed",
+    "youtube: Error: HTTP 429"
+  ]
+}

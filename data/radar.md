@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4505 · Updated: 26/12/2026, 06:59:27 (Asia/Kolkata)
+Run #4506 · Updated: 26/12/2026, 07:30:59 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed · youtube: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,91 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Matthew Stafford — 22/100
+### Rudy Gobert — 26/100
 
-**Event:** Matthew Stafford: makes cameo in Taylor Swift's 'Patient Zero' music video
+**Event:** Rudy Gobert: corrals 15 rebounds vs. Miami
 
-**Why now:** 2 source lane(s): news, trends · momentum 28 (+18 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-8 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Matthew Stafford story is a proxy fight about something bigger — the other side of the fight
+> The Rudy Gobert story is a proxy fight about something bigger — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Matthew Stafford's — 18/100
+### Anthony Davis — 18/100
 
-**Event:** Matthew Stafford's: "I Have No Idea": Matthew Stafford's Wife Kelly Gets Annoyed After Struggling to Answer a Fourth-Grade Questio
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
 
-**Why now:** 1 source lane(s): news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Matthew Stafford's matthew stafford's: wife kelly shares holiday family message that has fans flooding her with love filings actually say — line by line — the other side of the fight
+> What the Anthony Davis anthony davis: is an upgrade over rudy gobert, but timberwolves are right to avoid a trade filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jordan Love — 15/100
+### Mark Daigneault — 16/100
 
-**Event:** Jordan Love: Pete Dougherty Packers mailbag | Readers weigh in on offensive line, Jordan Love
+**Event:** Mark Daigneault: How Mark Daigneault doubled down on his concern level for Thunder
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jordan Love story is a proxy fight about something bigger — the other side of the fight
+> The Mark Daigneault mark daigneault: okc 108, nop 98: thunder coach mark daigneault postgame media availability story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: news
 
 **Status:** ARCHIVED
 
-### Zach Charbonnet — 16/100
+### Harry Potter — 15/100
 
-**Event:** Zach Charbonnet: injury update: Seahawks running back set to return to practice
+**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-2 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Zach Charbonnet zach charbonnet: seahawks' zach charbonnet won't play against rams, but joe mixon could story is actually a money story — the other side of the fight
+> The Harry Potter harry potter: hbo's harry potter star daniel rigby begged to fall down the stairs as vernon story is actually a money story — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 9.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Joe Mixon — 17/100
+### Sean Mcvay — 17/100
 
-**Event:** Joe Mixon: Seahawks GM describes Jadarian Price’s injury prognosis--and looks at Joe Mixon
+**Event:** Sean Mcvay: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Joe Mixon joe mixon: seahawks' zach charbonnet won't play against rams, but joe mixon could story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Anthony Edwards' — 25/100
-
-**Event:** Anthony Edwards': One of Anthony Edwards’ most trusted voices
-
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-2 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Anthony Edwards' story is a proxy fight about something bigger — the detail nobody has explained
+> What the Sean Mcvay sean mcvay: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** ARCHIVED
 
