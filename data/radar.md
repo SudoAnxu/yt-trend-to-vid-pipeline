@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4526 · Updated: 26/12/2026, 20:14:05 (Asia/Kolkata)
+Run #4527 · Updated: 26/12/2026, 20:38:47 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
