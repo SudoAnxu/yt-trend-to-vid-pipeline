@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4540 · Updated: 27/12/2026, 00:45:56 (Asia/Kolkata)
+Run #4541 · Updated: 27/12/2026, 01:04:30 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,21 +12,49 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Walter Payton — 19/100
+### David Bailey — 23/100
 
-**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
+**Event:** David Bailey: 2026 NFL midseason awards: Joe Burrow, Greg Rousseau and David Bailey among my selections
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 22 (-6 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Walter Payton story is a proxy fight about something bigger — the other side of the fight
+> The David Bailey david bailey: jets coach aaron glenn hopeful rookie edge david bailey will be ready to play sunday vs. patriots story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.9h · sources: news, trends
+**Competition:** 8 videos in last 6h · TTS ≈ 9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Aaron Glenn — 17/100
+
+**Event:** Aaron Glenn: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Aaron Glenn aaron glenn: jets coach aaron glenn hopeful rookie edge david bailey will be ready to play sunday vs. patriots story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Walter Payton — 15/100
+
+**Event:** Walter Payton: NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Walter Payton walter payton: man of the year filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** KEPT
 
@@ -34,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Walter Payton's: This Christmas Story From Walter Payton's Son Is A Beautiful Reminder Of Why They Named The NFL Man Of The Yea
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 7 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -58,11 +86,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Justin Timberlake — 21/100
+### Justin Timberlake — 20/100
 
 **Event:** Justin Timberlake: , Jessica Biel Share Never-Before-Seen Photos on 14th Wedding Anniversary
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -71,20 +99,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
 
 **Status:** ARCHIVED
-
-### Alexis Mac — 15/100
-
-**Event:** Alexis Mac: allister
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Alexis Mac alexis mac: allister filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** RESEARCH
 
 
 </details>
