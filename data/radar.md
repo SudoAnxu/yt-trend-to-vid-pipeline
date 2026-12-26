@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4524 · Updated: 26/12/2026, 19:24:39 (Asia/Kolkata)
+Run #4525 · Updated: 26/12/2026, 19:53:14 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,9 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
+
+### Michael Olise — 17/100
+
+**Event:** Michael Olise: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-6 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Michael Olise story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jim Cramer — 16/100
+
+**Event:** Jim Cramer: Calls Elon Musk Acquiring Lower Frequency Spectrum 'HUGE' for SpaceX; Chamath Palihapitiya Says It's A 'Very B
+
+**Why now:** 2 source lane(s): news, trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Jim Cramer jim cramer: urges investors to ditch short-term gains: protect your retirement future with these 3 core assets story is actually a money story — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 9.6h · sources: news, trends
+
+**Status:** ARCHIVED
 
 ### Paul Finebaum — 19/100
 
@@ -30,19 +58,19 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Will Bring — 19/100
+### Meyer Accuses Paul — 24/100
 
-**Event:** Will Bring: Earthquake Simulator Will Bring Magnitude 7.0 Shaking To LA
+**Event:** Meyer Accuses Paul: Urban Meyer Accuses Paul Finebaum of Making Personal Attacks for Viewership Over Curt Cignetti Disrespect: “Cr
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 13 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Will Bring will bring: maps show 3 states where covid perijove will bring misery for christmas filings actually say — line by line — the other side of the fight
+> What the Meyer Accuses Paul meyer accuses paul: urban meyer accuses paul finebaum of making personal attacks for viewership over curt cignetti disrespect: “cr filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
