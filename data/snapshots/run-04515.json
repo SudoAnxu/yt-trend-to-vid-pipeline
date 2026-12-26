@@ -1,0 +1,37 @@
+{
+  "runNo": 4515,
+  "at": "2026-12-26T08:56:41.759Z",
+  "rows": [
+    {
+      "event": "story-danny-ramirez",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-noah-jupe-s",
+      "alert": "ARCHIVE",
+      "opportunity": 29,
+      "momentum": 28,
+      "window": "unknown"
+    },
+    {
+      "event": "story-nathan-fillion-s",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-harry-ford",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
