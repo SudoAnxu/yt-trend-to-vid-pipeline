@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4509 · Updated: 26/12/2026, 08:45:08 (Asia/Kolkata)
+Run #4510 · Updated: 26/12/2026, 10:14:02 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed · youtube: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,73 +16,73 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Adam Driver — 27/100
+### Nick Cannon's — 18/100
 
-**Event:** Adam Driver: Says “the Ship Has Sailed” on Playing Kylo Ren: “No More ‘Star Wars'”
-
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+17 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Adam Driver adam driver: reveals why he joined marvels x-men filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 11 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Andrew Tate — 16/100
-
-**Event:** Andrew Tate: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Andrew Tate andrew tate: , tristan tate’s lawyer reveals shocking details of 155 days in 5-by-7 cell (exclusive) story is actually a money story — the part that was not supposed to be public
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Andrew Tate's — 19/100
-
-**Event:** Andrew Tate's: How Andrew Tate’s Empire of Abuse Finally Crumbled
+**Event:** Nick Cannon's: Nick Cannon’s New Netflix Show Goes Inside His Life Raising 12 Kids With 6 Women
 
 **Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Andrew Tate's andrew tate's: how andrew tate’s empire of abuse finally crumbled filings actually say — line by line — the other side of the fight
+> The Nick Cannon's nick cannon's: nick cannon’s new netflix show goes inside his life raising 12 kids with 6 women story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
 
-### Scott Caan — 18/100
+### Nick Cannon — 18/100
 
-**Event:** Scott Caan: trending now
+**Event:** Nick Cannon: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 14 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Scott Caan scott caan: trending now story is actually a money story — the other side of the fight
+> The Nick Cannon nick cannon: why is nick cannon famous? from all that and drumline to wild ‘n out and the masked singer explained story is actually a money story — the detail nobody has explained
 
-**Competition:** 1 videos in last 6h · TTS ≈ 9.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jason Myers — 28/100
+### Hannah Hidalgo — 13/100
 
-**Event:** Jason Myers: Seattle Seahawks kicker Jason Myers is good on third FG of game vs. San Francisco 49ers
+**Event:** Hannah Hidalgo: Notre Dame's Leah Macy emerging as ideal co-star for Hannah Hidalgo ahead of Sweet 16 rematch with Vanderbilt
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (-8 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jason Myers jason myers: tops 1,000 seahawks points with 57-yarder vs. rams filings actually say — line by line — the other side of the fight
+> What the Hannah Hidalgo hannah hidalgo: licensable picture: notre dame guard hannah hidalgo (3) celebrates after a play made by guard cassandre prospe filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Steve Kerr — 17/100
+
+**Event:** Steve Kerr: Says Warriors Have Fastest Player He’s Ever Coached
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Steve Kerr steve kerr: warriors' brandin podziemski is ‘obsessed with being great,' steve kerr states filings actually say — line by line — the other side of the fight
+
+**Competition:** 15 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Kyle Shanahan — 18/100
+
+**Event:** Kyle Shanahan: That one time Kyle Shanahan forgot about Jaxon Smith-Njigba
+
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Kyle Shanahan kyle shanahan: sean mcvay's rams credit points to a clear kyle shanahan double standard filings actually say — line by line — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
