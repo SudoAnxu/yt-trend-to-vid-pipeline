@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4529 · Updated: 26/12/2026, 21:18:30 (Asia/Kolkata)
+Run #4530 · Updated: 26/12/2026, 21:34:33 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (10)
+## ⚫ ARCHIVED (11)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Zach Ertz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Nick Sirianni: explains why Makai Lemon’s role could grow with Eagles
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,11 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Tony Gonzalez — 15/100
+### Tony Gonzalez — 16/100
 
 **Event:** Tony Gonzalez: Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale
 
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,15 +58,15 @@ Sources this run: trends(40)
 
 **Status:** KEPT
 
-### James Maddison — 22/100
+### James Maddison — 14/100
 
 **Event:** James Maddison: The James Maddison error Roberto De Zerbi simply can't afford to make in Tottenham vs Coventry
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the James Maddison james maddison: tottenham expert reveals chances of james maddison getting new contract filings actually say — line by line — the number behind the headline
+> What the James Maddison james maddison: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
@@ -76,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** David Corenswet: ‘Mr. Irrelevant’ Co-Stars David Corenswet & Isabel May Kick Off Press Tour Early with MTV VMAs 2026 Appearance
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+2 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -90,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** John Tuggle: Mr. Irrelevant: The John Tuggle Story - Trailer 2
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 15 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -104,7 +104,7 @@ Sources this run: trends(40)
 
 **Event:** John Tuggle's: 'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -114,11 +114,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Ted Danson — 23/100
+### Ted Danson — 22/100
 
 **Event:** Ted Danson: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+3 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 24 (-4 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -132,7 +132,7 @@ Sources this run: trends(40)
 
 **Event:** Ted Danson's: Elizabeth Banks and Ted Danson’s Apple TV Series Officially Premieres Next Month
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -142,11 +142,25 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
+### Danson Joins Elizabeth — 23/100
+
+**Event:** Danson Joins Elizabeth: Ted Danson Joins Elizabeth Banks in Apple TV Comedy She's Fine
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 6 · risk 64 · external momentum 28 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Danson Joins Elizabeth danson joins elizabeth: ted danson joins elizabeth banks in apple tv comedy she's fine story is actually a money story — the number behind the headline
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
+
 ### Russell Martin — 23/100
 
 **Event:** Russell Martin: Leicester boss Russell Martin expects full squad back for Boxing Day Wimbledon clash
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
