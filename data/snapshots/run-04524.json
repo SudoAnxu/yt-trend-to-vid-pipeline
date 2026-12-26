@@ -1,0 +1,23 @@
+{
+  "runNo": 4524,
+  "at": "2026-12-26T13:54:39.482Z",
+  "rows": [
+    {
+      "event": "story-paul-finebaum",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-bring",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 15,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
