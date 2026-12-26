@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4550 · Updated: 27/12/2026, 04:57:34 (Asia/Kolkata)
+Run #4551 · Updated: 27/12/2026, 05:20:30 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,15 +12,29 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
+
+### Dexter Lawrence — 24/100
+
+**Event:** Dexter Lawrence: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Dexter Lawrence dexter lawrence: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### Matthew Schaefer — 19/100
 
 **Event:** Matthew Schaefer: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (+6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -29,34 +43,6 @@ Sources this run: trends(38)
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Aaron Nesmith — 20/100
-
-**Event:** Aaron Nesmith: Pacers get good news on Aaron Nesmith, bad news on Andrew Nembhard ahead of 76ers game
-
-**Why now:** 2 source lane(s): news, trends · momentum 10 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Aaron Nesmith aaron nesmith: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Don Coleman — 30/100
-
-**Event:** Don Coleman: , pioneering advertising executive and GlobalHue founder, dies at 74
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 7 · risk 64 · external momentum 31 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Don Coleman don coleman: , pioneering advertising executive and globalhue founder, dies at 74 filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** RESEARCH
 
 
 </details>

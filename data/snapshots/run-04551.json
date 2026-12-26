@@ -1,0 +1,23 @@
+{
+  "runNo": 4551,
+  "at": "2026-12-26T23:50:29.768Z",
+  "rows": [
+    {
+      "event": "story-dexter-lawrence",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 25,
+      "window": "closed"
+    },
+    {
+      "event": "story-matthew-schaefer",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 16,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
