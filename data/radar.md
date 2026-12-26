@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4510 · Updated: 26/12/2026, 10:14:02 (Asia/Kolkata)
+Run #4511 · Updated: 26/12/2026, 11:50:46 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (9)
 
 <details><summary>show</summary>
 
-### Nick Cannon's — 18/100
+### Seth Meyers — 24/100
 
-**Event:** Nick Cannon's: Nick Cannon’s New Netflix Show Goes Inside His Life Raising 12 Kids With 6 Women
+**Event:** Seth Meyers: Welcomes Tina Fey and Amy Poehler, Changing 13-Year Thanksgiving Tradition
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Nick Cannon's nick cannon's: nick cannon’s new netflix show goes inside his life raising 12 kids with 6 women story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Nick Cannon — 18/100
-
-**Event:** Nick Cannon: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 14 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 19 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Nick Cannon nick cannon: why is nick cannon famous? from all that and drumline to wild ‘n out and the masked singer explained story is actually a money story — the detail nobody has explained
+> The Seth Meyers seth meyers: says his slammed fingernail has become a 'tattoo' story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 7.3h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Hannah Hidalgo — 13/100
+### Aaron Gordon — 14/100
 
-**Event:** Hannah Hidalgo: Notre Dame's Leah Macy emerging as ideal co-star for Hannah Hidalgo ahead of Sweet 16 rematch with Vanderbilt
+**Event:** Aaron Gordon: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Hannah Hidalgo hannah hidalgo: licensable picture: notre dame guard hannah hidalgo (3) celebrates after a play made by guard cassandre prospe filings actually say — line by line — the other side of the fight
+> The Aaron Gordon aaron gordon: in nuggets’ first game against aaron gordon, ex-clippers steal the show story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 11 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Martin Short — 19/100
+
+**Event:** Martin Short: , Meg Stalter Star In Verizon's Holiday Ads 11/06/2026
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Martin Short martin short: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Charles Bassey — 21/100
+
+**Event:** Charles Bassey: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Charles Bassey story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -62,29 +76,71 @@ Sources this run: trends(40)
 
 **Event:** Steve Kerr: Says Warriors Have Fastest Player He’s Ever Coached
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Steve Kerr steve kerr: warriors' brandin podziemski is ‘obsessed with being great,' steve kerr states filings actually say — line by line — the other side of the fight
+> The Steve Kerr story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 15 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 15 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Kyle Shanahan — 18/100
+### Stephen Curry — 17/100
 
-**Event:** Kyle Shanahan: That one time Kyle Shanahan forgot about Jaxon Smith-Njigba
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Kyle Shanahan kyle shanahan: sean mcvay's rams credit points to a clear kyle shanahan double standard filings actually say — line by line — the other side of the fight
+> What the Stephen Curry stephen curry: plays through elbow injury as warriors lose to clippers filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
+
+### Justin Gaethje — 23/100
+
+**Event:** Justin Gaethje: ilia topuria ufc
+
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 5.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Justin Gaethje story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Joe Rogan — 20/100
+
+**Event:** Joe Rogan: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-9 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Joe Rogan story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Stephen Amell — 17/100
+
+**Event:** Stephen Amell: ‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie
+
+**Why now:** 2 source lane(s): news, trends · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Stephen Amell stephen amell: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** RESEARCH
 
 
 </details>
