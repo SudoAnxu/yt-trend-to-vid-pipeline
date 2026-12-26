@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4504 · Updated: 26/12/2026, 06:31:44 (Asia/Kolkata)
+Run #4505 · Updated: 26/12/2026, 06:59:27 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,29 +12,57 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Will Receive — 21/100
+### Matthew Stafford — 22/100
 
-**Event:** Will Receive: On Top of a $900 COLA Increase to Social Security Benefits, 14.2 Million Retirees Will Receive a Trump-Driven 
+**Event:** Matthew Stafford: makes cameo in Taylor Swift's 'Patient Zero' music video
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 6 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 28 (+18 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Will Receive will receive: on top of a $900 cola increase to social security benefits, 14.2 million retirees will receive a trump-driven  filings actually say — line by line — the number behind the headline
+> The Matthew Stafford story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Zach Charbonnet — 15/100
+### Matthew Stafford's — 18/100
+
+**Event:** Matthew Stafford's: "I Have No Idea": Matthew Stafford's Wife Kelly Gets Annoyed After Struggling to Answer a Fourth-Grade Questio
+
+**Why now:** 1 source lane(s): news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Matthew Stafford's matthew stafford's: wife kelly shares holiday family message that has fans flooding her with love filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: news
+
+**Status:** ARCHIVED
+
+### Jordan Love — 15/100
+
+**Event:** Jordan Love: Pete Dougherty Packers mailbag | Readers weigh in on offensive line, Jordan Love
+
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Jordan Love story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** ARCHIVED
+
+### Zach Charbonnet — 16/100
 
 **Event:** Zach Charbonnet: injury update: Seahawks running back set to return to practice
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -48,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Joe Mixon: Seahawks GM describes Jadarian Price’s injury prognosis--and looks at Joe Mixon
 
-**Why now:** 2 source lane(s): news, trends · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,17 +86,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Josh Wallace — 20/100
+### Anthony Edwards' — 25/100
 
-**Event:** Josh Wallace: trending now
+**Event:** Anthony Edwards': One of Anthony Edwards’ most trusted voices
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 16h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 20 (-2 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Josh Wallace filing that will matter in six months — the other side of the fight
+> The Anthony Edwards' story is a proxy fight about something bigger — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 16h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
 
 **Status:** ARCHIVED
 
