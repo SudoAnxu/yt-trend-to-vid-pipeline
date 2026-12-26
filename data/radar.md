@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4518 · Updated: 26/12/2026, 16:13:43 (Asia/Kolkata)
+Run #4519 · Updated: 26/12/2026, 16:43:50 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
+
+### Ryan Jung — 23/100
+
+**Event:** Ryan Jung: Michigan Recruiting Intel: Update on elite kicker commit Ryan Jung
+
+**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ryan Jung ryan jung: michigan recruiting intel: update on elite kicker commit ryan jung filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: news
+
+**Status:** RESEARCH
 
 ### Zach Ertz — 14/100
 
 **Event:** Zach Ertz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Nick Sirianni: explains why Makai Lemon’s role could grow with Eagles
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -48,7 +62,7 @@ Sources this run: trends(40)
 
 **Event:** Tony Gonzalez: Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,43 +76,15 @@ Sources this run: trends(40)
 
 **Event:** Kate Beckinsale: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.4h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Kate Beckinsale kate beckinsale: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 8h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 8.4h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Noah Jupe — 17/100
-
-**Event:** Noah Jupe: trending now
-
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Noah Jupe noah jupe: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** RESEARCH
-
-### Noah Jupe's — 28/100
-
-**Event:** Noah Jupe's: Avengers: Secret Wars leak confirms A Quiet Place star Noah Jupe's role
-
-**Why now:** 1 source lane(s): news · momentum 21 (-1 vs prev run) · spice 19 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Noah Jupe's noah jupe's: avengers: secret wars leak confirms a quiet place star noah jupe's role filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 2 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
