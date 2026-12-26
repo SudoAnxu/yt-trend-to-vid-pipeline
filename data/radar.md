@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4531 · Updated: 26/12/2026, 22:01:40 (Asia/Kolkata)
+Run #4532 · Updated: 26/12/2026, 22:16:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,15 +12,43 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (10)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Zach Ertz — 20/100
+### Jon Gruden — 19/100
+
+**Event:** Jon Gruden: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jon Gruden jon gruden: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Tom Pelphrey — 19/100
+
+**Event:** Tom Pelphrey: Kaley Cuoco Welcomes Her Baby Girl, Philomena, with Fiancé Tom Pelphrey and Shares Intimate Hospital Photos
+
+**Why now:** 1 source lane(s): news · momentum 10 (-18 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tom Pelphrey tom pelphrey: kaley cuoco, tom pelphrey celebrate daughter philomena’s first christmas: photos filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 2.6h · sources: news
+
+**Status:** ARCHIVED
+
+### Zach Ertz — 19/100
 
 **Event:** Zach Ertz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (-2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,11 +58,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Nick Sirianni — 16/100
+### Nick Sirianni — 17/100
 
 **Event:** Nick Sirianni: explains why Makai Lemon’s role could grow with Eagles
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,25 +72,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### James Maddison — 23/100
-
-**Event:** James Maddison: The James Maddison error Roberto De Zerbi simply can't afford to make in Tottenham vs Coventry
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (+6 vs prev run) · spice 18 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The James Maddison story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** ARCHIVED
-
 ### Researcher Says Anthropic's — 19/100
 
 **Event:** Researcher Says Anthropic's: Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain "Obvious Biological and Chemica
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -76,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** David Corenswet: ‘Mr. Irrelevant’ Co-Stars David Corenswet & Isabel May Kick Off Press Tour Early with MTV VMAs 2026 Appearance
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -104,55 +118,13 @@ Sources this run: trends(40)
 
 **Event:** John Tuggle's: 'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · external momentum 16 below 45 — watching, not striking
 
 **Recommended angle**
 
 > What the John Tuggle's john tuggle's: 'mr. irrelevant': john tuggle's story delivers as a giants tear-jerker filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Ted Danson — 22/100
-
-**Event:** Ted Danson: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Ted Danson ted danson: joins elizabeth banks in apple tv comedy she's fine story is actually a money story — the number behind the headline
-
-**Competition:** 3 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
-
-**Status:** KEPT
-
-### Ted Danson's — 18/100
-
-**Event:** Ted Danson's: Elizabeth Banks and Ted Danson’s Apple TV Series Officially Premieres Next Month
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Ted Danson's ted danson's: elizabeth banks and ted danson’s apple tv series officially premieres next month story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Danson Joins Elizabeth — 22/100
-
-**Event:** Danson Joins Elizabeth: Ted Danson Joins Elizabeth Banks in Apple TV Comedy She's Fine
-
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 6 · risk 64 · external momentum 25 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Danson Joins Elizabeth danson joins elizabeth: ted danson joins elizabeth banks in apple tv comedy she's fine story is actually a money story — the number behind the headline
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
 
