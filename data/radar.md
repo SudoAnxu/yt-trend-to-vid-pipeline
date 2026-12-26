@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4528 · Updated: 26/12/2026, 20:53:27 (Asia/Kolkata)
+Run #4529 · Updated: 26/12/2026, 21:18:30 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,29 +12,71 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (10)
 
 <details><summary>show</summary>
 
-### Ted Danson — 20/100
+### Zach Ertz — 15/100
 
-**Event:** Ted Danson: trending now
+**Event:** Zach Ertz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Ted Danson ted danson: trending now filings actually say — line by line — the other side of the fight
+> What the Zach Ertz zach ertz: gets no targets, denied shot at eagles record in likely home finale filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### David Corenswet — 19/100
+### Nick Sirianni — 16/100
+
+**Event:** Nick Sirianni: explains why Makai Lemon’s role could grow with Eagles
+
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Nick Sirianni nick sirianni: no targets, no club record for zach ertz. nick sirianni takes 'full responsibility' for all-time eagle's snub. filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Tony Gonzalez — 15/100
+
+**Event:** Tony Gonzalez: Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale
+
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tony Gonzalez tony gonzalez: rips sirianni's eagles over ertz's 0 targets with chance to set record in home finale filings actually say — line by line — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** KEPT
+
+### James Maddison — 22/100
+
+**Event:** James Maddison: The James Maddison error Roberto De Zerbi simply can't afford to make in Tottenham vs Coventry
+
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the James Maddison james maddison: tottenham expert reveals chances of james maddison getting new contract filings actually say — line by line — the number behind the headline
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### David Corenswet — 20/100
 
 **Event:** David Corenswet: ‘Mr. Irrelevant’ Co-Stars David Corenswet & Isabel May Kick Off Press Tour Early with MTV VMAs 2026 Appearance
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-10 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+2 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -48,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** John Tuggle: Mr. Irrelevant: The John Tuggle Story - Trailer 2
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 16 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,17 +100,59 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Stock Hits New — 18/100
+### John Tuggle's — 19/100
 
-**Event:** Stock Hits New: Anthropic Stock Hits New High: What's Happening?
+**Event:** John Tuggle's: 'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker
 
 **Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Stock Hits New stock hits new: anthropic stock hits new high: what's happening? story is actually a money story — the other side of the fight
+> What the John Tuggle's john tuggle's: 'mr. irrelevant': john tuggle's story delivers as a giants tear-jerker filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Ted Danson — 23/100
+
+**Event:** Ted Danson: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 28 (+3 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Ted Danson ted danson: joins elizabeth banks in apple tv comedy she's fine story is actually a money story — the number behind the headline
+
+**Competition:** 3 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
+
+**Status:** KEPT
+
+### Ted Danson's — 18/100
+
+**Event:** Ted Danson's: Elizabeth Banks and Ted Danson’s Apple TV Series Officially Premieres Next Month
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Ted Danson's ted danson's: elizabeth banks and ted danson’s apple tv series officially premieres next month story is actually a money story — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
+
+### Russell Martin — 23/100
+
+**Event:** Russell Martin: Leicester boss Russell Martin expects full squad back for Boxing Day Wimbledon clash
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Russell Martin story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
