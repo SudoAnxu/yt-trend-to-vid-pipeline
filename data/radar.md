@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4530 · Updated: 26/12/2026, 21:34:33 (Asia/Kolkata)
+Run #4531 · Updated: 26/12/2026, 22:01:40 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,15 +12,15 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (11)
+## ⚫ ARCHIVED (10)
 
 <details><summary>show</summary>
 
-### Zach Ertz — 15/100
+### Zach Ertz — 20/100
 
 **Event:** Zach Ertz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,39 +44,39 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Tony Gonzalez — 16/100
-
-**Event:** Tony Gonzalez: Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale
-
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Tony Gonzalez tony gonzalez: rips sirianni's eagles over ertz's 0 targets with chance to set record in home finale filings actually say — line by line — the other side of the fight
-
-**Competition:** 10 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** KEPT
-
-### James Maddison — 14/100
+### James Maddison — 23/100
 
 **Event:** James Maddison: The James Maddison error Roberto De Zerbi simply can't afford to make in Tottenham vs Coventry
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+6 vs prev run) · spice 18 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the James Maddison james maddison: trending now filings actually say — line by line — the other side of the fight
+> The James Maddison story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### Researcher Says Anthropic's — 19/100
+
+**Event:** Researcher Says Anthropic's: Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain "Obvious Biological and Chemica
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Researcher Says Anthropic's researcher says anthropic's: harvard researcher says anthropic's ai-generated biological hypotheses contain "obvious biological and chemica story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
 
 ### David Corenswet — 20/100
 
 **Event:** David Corenswet: ‘Mr. Irrelevant’ Co-Stars David Corenswet & Isabel May Kick Off Press Tour Early with MTV VMAs 2026 Appearance
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -90,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** John Tuggle: Mr. Irrelevant: The John Tuggle Story - Trailer 2
 
-**Why now:** 2 source lane(s): news, trends · momentum 15 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 15 (+0 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -104,7 +104,7 @@ Sources this run: trends(40)
 
 **Event:** John Tuggle's: 'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -118,7 +118,7 @@ Sources this run: trends(40)
 
 **Event:** Ted Danson: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (-4 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -132,7 +132,7 @@ Sources this run: trends(40)
 
 **Event:** Ted Danson's: Elizabeth Banks and Ted Danson’s Apple TV Series Officially Premieres Next Month
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -142,31 +142,17 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Danson Joins Elizabeth — 23/100
+### Danson Joins Elizabeth — 22/100
 
 **Event:** Danson Joins Elizabeth: Ted Danson Joins Elizabeth Banks in Apple TV Comedy She's Fine
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 6 · risk 64 · external momentum 28 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 6 · risk 64 · external momentum 25 below 45 — watching, not striking
 
 **Recommended angle**
 
 > The Danson Joins Elizabeth danson joins elizabeth: ted danson joins elizabeth banks in apple tv comedy she's fine story is actually a money story — the number behind the headline
 
 **Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Russell Martin — 23/100
-
-**Event:** Russell Martin: Leicester boss Russell Martin expects full squad back for Boxing Day Wimbledon clash
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 9 · risk 64 · external momentum 18 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Russell Martin story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
