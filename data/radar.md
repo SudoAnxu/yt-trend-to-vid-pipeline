@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4544 · Updated: 27/12/2026, 02:13:46 (Asia/Kolkata)
+Run #4545 · Updated: 27/12/2026, 02:31:18 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
+
+### Jonathan Taylor — 25/100
+
+**Event:** Jonathan Taylor: Actor Jonathan Taylor Thomas arrested in Malibu traffic stop
+
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 11 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jonathan Taylor story is a proxy fight about something bigger — the number behind the headline
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### Will End — 19/100
 
 **Event:** Will End: You Don’t Know How ‘The Legend of Vox Machina’ Will End
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Kirk Cousins: Fantasy football free agent pickups: Kirk Cousins, Keon Coleman lead top options
 
-**Why now:** 2 source lane(s): news, trends · momentum 4 (-18 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,11 +58,25 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### David Braun — 20/100
+### Jordan Shipp — 24/100
+
+**Event:** Jordan Shipp: UNC star Jordan Shipp vows Bill Belichick won't outrun post-win mayonnaise bath
+
+**Why now:** 2 source lane(s): news, trends · momentum 29 (+11 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jordan Shipp jordan shipp: video: two generations, one unc legacy - interview with hakeem nicks and jordan shipp filings actually say — line by line — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** BOOSTED
+
+### David Braun — 17/100
 
 **Event:** David Braun: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · external momentum 11 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -57,62 +85,6 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** RESEARCH
-
-### Jonathan Allen — 23/100
-
-**Event:** Jonathan Allen: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-24 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jonathan Allen jonathan allen: bengals vs. colts inactives: chase brown out; jonathan allen will play filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Riley — 26/100
-
-**Event:** Will Riley: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Will Riley story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Billy Napier — 20/100
-
-**Event:** Billy Napier: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Billy Napier billy napier: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### James Madison — 16/100
-
-**Event:** James Madison: How to watch James Madison vs Old Dominion: Live stream NCAA College Football, TV channel
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the James Madison james madison: napier leads james madison toward historic first season filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
