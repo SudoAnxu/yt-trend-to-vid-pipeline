@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4515 · Updated: 26/12/2026, 14:26:42 (Asia/Kolkata)
+Run #4516 · Updated: 26/12/2026, 14:43:47 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Danny Ramirez: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+6 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -28,13 +28,27 @@ Sources this run: trends(40)
 
 **Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: trends, news
 
-**Status:** BOOSTED
+**Status:** KEPT
+
+### Noah Jupe — 17/100
+
+**Event:** Noah Jupe: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Noah Jupe noah jupe: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** RESEARCH
 
 ### Noah Jupe's — 29/100
 
 **Event:** Noah Jupe's: Avengers: Secret Wars leak confirms A Quiet Place star Noah Jupe's role
 
-**Why now:** 1 source lane(s): news · momentum 28 (-5 vs prev run) · spice 19 · risk 64 · external momentum 28 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 19 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,11 +58,11 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Nathan Fillion's — 19/100
+### Nathan Fillion's — 20/100
 
 **Event:** Nathan Fillion's: Nathan Fillion’s The Rookie Spinoff Officially Hits Major Filming Milestone Ahead Of January Release
 
-**Why now:** 1 source lane(s): news · momentum 14 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,13 +76,13 @@ Sources this run: trends(40)
 
 **Event:** Harry Ford: Mariners Trade Harry Ford After Committing to Cal Raleigh
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Harry Ford harry ford: mariners trade harry ford after committing to cal raleigh filings actually say — line by line — the other side of the fight
+> What the Harry Ford harry ford: mariners traded harry ford after raleigh's 2025 breakout filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 5 videos in last 6h · TTS ≈ 2.6h · sources: news
 
 **Status:** RESEARCH
 
