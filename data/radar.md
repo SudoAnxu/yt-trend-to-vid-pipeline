@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4580 · Updated: 27/12/2026, 22:47:14 (Asia/Kolkata)
+Run #4581 · Updated: 27/12/2026, 22:57:57 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(37)
 
@@ -12,7 +12,7 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (8)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
@@ -20,7 +20,7 @@ Sources this run: trends(37)
 
 **Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+3 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,11 +30,11 @@ Sources this run: trends(37)
 
 **Status:** ARCHIVED
 
-### Tony Pollard — 21/100
+### Tony Pollard — 19/100
 
 **Event:** Tony Pollard: NFL Week 7 Start ‘Em, Sit ‘Em RBs: Woody Marks vs. Tony Pollard
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-17 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -48,13 +48,13 @@ Sources this run: trends(37)
 
 **Event:** Kyle Monangai: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Kyle Monangai kyle monangai: sources: bears' kyle monangai avoided major injury on zaire franklin leg grab story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -62,7 +62,7 @@ Sources this run: trends(37)
 
 **Event:** Alex Karp: Palantir CEO Alex Karp buys 15,000 hectares of Swedish forest
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-1 vs prev run) · spice 11 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 11 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -72,59 +72,17 @@ Sources this run: trends(37)
 
 **Status:** ARCHIVED
 
-### Mark Ingram — 16/100
+### They Make No — 20/100
 
-**Event:** Mark Ingram: Brought to Tears by Surprise ‘Big Noon Kickoff’ Tribute
+**Event:** They Make No: Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Mark Ingram mark ingram: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Paul Finebaum — 22/100
-
-**Event:** Paul Finebaum: deion sanders colorado
-
-**Why now:** 2 source lane(s): trends, news · momentum 20 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 6 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Paul Finebaum paul finebaum: gives caller blunt answer when asked to apologize for big ten prediction filings actually say — line by line — the other side of the fight
+> The They Make No they make no: billionaire alex karp says americans are 'not into five trillionaires' while they make no money story is actually a money story — the number behind the headline
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Joel Klatt — 17/100
-
-**Event:** Joel Klatt: Why Gus Johnson & Joel Klatt Won’t Be Calling Ohio State vs. Northwestern ‘Big Noon Kickoff’
-
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Joel Klatt joel klatt: torches paul finebaum’s big ten rant with brutal sec playoff stat filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Paul Finebaum's — 19/100
-
-**Event:** Paul Finebaum's: Joel Klatt torches Paul Finebaum’s Big Ten rant with brutal SEC playoff stat
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Paul Finebaum's paul finebaum's: joel klatt torches paul finebaum’s big ten rant with brutal sec playoff stat filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
 
