@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4596 · Updated: 28/12/2026, 04:12:27 (Asia/Kolkata)
+Run #4597 · Updated: 28/12/2026, 04:32:01 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,17 +16,45 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Patrick Kane — 18/100
+### Jason Kelce — 23/100
 
-**Event:** Patrick Kane: trending now
+**Event:** Jason Kelce: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (+6 vs prev run) · spice 11 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Patrick Kane patrick kane: blackhawks activate patrick kane (lower body) from ir filings actually say — line by line — the other side of the fight
+> The Jason Kelce story is a proxy fight about something bigger — the detail nobody has explained
 
-**Competition:** 13 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Charles Teams — 21/100
+
+**Event:** Charles Teams: King Charles Teams Up with Idris Elba for Their Own Spin on a Viral Trend
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Charles Teams charles teams: king charles teams up with idris elba for their own spin on a viral trend filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Justin Tucker — 17/100
+
+**Event:** Justin Tucker: , Chiefs Reportedly Agree to Contract Amid Harrison Butker's Struggles
+
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Justin Tucker justin tucker: news filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,41 +62,13 @@ Sources this run: trends(40)
 
 **Event:** Tony Romo: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Tony Romo tony romo: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Kyle Shanahan — 22/100
-
-**Event:** Kyle Shanahan: That one time Kyle Shanahan forgot about Jaxon Smith-Njigba
-
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-2 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Kyle Shanahan kyle shanahan: why kyle shanahan, 49ers are sticking with eddy piñeiro despite kicker tryouts filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 17 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Brittany Mahomes — 20/100
-
-**Event:** Brittany Mahomes: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Brittany Mahomes brittany mahomes: shares sports illustrated swimsuit photo before chiefs-49ers filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
