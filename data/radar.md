@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4586 · Updated: 28/12/2026, 00:11:02 (Asia/Kolkata)
+Run #4587 · Updated: 28/12/2026, 00:30:04 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,23 +12,51 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Evan Hull — 19/100
+### Aaron Glenn — 15/100
 
-**Event:** Evan Hull: Cardinals' Evan Hull: Sitting out in Love's return
+**Event:** Aaron Glenn: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-15 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Evan Hull evan hull: cardinals' evan hull: sitting out in love's return filings actually say — line by line — the other side of the fight
+> The Aaron Glenn aaron glenn: talks jets’ rb rotation, david bailey ahead of pats matchup in week 16 story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### David Bailey — 16/100
+
+**Event:** David Bailey: 2026 NFL midseason awards: Joe Burrow, Greg Rousseau and David Bailey among my selections
+
+**Why now:** 2 source lane(s): news, trends · momentum 13 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The David Bailey david bailey: aaron glenn talks jets’ rb rotation, david bailey ahead of pats matchup in week 16 story is actually a money story — the other side of the fight
+
+**Competition:** 12 videos in last 6h · TTS ≈ 9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Ted Hurst — 28/100
+
+**Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
+
+**Why now:** 1 source lane(s): news · momentum 26 (+15 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ted Hurst story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 7.7h · sources: news
+
+**Status:** ARCHIVED
 
 
 </details>
