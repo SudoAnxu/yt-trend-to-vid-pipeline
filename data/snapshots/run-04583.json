@@ -1,0 +1,23 @@
+{
+  "runNo": 4583,
+  "at": "2026-12-27T18:10:43.245Z",
+  "rows": [
+    {
+      "event": "story-xavier-restrepo",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 16,
+      "window": "closed"
+    },
+    {
+      "event": "story-paul-skenes",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 20,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
