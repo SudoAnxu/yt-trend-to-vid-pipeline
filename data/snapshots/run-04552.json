@@ -1,0 +1,23 @@
+{
+  "runNo": 4552,
+  "at": "2026-12-27T00:31:53.880Z",
+  "rows": [
+    {
+      "event": "story-michael-burry",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 23,
+      "window": "closed"
+    },
+    {
+      "event": "story-kyle-monangai",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

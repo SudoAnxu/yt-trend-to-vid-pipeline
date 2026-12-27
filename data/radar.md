@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4551 · Updated: 27/12/2026, 05:20:30 (Asia/Kolkata)
+Run #4552 · Updated: 27/12/2026, 06:01:54 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,31 +16,31 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Dexter Lawrence — 24/100
+### Michael Burry — 17/100
 
-**Event:** Dexter Lawrence: trending now
+**Event:** Michael Burry: Says Anthropic Is ‘Eating Palantir’s Lunch.’ Alex Karp Just Made the Case Against Anthropic. What It Means for
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 23 (-12 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Dexter Lawrence dexter lawrence: trending now filings actually say — line by line — the other side of the fight
+> The Michael Burry michael burry: sold his nvidia stake within a week, and he’s building a new position in this ai chip stock instead story is actually a money story — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Matthew Schaefer — 19/100
+### Kyle Monangai — 17/100
 
-**Event:** Matthew Schaefer: trending now
+**Event:** Kyle Monangai: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Matthew Schaefer matthew schaefer: islanders' matthew schaefer sets defenseman marks with 2 goals in 2 shifts filings actually say — line by line — the other side of the fight
+> The Kyle Monangai kyle monangai: zaire franklin kyle monangai story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 8.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
