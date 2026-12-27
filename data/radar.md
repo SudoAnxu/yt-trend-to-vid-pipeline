@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4554 · Updated: 27/12/2026, 06:40:14 (Asia/Kolkata)
+Run #4555 · Updated: 27/12/2026, 07:17:34 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON · youtube: Error: HTTP 429
 
@@ -12,149 +12,163 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (10)
+## ⚫ ARCHIVED (11)
 
 <details><summary>show</summary>
 
-### Jayden Daniels — 23/100
+### Brian Flores — 21/100
 
-**Event:** Jayden Daniels: What's next for Jayden Daniels, Commanders after elbow injury?
+**Event:** Brian Flores: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jayden Daniels jayden daniels: fan confidence plunges to 9% as commanders fans debate sonny styles vs. jayden daniels - survey results filings actually say — line by line — the other side of the fight
+> What the Brian Flores brian flores: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 9 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Kyle Van — 22/100
+### Adam Peters' — 22/100
 
-**Event:** Kyle Van: Vikings rule Kyle Van Noy out for Saturday
+**Event:** Adam Peters': Has Rasul Douglas been Adam Peters’ best off season addition?
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kyle Van kyle van: vikings rule kyle van noy out for saturday filings actually say — line by line — the other side of the fight
+> What the Adam Peters' adam peters': ‘new head coach next season,’ ‘we need an offensive guy’ — commanders fans split over gm adam peters’ conversa filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
-
-### Aaron Jones — 17/100
-
-**Event:** Aaron Jones: Fantasy football Week 4 RB preview: Aaron Jones and Jaylen Warren surging at just the right time
-
-**Why now:** 2 source lane(s): news, trends · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Aaron Jones aaron jones: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 13 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
-
 **Status:** ARCHIVED
 
-### Jennifer Aniston — 21/100
+### Mike Tomlin — 16/100
 
-**Event:** Jennifer Aniston: trending now
+**Event:** Mike Tomlin: Shows Off Minecraft City in New Video After Former Steelers HC's Viral Comments
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jennifer Aniston jennifer aniston: 'why did that sound so much like rachel?' jennifer aniston fans are theorizing over jim curtis christmas video filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 24 videos in last 6h · TTS ≈ 4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jennifer Aniston's — 19/100
-
-**Event:** Jennifer Aniston's: Your Expert Guide to Recreating Jennifer Aniston’s Iconic “Rachel” Haircut
-
-**Why now:** 1 source lane(s): news · momentum 24 (+9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jennifer Aniston's jennifer aniston's: jennifer aniston’s boyfriend jim curtis shares christmas plans, dodges question about her filings actually say — line by line — the other side of the fight
-
-**Competition:** 14 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Jim Curtis — 24/100
-
-**Event:** Jim Curtis: Reacts to Being Called a ‘Hypnotist’ in Headlines and Reveals What He Prefers
-
-**Why now:** 1 source lane(s): news · momentum 20 (-1 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jim Curtis jim curtis: 'why did that sound so much like rachel?' jennifer aniston fans are theorizing over jim curtis christmas video filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 4 videos in last 6h · TTS ≈ 3.9h · sources: news
-
-**Status:** ARCHIVED
-
-### Jacob Elordi — 16/100
-
-**Event:** Jacob Elordi: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jacob Elordi jacob elordi: trending now filings actually say — line by line — the other side of the fight
+> What the Mike Tomlin mike tomlin: washington might hesitate to hire brian flores, but could they consider mike tomlin? filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Kardashian Shares Glimpse — 19/100
+### Kevin O'connell — 19/100
 
-**Event:** Kardashian Shares Glimpse: Kim Kardashian Shares Glimpse of ‘Insane’ Private Jet Gingerbread House Featuring Frosted Images of Her Family
+**Event:** Kevin O'connell: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): trends · momentum 16 (+4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kardashian Shares Glimpse kardashian shares glimpse: kim kardashian shares glimpse of ‘insane’ private jet gingerbread house featuring frosted images of her family filings actually say — line by line — the other side of the fight
+> What the Kevin O'connell kevin o'connell: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** ARCHIVED
+
+### Kirk Cousins — 22/100
+
+**Event:** Kirk Cousins: Fantasy football free agent pickups: Kirk Cousins, Keon Coleman lead top options
+
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+10 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Kirk Cousins kirk cousins: watch debating kirk cousins vs. kyler murray for the vikings - first things first filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### John Collins — 19/100
+
+**Event:** John Collins: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (+6 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The John Collins john collins: what happened to john collins? live injury updates for pistons at bulls on saturday 12/26/26 story is actually a money story — the detail nobody has explained
+
+**Competition:** 4 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Kate Flannery — 19/100
+
+**Event:** Kate Flannery: ‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-6 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Kate Flannery story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Kirk Cousins' — 20/100
+
+**Event:** Kirk Cousins': 2026 NFL Week 10 Best Bets, Expert Picks: Back Vikings in Kirk Cousins’ Return
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Kirk Cousins' kirk cousins': vikings fans complain about kevin o’connell while discussing kirk cousins’ future story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Brandon Aiyuk — 21/100
+
+**Event:** Brandon Aiyuk: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Brandon Aiyuk brandon aiyuk: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Michael Porter — 28/100
+
+**Event:** Michael Porter: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 26 (+17 vs prev run) · spice 16 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Michael Porter michael porter: jr. calls out brooklyn nets after trade decision filings actually say — line by line — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Kyle Van — 18/100
+
+**Event:** Kyle Van: Vikings rule Kyle Van Noy out for Saturday
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Kyle Van kyle van: t.j. hockenson up to full practice, kyle van noy remains out story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
-
-### Lewis Hamilton — 19/100
-
-**Event:** Lewis Hamilton: Kim Kardashian Shares Photo of Steamy Kiss with Lewis Hamilton Under the Eiffel Tower
-
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Lewis Hamilton lewis hamilton: jacob elordi, lewis hamilton join major kardashian-jenner tradition filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### James Hagens — 21/100
-
-**Event:** James Hagens: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The James Hagens story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
