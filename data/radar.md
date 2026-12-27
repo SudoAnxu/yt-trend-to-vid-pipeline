@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4574 · Updated: 27/12/2026, 20:38:22 (Asia/Kolkata)
+Run #4575 · Updated: 27/12/2026, 21:04:31 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,45 +16,45 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Kate O'flynn — 17/100
+### William Shatner — 20/100
 
-**Event:** Kate O'flynn: trending now
+**Event:** William Shatner: 95yo William Shatner just performed Metallica’s “Enter Sandman” and nobody knows if they should laugh or crown
 
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-9 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kate O'flynn kate o'flynn: trending now filings actually say — line by line — the other side of the fight
+> The William Shatner story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 18 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Sam Leavitt — 25/100
+### Malik Washington — 23/100
 
-**Event:** Sam Leavitt: trending now
+**Event:** Malik Washington: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-7 vs prev run) · spice 10 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Sam Leavitt sam leavitt: lsu qb sam leavitt under fire after leaving future college decision entirely on money filings actually say — line by line — the number behind the headline
+> What the Malik Washington malik washington: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 5 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Child Called Stay' — 19/100
+### Ted Turner — 22/100
 
-**Event:** Child Called Stay': 'A Child Called Stay': Bimbo Ademoye's movie sparks emotional testimonies, prayers among viewers
+**Event:** Ted Turner: trending now
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Child Called Stay' story is a proxy fight about something bigger — the other side of the fight
+> What the Ted Turner ted turner: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** RESEARCH
 
