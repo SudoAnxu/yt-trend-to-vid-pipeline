@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4562 · Updated: 27/12/2026, 13:31:18 (Asia/Kolkata)
+Run #4563 · Updated: 27/12/2026, 14:47:27 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,37 +12,65 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Mason Thames — 23/100
+### Will Ferrell — 16/100
 
-**Event:** Mason Thames: ‘How To Train Your Dragon 2’ Trailer: Mason Thames, Nico Parker & Cate Blanchett Star In Universal’s Live-Acti
+**Event:** Will Ferrell: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 25 (-4 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-6 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mason Thames mason thames: mckenna grace sparks mason thames breakup rumours amid joseph zada dating speculation; fans find clues in her  filings actually say — line by line — the detail nobody has explained
+> The Will Ferrell story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Out — 26/100
+### Will Ferrell's — 19/100
 
-**Event:** Out: Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attack
+**Event:** Will Ferrell's: Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 34 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Out out: shah rukh khan speaks out as ‘king’ loses sequence amid protests, legal notices and indian politicians’ attack filings actually say — line by line — the other side of the fight
+> What the Will Ferrell's will ferrell's: zac efron takes will ferrell’s tv judge hostage in ‘judgment day’ first look (exclusive) filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
+
+### Noah Jupe — 24/100
+
+**Event:** Noah Jupe: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+12 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Noah Jupe noah jupe: sam raimi’s world war ii movie first look sees noah jupe trying to survive nazis’ attacks story is actually a money story — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
+
+**Status:** BOOSTED
+
+### Sam Raimi's — 22/100
+
+**Event:** Sam Raimi's: Sam Raimi’s R-Rated Horror Nightmare Is Officially Back From the Dead on HBO Max
+
+**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Sam Raimi's sam raimi's: sam raimi’s world war ii movie first look sees noah jupe trying to survive nazis’ attacks story is actually a money story — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 6.6h · sources: news
+
+**Status:** ARCHIVED
 
 
 </details>
