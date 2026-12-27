@@ -1,0 +1,23 @@
+{
+  "runNo": 4566,
+  "at": "2026-12-27T10:49:37.284Z",
+  "rows": [
+    {
+      "event": "story-will-feature",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 15,
+      "window": "closed"
+    },
+    {
+      "event": "story-don-toliver",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 11,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
