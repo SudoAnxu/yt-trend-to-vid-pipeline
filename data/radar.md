@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4590 · Updated: 28/12/2026, 01:46:42 (Asia/Kolkata)
+Run #4591 · Updated: 28/12/2026, 02:22:38 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,105 +12,91 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Spencer Rattler — 17/100
+### Patrick Mahomes — 16/100
 
-**Event:** Spencer Rattler: Tyler Shough injury update: Saints QB reportedly out indefinitely, Spencer Rattler to start
+**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 11 (-11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Spencer Rattler spencer rattler: trending now filings actually say — line by line — the other side of the fight
+> What the Patrick Mahomes patrick mahomes: patriots notebook: qb behren morton's relationship with mentor patrick mahomes filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Marcus Freeman — 17/100
+### Josh Allen — 17/100
 
-**Event:** Marcus Freeman: Notre Dame football coach Marcus Freeman on QB CJ Carr's line checks
+**Event:** Josh Allen: injury
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-17 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Marcus Freeman marcus freeman: trending now filings actually say — line by line — the other side of the fight
+> What the Josh Allen josh allen: did josh allen snub ryan clark? postgame clip of bills qb, netflix analyst goes viral filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jordan Faison — 14/100
+### Ryan Clark — 18/100
 
-**Event:** Jordan Faison: trending now
+**Event:** Ryan Clark: again accuses ESPN of leaking his firing to OutKick: Here’s the real story
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-16 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Jordan Faison jordan faison: notre dame wr jordan faison sends message to departing teammates ahead of cfp story is actually a money story — the other side of the fight
+> What the Ryan Clark ryan clark: did josh allen snub ryan clark? postgame clip of bills qb, netflix analyst goes viral filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### David Krumholtz — 26/100
+### Charles Barkley — 28/100
 
-**Event:** David Krumholtz: ‘Mr. Irrelevant’ star David Krumholtz reveals the real reason he wanted a break from acting
+**Event:** Charles Barkley: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+10 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The David Krumholtz story is a proxy fight about something bigger — the other side of the fight
+> The Charles Barkley story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Kyle Hamilton — 27/100
+
+**Event:** Kyle Hamilton: Ravens defensive back Kyle Hamilton injured vs Browns in NFL Week 16
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kyle Hamilton story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 6 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Kyle Pitts — 22/100
+### Mike Green — 17/100
 
-**Event:** Kyle Pitts: Can Falcons finally get TE Kyle Pitts going on 'Thursday Night Football' vs. Packers?
+**Event:** Mike Green: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.8h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Kyle Pitts story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 14 videos in last 6h · TTS ≈ 6.8h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Ted Hurst — 20/100
-
-**Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
-
-**Why now:** 1 source lane(s): news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-21 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Ted Hurst story is a proxy fight about something bigger — the other side of the fight
+> What the Mike Green mike green: ravens place mike green on season-ending injured reserve filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 7.7h · sources: news
-
-**Status:** ARCHIVED
-
-### Will Howard — 22/100
-
-**Event:** Will Howard: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-7 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Will Howard story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
