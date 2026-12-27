@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4597 · Updated: 28/12/2026, 04:32:01 (Asia/Kolkata)
+Run #4598 · Updated: 28/12/2026, 05:03:34 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,65 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Jason Kelce — 23/100
+### Victor Wembanyama — 14/100
 
-**Event:** Jason Kelce: trending now
+**Event:** Victor Wembanyama: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (+6 vs prev run) · spice 11 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jason Kelce story is a proxy fight about something bigger — the detail nobody has explained
+> The Victor Wembanyama victor wembanyama: to sit out hawks matchup after christmas day ankle sprain story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Charles Teams — 21/100
+### Robert Saleh — 23/100
 
-**Event:** Charles Teams: King Charles Teams Up with Idris Elba for Their Own Spin on a Viral Trend
+**Event:** Robert Saleh: Jordan Elliott released by Titans after pulling out gun in parking lot, Robert Saleh says
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 20 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Charles Teams charles teams: king charles teams up with idris elba for their own spin on a viral trend filings actually say — line by line — the other side of the fight
+> What the Robert Saleh robert saleh: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Anthony Hill — 23/100
+
+**Event:** Anthony Hill: Titans' Anthony Hill Jr. having impressive rookie campaign
+
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Anthony Hill anthony hill: titans' anthony hill jr. having impressive rookie campaign story is actually a money story — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 6.6h · sources: news
 
 **Status:** RESEARCH
-
-### Justin Tucker — 17/100
-
-**Event:** Justin Tucker: , Chiefs Reportedly Agree to Contract Amid Harrison Butker's Struggles
-
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Justin Tucker justin tucker: news filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Tony Romo — 17/100
-
-**Event:** Tony Romo: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Tony Romo tony romo: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
