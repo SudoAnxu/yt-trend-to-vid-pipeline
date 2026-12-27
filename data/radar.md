@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4557 · Updated: 27/12/2026, 08:13:12 (Asia/Kolkata)
+Run #4558 · Updated: 27/12/2026, 10:00:35 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(38)
 
@@ -12,133 +12,63 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (9)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Michael Gross — 25/100
+### Kristen Bell — 14/100
 
-**Event:** Michael Gross: ‘Family Ties’ Star Michael Gross, 79, Responds to Fans Who Say He Looks Younger Than His Age
+**Event:** Kristen Bell: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 14 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Michael Gross situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** RESEARCH
-
-### Will Play — 22/100
-
-**Event:** Will Play: Chargers-Broncos Week 5 Inactives: Ladd McConkey Will Play Against Denver
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 2 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Will Play story is a proxy fight about something bigger — the other side of the fight
+> What the Kristen Bell kristen bell: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 20 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Nick Frost — 23/100
+### Kristen Bell's — 24/100
 
-**Event:** Nick Frost: trending now
+**Event:** Kristen Bell's: Kristen Bell’s kids have a ‘fast food’ diet when their dad’s in charge
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+3 vs prev run) · spice 7 · risk 34 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Nick Frost story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Harry Potter — 16/100
-
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
-
-**Why now:** 2 source lane(s): trends, news · momentum 2 (-8 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Harry Potter harry potter: why rubeus hagrid from hbo's harry potter looks so familiar filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Potter' Actor — 21/100
-
-**Event:** Potter' Actor: ‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About 
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Potter' Actor story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** ARCHIVED
-
-### Hugh Grant — 22/100
-
-**Event:** Hugh Grant: nicole kidman, hugh grant series
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+12 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Hugh Grant story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 6 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** BOOSTED
-
-### Danny Dyer — 22/100
-
-**Event:** Danny Dyer: Joseph Fiennes, Danny Dyer & Summer H. Howell Join Ridley Scott’s ‘Treasure Island’
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Danny Dyer danny dyer: joseph fiennes, danny dyer & summer h. howell join ridley scott’s ‘treasure island’ filings actually say — line by line — the other side of the fight
+> What the Kristen Bell's kristen bell's: kristen bell’s beloved mystery series is making a netflix exit in january filings actually say — line by line — the detail nobody has explained
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Owen Cooper — 22/100
+### David Blough — 22/100
 
-**Event:** Owen Cooper: Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant
+**Event:** David Blough: trending now
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Owen Cooper story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
-
-### Hugh Jackman's — 16/100
-
-**Event:** Hugh Jackman's: Gritty 126-Minute Thriller Is Officially HBO Max's Biggest Streaming Hit
-
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Hugh Jackman's story is a proxy fight about something bigger — the other side of the fight
+> What the David Blough david blough: “we’ve got three opportunities left, and we’ve got to get it to click a little quicker” filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news
+**Competition:** 1 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jayden Daniels — 20/100
+
+**Event:** Jayden Daniels: What's next for Jayden Daniels, Commanders after elbow injury?
+
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jayden Daniels jayden daniels: does david blough think he's put jayden daniels in best position to succeed? filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
