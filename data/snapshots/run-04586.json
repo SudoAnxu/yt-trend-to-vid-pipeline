@@ -1,0 +1,16 @@
+{
+  "runNo": 4586,
+  "at": "2026-12-27T18:41:02.626Z",
+  "rows": [
+    {
+      "event": "story-evan-hull",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
