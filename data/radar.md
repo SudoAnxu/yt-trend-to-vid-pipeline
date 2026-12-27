@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4577 · Updated: 27/12/2026, 21:54:36 (Asia/Kolkata)
+Run #4578 · Updated: 27/12/2026, 22:20:58 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,51 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Melissa Gilbert — 30/100
+### Mark Ingram — 16/100
 
-**Event:** Melissa Gilbert: Remembers ‘Little House’ TV Dad Michael Landon on What Would Have Been His 90th Birthday
+**Event:** Mark Ingram: Brought to Tears by Surprise ‘Big Noon Kickoff’ Tribute
 
-**Why now:** 2 source lane(s): news, trends · momentum 31 (+16 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Melissa Gilbert melissa gilbert: reveals hilarious note she gave katherine macgregor to quit smoking story is actually a money story — the number behind the headline
-
-**Competition:** 1 videos in last 6h · TTS ≈ 7.3h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Greg Olsen — 18/100
-
-**Event:** Greg Olsen: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-22 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Greg Olsen story is a proxy fight about something bigger — the other side of the fight
+> What the Mark Ingram mark ingram: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Mark Zuckerberg — 15/100
+### Paul Finebaum — 23/100
 
-**Event:** Mark Zuckerberg: Exclusive Mark Zuckerberg interview: New audio glasses, Muse and AI killing us all
+**Event:** Paul Finebaum: deion sanders colorado
 
-**Why now:** 2 source lane(s): news, trends · momentum 9 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mark Zuckerberg mark zuckerberg: nobel peace laureate maria ressa calls mark zuckerberg a ‘dictator’ filings actually say — line by line — the other side of the fight
+> What the Paul Finebaum paul finebaum: gives caller blunt answer when asked to apologize for big ten prediction filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+**Competition:** 1 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### Joel Klatt — 17/100
+
+**Event:** Joel Klatt: Why Gus Johnson & Joel Klatt Won’t Be Calling Ohio State vs. Northwestern ‘Big Noon Kickoff’
+
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Joel Klatt joel klatt: torches paul finebaum’s big ten rant with brutal sec playoff stat filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Paul Finebaum's — 19/100
+
+**Event:** Paul Finebaum's: Joel Klatt torches Paul Finebaum’s Big Ten rant with brutal SEC playoff stat
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Paul Finebaum's paul finebaum's: joel klatt torches paul finebaum’s big ten rant with brutal sec playoff stat filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
