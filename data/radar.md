@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4592 · Updated: 28/12/2026, 02:50:35 (Asia/Kolkata)
+Run #4593 · Updated: 28/12/2026, 03:01:16 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,35 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Mike Tomlin — 23/100
+### Louis Blues — 22/100
 
-**Event:** Mike Tomlin: Shows Off Minecraft City in New Video After Former Steelers HC's Viral Comments
+**Event:** Louis Blues: Projected Lineup: Oct. 8 vs. San Jose | St. Louis Blues
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+10 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Mike Tomlin mike tomlin: trending now story is actually a money story — the other side of the fight
+> What the Louis Blues louis blues: preview: blues vs. rangers | st. louis blues filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Mike Tomlin's — 22/100
+### Grant Delpit — 20/100
 
-**Event:** Mike Tomlin's: From Super Bowl champ to master architect: Mike Tomlin’s sprawling Minecraft city is magnificent
+**Event:** Grant Delpit: Browns' Grant Delpit Trolls Steelers' Mike McCarthy in Video After Aaron Rodgers' Comments
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Mike Tomlin's mike tomlin's: bill simmons thinks mike tomlin's tv persona is a hint that he isn’t coming back to coach the steelers filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Robert Pattinson — 15/100
-
-**Event:** Robert Pattinson: James Bond Surprise: Robert Pattinson Screen Tested to Play 007
-
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Robert Pattinson situation is weirder than the clips suggest — the other side of the fight
+> The Grant Delpit story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Michael Pittman — 16/100
-
-**Event:** Michael Pittman: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Michael Pittman michael pittman: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
