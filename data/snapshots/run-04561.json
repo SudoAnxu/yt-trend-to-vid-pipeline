@@ -1,0 +1,38 @@
+{
+  "runNo": 4561,
+  "at": "2026-12-27T07:26:29.358Z",
+  "rows": [
+    {
+      "event": "story-mason-thames",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 29,
+      "window": "closed"
+    },
+    {
+      "event": "story-billy-bob",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 9,
+      "window": "closed"
+    },
+    {
+      "event": "story-ben-stiller",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 13,
+      "window": "closed"
+    },
+    {
+      "event": "story-amy-poehler",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON",
+    "youtube: Error: HTTP 429"
+  ]
+}

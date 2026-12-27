@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4560 · Updated: 27/12/2026, 12:25:15 (Asia/Kolkata)
+Run #4561 · Updated: 27/12/2026, 12:56:30 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON · youtube: Error: HTTP 429
 
-Sources this run: trends(37)
+Sources this run: trends(36)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,15 +12,29 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
+
+### Mason Thames — 24/100
+
+**Event:** Mason Thames: ‘How To Train Your Dragon 2’ Trailer: Mason Thames, Nico Parker & Cate Blanchett Star In Universal’s Live-Acti
+
+**Why now:** 2 source lane(s): news, trends · momentum 29 (+11 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mason Thames mason thames: mckenna grace sparks mason thames breakup rumours amid joseph zada dating speculation; fans find clues in her  filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 3 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
 
 ### Billy Bob — 16/100
 
 **Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
 
-**Why now:** 1 source lane(s): news · momentum 9 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(37)
 
 **Event:** Ben Stiller: Spielberg's forgotten war film launched Christian Bale AND Ben Stiller, and it secretly birthed Tropic Thunder
 
-**Why now:** 2 source lane(s): news, trends · momentum 13 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -48,41 +62,13 @@ Sources this run: trends(37)
 
 **Event:** Amy Poehler: shares shocking story about 'improvising'
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (+3 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Amy Poehler story is a proxy fight about something bigger — the other side of the fight
 
 **Competition:** 9 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Smith — 14/100
-
-**Event:** Will Smith: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-24 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Will Smith will smith: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Smith's — 14/100
-
-**Event:** Will Smith's: How a controversial lift on 'Dancing With the Stars' and a reference to Will Smith's Oscars slap led to pro da
-
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Will Smith's will smith's: nearly 30 years later, will smith’s beloved sci-fi franchise is coming to netflix filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
