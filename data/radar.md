@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4576 · Updated: 27/12/2026, 21:15:49 (Asia/Kolkata)
+Run #4577 · Updated: 27/12/2026, 21:54:36 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,65 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### William Shatner — 21/100
+### Melissa Gilbert — 30/100
 
-**Event:** William Shatner: 95yo William Shatner just performed Metallica’s “Enter Sandman” and nobody knows if they should laugh or crown
+**Event:** Melissa Gilbert: Remembers ‘Little House’ TV Dad Michael Landon on What Would Have Been His 90th Birthday
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+2 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 31 (+16 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> The William Shatner story is a proxy fight about something bigger — the other side of the fight
+> The Melissa Gilbert melissa gilbert: reveals hilarious note she gave katherine macgregor to quit smoking story is actually a money story — the number behind the headline
 
-**Competition:** 20 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 7.3h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Malik Washington — 21/100
+### Greg Olsen — 18/100
 
-**Event:** Malik Washington: trending now
+**Event:** Greg Olsen: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-22 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Malik Washington malik washington: trending now filings actually say — line by line — the other side of the fight
+> The Greg Olsen story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jesse Jackson — 17/100
+### Mark Zuckerberg — 15/100
 
-**Event:** Jesse Jackson: trending now
+**Event:** Mark Zuckerberg: Exclusive Mark Zuckerberg interview: New audio glasses, Muse and AI killing us all
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Jesse Jackson jesse jackson: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** RESEARCH
-
-### Ted Turner — 22/100
-
-**Event:** Ted Turner: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 9 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Ted Turner ted turner: trending now filings actually say — line by line — the other side of the fight
+> What the Mark Zuckerberg mark zuckerberg: nobel peace laureate maria ressa calls mark zuckerberg a ‘dictator’ filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
