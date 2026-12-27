@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4558 · Updated: 27/12/2026, 10:00:35 (Asia/Kolkata)
+Run #4559 · Updated: 27/12/2026, 11:38:13 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,59 +16,59 @@ Sources this run: trends(38)
 
 <details><summary>show</summary>
 
-### Kristen Bell — 14/100
+### Will Smith — 22/100
 
-**Event:** Kristen Bell: trending now
+**Event:** Will Smith: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 2 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 29 (+22 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Kristen Bell kristen bell: trending now filings actually say — line by line — the other side of the fight
+> What the Will Smith will smith: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 20 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Kristen Bell's — 24/100
+### Harry Potter — 17/100
 
-**Event:** Kristen Bell's: Kristen Bell’s kids have a ‘fast food’ diet when their dad’s in charge
+**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
 
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Kristen Bell's kristen bell's: kristen bell’s beloved mystery series is making a netflix exit in january filings actually say — line by line — the detail nobody has explained
+> What the Harry Potter harry potter: hogwarts legacy 2 missed a major opportunity with hbo's harry potter filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Officially Reveals Its — 22/100
+
+**Event:** Officially Reveals Its: Hogwarts Legacy 2 Officially Reveals Its Most Major Change Yet
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Officially Reveals Its officially reveals its: hogwarts legacy 2 officially reveals its most major change yet filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### David Blough — 22/100
+### Stephen Curry — 15/100
 
-**Event:** David Blough: trending now
+**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the David Blough david blough: “we’ve got three opportunities left, and we’ve got to get it to click a little quicker” filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jayden Daniels — 20/100
-
-**Event:** Jayden Daniels: What's next for Jayden Daniels, Commanders after elbow injury?
-
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jayden Daniels jayden daniels: does david blough think he's put jayden daniels in best position to succeed? filings actually say — line by line — the other side of the fight
+> What the Stephen Curry stephen curry: plays through elbow injury as warriors lose to clippers filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
