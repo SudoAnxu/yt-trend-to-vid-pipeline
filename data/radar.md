@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4587 · Updated: 28/12/2026, 00:30:04 (Asia/Kolkata)
+Run #4588 · Updated: 28/12/2026, 00:53:00 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,119 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Aaron Glenn — 15/100
+### Sean Tucker — 17/100
 
-**Event:** Aaron Glenn: trending now
+**Event:** Sean Tucker: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-15 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Aaron Glenn aaron glenn: talks jets’ rb rotation, david bailey ahead of pats matchup in week 16 story is actually a money story — the other side of the fight
+> The Sean Tucker filing that will matter in six months — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 7 videos in last 6h · TTS ≈ 14h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### David Bailey — 16/100
+### Spencer Rattler — 17/100
 
-**Event:** David Bailey: 2026 NFL midseason awards: Joe Burrow, Greg Rousseau and David Bailey among my selections
+**Event:** Spencer Rattler: Tyler Shough injury update: Saints QB reportedly out indefinitely, Spencer Rattler to start
 
-**Why now:** 2 source lane(s): news, trends · momentum 13 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The David Bailey david bailey: aaron glenn talks jets’ rb rotation, david bailey ahead of pats matchup in week 16 story is actually a money story — the other side of the fight
+> The Spencer Rattler spencer rattler: 'he's a dog:' spencer rattler on saints rookie wide receiver jordyn tyson story is actually a money story — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 9h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Ted Hurst — 28/100
+### Jacob Rodriguez — 16/100
 
-**Event:** Ted Hurst: Predicted Stat Line: Buccaneers WR Ted Hurst vs Detroit
+**Event:** Jacob Rodriguez: is Defensive Rookie of the Year favorite after big game vs. Chiefs
 
-**Why now:** 1 source lane(s): news · momentum 26 (+15 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 4 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Ted Hurst story is a proxy fight about something bigger — the other side of the fight
+> What the Jacob Rodriguez jacob rodriguez: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 7.7h · sources: news
+**Competition:** 10 videos in last 6h · TTS ≈ 4h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Robert Pattinson — 15/100
+
+**Event:** Robert Pattinson: James Bond Surprise: Robert Pattinson Screen Tested to Play 007
+
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Robert Pattinson situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Mark Stoops — 23/100
+
+**Event:** Mark Stoops: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Mark Stoops filing that will matter in six months — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 14h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Best Actor — 21/100
+
+**Event:** Best Actor: There’s Only One Man I Want to See Win Best Actor This Year
+
+**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Best Actor story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** ARCHIVED
+
+### Jesse Minter — 19/100
+
+**Event:** Jesse Minter: Ravens HC Jesse Minter Says Team is Still Searching for Defensive Identity
+
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Jesse Minter filing that will matter in six months — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 12h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Jesse Minter's — 23/100
+
+**Event:** Jesse Minter's: Ravens’ All-Pro Called Out After ‘Mockery’ of Jesse Minter’s Mantra
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 7.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jesse Minter's jesse minter's: ravens mailbag tackles jesse minter’s job security, locker room vibes and offseason needs - the athletic story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** ARCHIVED
 
