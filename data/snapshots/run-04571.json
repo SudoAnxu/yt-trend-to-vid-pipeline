@@ -1,0 +1,16 @@
+{
+  "runNo": 4571,
+  "at": "2026-12-27T13:49:06.000Z",
+  "rows": [
+    {
+      "event": "story-chris-hemsworth",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
