@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4571 · Updated: 27/12/2026, 19:19:06 (Asia/Kolkata)
+Run #4572 · Updated: 27/12/2026, 19:38:53 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,21 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Chris Hemsworth — 23/100
+### Paul Skenes — 24/100
 
-**Event:** Chris Hemsworth: ‘Thor’ Meets ‘The Iron Man’: Chris Hemsworth Gets Surprise Visit From Rodtang While Filming In Thailand
+**Event:** Paul Skenes: Why Paul Skenes blames the World Baseball Classic for decreased velocity as Pirates ace wraps up down season
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+10 vs prev run) · spice 12 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 19 (-5 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 6.8h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Chris Hemsworth chris hemsworth: and elsa pataky brush off split rumors in rare christmas photos with their three children filings actually say — line by line — the detail nobody has explained
+> The Paul Skenes story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 18 videos in last 6h · TTS ≈ 6.8h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Kate Middleton — 17/100
+
+**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-14 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Kate Middleton kate middleton: did kate middleton scold the royal girls during the christmas walk? a viral video divides fans filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
