@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4591 · Updated: 28/12/2026, 02:22:38 (Asia/Kolkata)
+Run #4592 · Updated: 28/12/2026, 02:50:35 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(37)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,91 +12,63 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Patrick Mahomes — 16/100
+### Mike Tomlin — 23/100
 
-**Event:** Patrick Mahomes: Texas Tech in week 3: Jacob Rodriguez intercepts Patrick Mahomes
+**Event:** Mike Tomlin: Shows Off Minecraft City in New Video After Former Steelers HC's Viral Comments
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Patrick Mahomes patrick mahomes: patriots notebook: qb behren morton's relationship with mentor patrick mahomes filings actually say — line by line — the other side of the fight
+> The Mike Tomlin mike tomlin: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 7.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Josh Allen — 17/100
+### Mike Tomlin's — 22/100
 
-**Event:** Josh Allen: injury
+**Event:** Mike Tomlin's: From Super Bowl champ to master architect: Mike Tomlin’s sprawling Minecraft city is magnificent
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-17 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Josh Allen josh allen: did josh allen snub ryan clark? postgame clip of bills qb, netflix analyst goes viral filings actually say — line by line — the other side of the fight
+> What the Mike Tomlin's mike tomlin's: bill simmons thinks mike tomlin's tv persona is a hint that he isn’t coming back to coach the steelers filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Ryan Clark — 18/100
+### Robert Pattinson — 15/100
 
-**Event:** Ryan Clark: again accuses ESPN of leaking his firing to OutKick: Here’s the real story
+**Event:** Robert Pattinson: James Bond Surprise: Robert Pattinson Screen Tested to Play 007
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-16 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ryan Clark ryan clark: did josh allen snub ryan clark? postgame clip of bills qb, netflix analyst goes viral filings actually say — line by line — the other side of the fight
+> The Robert Pattinson situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Charles Barkley — 28/100
+### Michael Pittman — 16/100
 
-**Event:** Charles Barkley: trending now
+**Event:** Michael Pittman: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (+10 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Charles Barkley story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Kyle Hamilton — 27/100
-
-**Event:** Kyle Hamilton: Ravens defensive back Kyle Hamilton injured vs Browns in NFL Week 16
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Kyle Hamilton story is a proxy fight about something bigger — the other side of the fight
+> What the Michael Pittman michael pittman: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Mike Green — 17/100
-
-**Event:** Mike Green: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-21 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Mike Green mike green: ravens place mike green on season-ending injured reserve filings actually say — line by line — the other side of the fight
-
-**Competition:** 4 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
