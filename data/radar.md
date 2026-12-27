@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4578 · Updated: 27/12/2026, 22:20:58 (Asia/Kolkata)
+Run #4579 · Updated: 27/12/2026, 22:31:56 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,15 +12,43 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
+
+### Kyle Monangai — 17/100
+
+**Event:** Kyle Monangai: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kyle Monangai kyle monangai: sources: bears' kyle monangai avoided major injury on zaire franklin leg grab story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 8.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Alex Karp — 25/100
+
+**Event:** Alex Karp: Palantir CEO Alex Karp buys 15,000 hectares of Swedish forest
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (+2 vs prev run) · spice 15 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Alex Karp alex karp: palantir technologies ceo alex karp believes that americans will be willing to accept ai risks, if they k story is actually a money story — the number behind the headline
+
+**Competition:** 16 videos in last 6h · TTS ≈ 9.6h · sources: trends, news
+
+**Status:** ARCHIVED
 
 ### Mark Ingram — 16/100
 
 **Event:** Mark Ingram: Brought to Tears by Surprise ‘Big Noon Kickoff’ Tribute
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,17 +58,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Paul Finebaum — 23/100
+### Paul Finebaum — 22/100
 
 **Event:** Paul Finebaum: deion sanders colorado
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Paul Finebaum paul finebaum: gives caller blunt answer when asked to apologize for big ten prediction filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -62,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Paul Finebaum's: Joel Klatt torches Paul Finebaum’s Big Ten rant with brutal SEC playoff stat
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -71,6 +99,34 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
+
+### Marcus Rashford — 17/100
+
+**Event:** Marcus Rashford: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Marcus Rashford marcus rashford: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+
+**Status:** RESEARCH
+
+### Adam Schefter — 18/100
+
+**Event:** Adam Schefter: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+6 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Adam Schefter adam schefter: gives amon-ra st. brown injury update filings actually say — line by line — the other side of the fight
+
+**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
