@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4559 · Updated: 27/12/2026, 11:38:13 (Asia/Kolkata)
+Run #4560 · Updated: 27/12/2026, 12:25:15 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,15 +12,57 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Will Smith — 22/100
+### Billy Bob — 16/100
+
+**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
+
+**Why now:** 1 source lane(s): news · momentum 9 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Billy Bob billy bob: thornton officially reunites with ali larter in new look at taylor sheridan’s ‘landman’ season 3 filings actually say — line by line — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 3.9h · sources: news
+
+**Status:** ARCHIVED
+
+### Ben Stiller — 21/100
+
+**Event:** Ben Stiller: Spielberg's forgotten war film launched Christian Bale AND Ben Stiller, and it secretly birthed Tropic Thunder
+
+**Why now:** 2 source lane(s): news, trends · momentum 13 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ben Stiller ben stiller: celebrities show their christmas spirit at the knicks game: ben stiller, meg ryan, amy poehler and more filings actually say — line by line — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Amy Poehler — 20/100
+
+**Event:** Amy Poehler: shares shocking story about 'improvising'
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+3 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Amy Poehler story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Will Smith — 14/100
 
 **Event:** Will Smith: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 29 (+22 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-24 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,45 +72,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Harry Potter — 17/100
+### Will Smith's — 14/100
 
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
+**Event:** Will Smith's: How a controversial lift on 'Dancing With the Stars' and a reference to Will Smith's Oscars slap led to pro da
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Harry Potter harry potter: hogwarts legacy 2 missed a major opportunity with hbo's harry potter filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Officially Reveals Its — 22/100
-
-**Event:** Officially Reveals Its: Hogwarts Legacy 2 Officially Reveals Its Most Major Change Yet
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Officially Reveals Its officially reveals its: hogwarts legacy 2 officially reveals its most major change yet filings actually say — line by line — the other side of the fight
+> What the Will Smith's will smith's: nearly 30 years later, will smith’s beloved sci-fi franchise is coming to netflix filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Stephen Curry — 15/100
-
-**Event:** Stephen Curry: gets emotional about Klay Thompson's move to Miami Heat
-
-**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Stephen Curry stephen curry: plays through elbow injury as warriors lose to clippers filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
