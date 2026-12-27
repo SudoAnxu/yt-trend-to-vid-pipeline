@@ -1,0 +1,23 @@
+{
+  "runNo": 4562,
+  "at": "2026-12-27T08:01:17.596Z",
+  "rows": [
+    {
+      "event": "story-mason-thames",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 25,
+      "window": "closed"
+    },
+    {
+      "event": "story-out",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
