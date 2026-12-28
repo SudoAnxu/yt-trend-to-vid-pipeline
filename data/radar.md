@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4608 · Updated: 28/12/2026, 13:21:31 (Asia/Kolkata)
+Run #4609 · Updated: 28/12/2026, 13:53:21 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,47 +16,47 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Amazon Scores Big — 19/100
+### Jason Garrett — 24/100
 
-**Event:** Amazon Scores Big: in 2026 With Guy Ritchie's 8-Episode Reboot of a 139-Year-Old Franchise
+**Event:** Jason Garrett: to fill in for Cris Collinsworth for Raiders-Browns 'Sunday Night Football' game in Week 12
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Amazon Scores Big amazon scores big: in 2026 with guy ritchie's 8-episode reboot of a 139-year-old franchise filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Sam Elliott — 24/100
-
-**Event:** Sam Elliott: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 23 (+2 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Sam Elliott sam elliott: trending now filings actually say — line by line — the other side of the fight
+> What the Jason Garrett jason garrett: has a message for cowboys, jerry jones: go get mike tomlin - the athletic filings actually say — line by line — the other side of the fight
 
-**Competition:** 11 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Elliott Voiced One — 19/100
+### Jerry Jones — 21/100
 
-**Event:** Elliott Voiced One: Sam Elliott Voiced One Of TV's Most Beloved Safety Mascots
+**Event:** Jerry Jones: won't give George Pickens the contract he wants, and his future may lie outside the Cowboys
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (+10 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Elliott Voiced One elliott voiced one: sam elliott voiced one of tv's most beloved safety mascots filings actually say — line by line — the other side of the fight
+> What the Jerry Jones jerry jones: jason garrett has a message for cowboys, jerry jones: go get mike tomlin - the athletic filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### Mike Tomlin — 23/100
+
+**Event:** Mike Tomlin: Shows Off Minecraft City in New Video After Former Steelers HC's Viral Comments
+
+**Why now:** 2 source lane(s): trends, news · momentum 22 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Mike Tomlin mike tomlin: jason garrett has a message for cowboys, jerry jones: go get mike tomlin - the athletic filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
