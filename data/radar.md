@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4623 · Updated: 29/12/2026, 00:50:36 (Asia/Kolkata)
+Run #4624 · Updated: 29/12/2026, 01:00:18 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(38)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,21 +12,35 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Michael Hawkins — 20/100
+### Scott Split — 22/100
 
-**Event:** Michael Hawkins: TOMORROW?! Michael Hawkins Jr. & Pat McAfee Rumors HEATING UP for WVU Football
+**Event:** Scott Split: Zac Brown and Kendra Scott Split, Months After Greece Ceremony
 
-**Why now:** 2 source lane(s): trends, news · momentum 30 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Michael Hawkins michael hawkins: trending now filings actually say — line by line — the other side of the fight
+> What the Scott Split scott split: zac brown and kendra scott split, months after greece ceremony filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** RESEARCH
+
+### Michael Jai — 20/100
+
+**Event:** Michael Jai: 'GTA 6’ Actor Michael Jai White Says He Hasn't Played The Game, And Called Playing As A Grown Man “the Definit
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Michael Jai story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news
 
 **Status:** RESEARCH
 
@@ -44,19 +58,19 @@ Sources this run: trends(38)
 
 **Status:** ARCHIVED
 
-### Jerry Jeudy — 15/100
+### Michael Hawkins — 19/100
 
-**Event:** Jerry Jeudy: has disappeared from Browns offense: Five teams that could trade for WR
+**Event:** Michael Hawkins: TOMORROW?! Michael Hawkins Jr. & Pat McAfee Rumors HEATING UP for WVU Football
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jerry Jeudy story is a proxy fight about something bigger — the other side of the fight
+> What the Michael Hawkins michael hawkins: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 14 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 2.3h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
