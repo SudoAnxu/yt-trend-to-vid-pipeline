@@ -1,0 +1,16 @@
+{
+  "runNo": 4631,
+  "at": "2026-12-28T22:50:45.842Z",
+  "rows": [
+    {
+      "event": "story-aaron-sorkin",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 8,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
