@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4629 · Updated: 29/12/2026, 03:07:32 (Asia/Kolkata)
+Run #4630 · Updated: 29/12/2026, 03:18:03 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(38)
+Sources this run: trends(36)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,91 +12,77 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Julia Garner — 19/100
+### Justin Reid — 19/100
 
-**Event:** Julia Garner: "The Altruists" actor Julia Garner on surprising herself
+**Event:** Justin Reid: NFL trade deadline: 3 teams that could deal for Saints DB Justin Reid
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Julia Garner julia garner: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Victor Wembanyama — 22/100
-
-**Event:** Victor Wembanyama: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 14 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 12 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Victor Wembanyama story is a proxy fight about something bigger — the other side of the fight
+> What the Justin Reid justin reid: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Sean Elliott — 19/100
+### Michael Jordan's — 15/100
 
-**Event:** Sean Elliott: Spurs’ Sean Elliott doesn’t hold back in rant on Karl-Anthony Towns’ Wemby closeouts
+**Event:** Michael Jordan's: Ferrari 550 Maranello Sets Auction Record At $2.7 Million
+
+**Why now:** 1 source lane(s): news · momentum 11 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Michael Jordan's michael jordan's: michael jordan’s original air jordan is getting a new ’70s-inspired update you probably didn’t see coming story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news
+
+**Status:** ARCHIVED
+
+### William Gomes — 19/100
+
+**Event:** William Gomes: e a receção ao Nacional: «Tratamos todos os jogos como uma final e vamos entrar para ganhar»
 
 **Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Sean Elliott sean elliott: spurs’ sean elliott doesn’t hold back in rant on karl-anthony towns’ wemby closeouts filings actually say — line by line — the other side of the fight
+> What the William Gomes william gomes: e a receção ao nacional: «tratamos todos os jogos como uma final e vamos entrar para ganhar» filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Charles Barkley — 19/100
+### Julia Garner — 19/100
 
-**Event:** Charles Barkley: trending now
+**Event:** Julia Garner: "The Altruists" actor Julia Garner on surprising herself
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Charles Barkley charles barkley: ‘that’s a dirty play’: charles barkley calls out knicks’ kat for dangerous play on wemby filings actually say — line by line — the other side of the fight
+> What the Julia Garner julia garner: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Kate Middleton — 19/100
+### Mark Foster's — 19/100
 
-**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
+**Event:** Mark Foster's: Julia Garner and Mark Foster’s Romance Through the Years
 
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Kate Middleton kate middleton: did kate middleton break royal protocol with surprise beauty move on christmas? filings actually say — line by line — the part that was not supposed to be public
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Kate Goes — 19/100
-
-**Event:** Kate Goes: Princess Kate Goes Viral After Breach of Protol and Remarks During Christmas Day Appearance
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 64 · external momentum 17 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Kate Goes kate goes: princess kate goes viral after breach of protol and remarks during christmas day appearance story is actually a money story — the other side of the fight
+> What the Mark Foster's mark foster's: julia garner and mark foster’s romance through the years filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
