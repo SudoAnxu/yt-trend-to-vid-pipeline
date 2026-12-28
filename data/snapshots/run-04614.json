@@ -1,0 +1,16 @@
+{
+  "runNo": 4614,
+  "at": "2026-12-28T12:39:33.760Z",
+  "rows": [
+    {
+      "event": "story-mark-ingram",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 10,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
