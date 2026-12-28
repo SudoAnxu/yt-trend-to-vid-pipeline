@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4600 · Updated: 28/12/2026, 06:22:08 (Asia/Kolkata)
+Run #4601 · Updated: 28/12/2026, 06:58:53 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,91 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Ryan Fitzpatrick — 17/100
+### Austin Reaves — 17/100
 
-**Event:** Ryan Fitzpatrick: trending now
+**Event:** Austin Reaves: Matisse Thybulle Knows Guarding Luka Doncic & Austin Reaves In Practice Will Make Him Better
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 2 (-18 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Ryan Fitzpatrick ryan fitzpatrick: trending now filings actually say — line by line — the other side of the fight
+> What the Austin Reaves austin reaves: grizzlies vs lakers score updates, cam boozer, austin reaves highlights, tv channel filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### James Cook — 21/100
+### Trevor Lawrence — 24/100
 
-**Event:** James Cook: trending now
+**Event:** Trevor Lawrence: WATCH: Trevor Lawrence connects with Josh Cameron for TD vs Patriots
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-6 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+14 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The James Cook james cook: josh allen's ad-lib act leads to a chain moving reception for james cook | bills vs. broncos story is actually a money story — the other side of the fight
+> The Trevor Lawrence story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Josh Allen's — 19/100
+### Alex Singleton — 18/100
 
-**Event:** Josh Allen's: Wife, Hailee Steinfield, Announces Difficult Personal News Before Chargers-Bills
+**Event:** Alex Singleton: Former CFL star Alex Singleton has been 'the best backer in football for a long time': Broncos DC Vance Joseph
 
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Josh Allen's josh allen's: ad-lib act leads to a chain moving reception for james cook | bills vs. broncos story is actually a money story — the other side of the fight
+> The Alex Singleton story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news
+**Competition:** 3 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Noah Clowney — 20/100
+### Kate Beckinsale — 23/100
 
-**Event:** Noah Clowney: Knicks star Jalen Brunson leaves for locker room with apparent shoulder injury after collision with Nets' Noah
+**Event:** Kate Beckinsale: trending now
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Noah Clowney noah clowney: knicks star jalen brunson leaves for locker room with apparent shoulder injury after collision with nets' noah story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Harry Potter — 16/100
-
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
-
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 23 (+2 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Harry Potter harry potter: how many episodes in the first season of harry potter story is actually a money story — the other side of the fight
+> What the Kate Beckinsale kate beckinsale: returns to instagram with emotional message about grief & christmas after losing her parents filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Sean Mannion — 23/100
-
-**Event:** Sean Mannion: is still having a blast despite Eagles’ struggles
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Sean Mannion story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 5.9h · sources: news
+**Competition:** 4 videos in last 6h · TTS ≈ 4h · sources: trends, news
 
 **Status:** ARCHIVED
 
