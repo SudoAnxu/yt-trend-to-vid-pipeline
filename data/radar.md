@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4611 · Updated: 28/12/2026, 15:42:11 (Asia/Kolkata)
+Run #4612 · Updated: 28/12/2026, 16:04:54 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,9 +12,37 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
+
+### Will No — 25/100
+
+**Event:** Will No: Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Will No will no: elizabeth holmes’s longtime lawyers will no longer represent her filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Will Bring — 20/100
+
+**Event:** Will Bring: Earthquake Simulator Will Bring Magnitude 7.0 Shaking To LA
+
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Will Bring will bring: maps show 3 states where covid perijove will bring misery for christmas filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
 
 ### David Fincher — 17/100
 
