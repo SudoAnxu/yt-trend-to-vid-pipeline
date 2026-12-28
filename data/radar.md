@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4622 · Updated: 29/12/2026, 00:11:12 (Asia/Kolkata)
+Run #4623 · Updated: 29/12/2026, 00:50:36 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(39)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,11 +12,25 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Jay Glazer — 21/100
+### Michael Hawkins — 20/100
+
+**Event:** Michael Hawkins: TOMORROW?! Michael Hawkins Jr. & Pat McAfee Rumors HEATING UP for WVU Football
+
+**Why now:** 2 source lane(s): trends, news · momentum 30 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Michael Hawkins michael hawkins: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 10 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Jay Glazer — 22/100
 
 **Event:** Jay Glazer: Mike Tomlin Wouldn't Coach Jets for $82B, Says Jay Glazer, New Rumors on Kevin O'Connell Addressed
 
@@ -30,45 +44,17 @@ Sources this run: trends(39)
 
 **Status:** ARCHIVED
 
-### Michael Hawkins — 27/100
-
-**Event:** Michael Hawkins: TOMORROW?! Michael Hawkins Jr. & Pat McAfee Rumors HEATING UP for WVU Football
-
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Michael Hawkins michael hawkins: tomorrow?! michael hawkins jr. & pat mcafee rumors heating up for wvu football filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
 ### Jerry Jeudy — 15/100
 
 **Event:** Jerry Jeudy: has disappeared from Browns offense: Five teams that could trade for WR
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.9h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Jerry Jeudy story is a proxy fight about something bigger — the other side of the fight
 
 **Competition:** 14 videos in last 6h · TTS ≈ 6.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Robert De — 15/100
-
-**Event:** Robert De: Niro and partner Tiffany host Anupam Kher for lunch in the US, gift him a cap: ‘Fortunate to call you my frien
-
-**Why now:** 1 source lane(s): news · momentum 7 (-15 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Robert De robert de: niro's 3.5-hour gangster comeback officially sets new release filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: news
 
 **Status:** ARCHIVED
 
