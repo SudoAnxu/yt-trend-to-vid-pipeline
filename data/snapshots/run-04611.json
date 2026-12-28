@@ -1,0 +1,16 @@
+{
+  "runNo": 4611,
+  "at": "2026-12-28T10:12:11.646Z",
+  "rows": [
+    {
+      "event": "story-david-fincher",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 13,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
