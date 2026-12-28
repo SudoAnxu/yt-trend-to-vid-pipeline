@@ -1,0 +1,23 @@
+{
+  "runNo": 4626,
+  "at": "2026-12-28T20:39:57.962Z",
+  "rows": [
+    {
+      "event": "story-jay-glazer",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-kate-middleton",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
