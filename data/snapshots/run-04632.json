@@ -1,0 +1,16 @@
+{
+  "runNo": 4632,
+  "at": "2026-12-28T23:10:54.893Z",
+  "rows": [
+    {
+      "event": "story-hall-says-dexter",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

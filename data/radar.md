@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4631 · Updated: 29/12/2026, 04:20:46 (Asia/Kolkata)
+Run #4632 · Updated: 29/12/2026, 04:40:55 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -16,19 +16,19 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Aaron Sorkin — 19/100
+### Hall Says Dexter — 19/100
 
-**Event:** Aaron Sorkin: Officially Confirms ‘The Social Reckoning’ Was Changed Over Legal Concerns
+**Event:** Hall Says Dexter: Michael C. Hall Says Dexter Could Have Had One of TV's Best Finales If It Ended After Season 4
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Aaron Sorkin aaron sorkin: the protect college sports act is political theater aaron sorkin would be proud of filings actually say — line by line — the other side of the fight
+> What the Hall Says Dexter hall says dexter: michael c. hall says dexter could have had one of tv's best finales if it ended after season 4 filings actually say — line by line — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
