@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4615 · Updated: 28/12/2026, 19:06:56 (Asia/Kolkata)
+Run #4616 · Updated: 28/12/2026, 19:23:32 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,65 +12,79 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Joe Manganiello — 23/100
+### Jeff Ross — 32/100
 
-**Event:** Joe Manganiello: trending now
+**Event:** Jeff Ross: Exclusive | Comedian Jeff Ross got a life-changing surprise the day he also earned first Grammy nomination
 
-**Why now:** 2 source lane(s): trends, news · momentum 22 (-2 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Joe Manganiello joe manganiello: 10 sweet photos of joe manganiello and fiancée caitlin o’connor in honor of his 50th birthday story is actually a money story — the other side of the fight
-
-**Competition:** 10 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Will Become — 20/100
-
-**Event:** Will Become: ‘You’re So Wrong’: Gary Black Pushes Back on Tesla Bull’s Claim That Car Sales Will Become a ‘Rounding Error’ 
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 7 · risk 64 · external momentum 36 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Will Become will become: ‘you’re so wrong’: gary black pushes back on tesla bull’s claim that car sales will become a ‘rounding error’  story is actually a money story — the other side of the fight
+> What the Jeff Ross jeff ross: exclusive | comedian jeff ross got a life-changing surprise the day he also earned first grammy nomination filings actually say — line by line — the part that was not supposed to be public
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Ryan Gosling — 14/100
+### Emma Raducanu — 20/100
 
-**Event:** Ryan Gosling: star wars: starfighter
+**Event:** Emma Raducanu: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Ryan Gosling ryan gosling: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Ryan Gosling's — 18/100
-
-**Event:** Ryan Gosling's: Star Wars Starfighter Trailer Breaks a 49-Year-Old Franchise Tradition
-
-**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Ryan Gosling's story is a proxy fight about something bigger — the other side of the fight
+> The Emma Raducanu emma raducanu: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 7.2h · sources: news
+**Competition:** 5 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Micah Parsons — 20/100
+
+**Event:** Micah Parsons: No, Pack, no: Missing Micah Parsons, Green Bay ties grim NFL record -- and may currently be NFC's worst team
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Micah Parsons micah parsons: caleb williams trolls micah parsons filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### Oscar Piastri — 20/100
+
+**Event:** Oscar Piastri: Zak Brown gives stern warning to Lando Norris and Oscar Piastri after Singapore collision
+
+**Why now:** 1 source lane(s): news · momentum 31 (+13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Oscar Piastri oscar piastri: backed for surprising f1 team switch after 2027 season filings actually say — line by line — the other side of the fight
+
+**Competition:** 17 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Hurley Shares Cheeky — 21/100
+
+**Event:** Hurley Shares Cheeky: Elizabeth Hurley Shares Cheeky Christmas Photo Posing Nude in Front of the Tree
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Hurley Shares Cheeky hurley shares cheeky: elizabeth hurley shares cheeky christmas photo posing nude in front of the tree filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
