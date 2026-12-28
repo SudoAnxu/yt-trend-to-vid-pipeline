@@ -1,0 +1,30 @@
+{
+  "runNo": 4625,
+  "at": "2026-12-28T20:13:13.165Z",
+  "rows": [
+    {
+      "event": "story-kate-middleton",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-rose-bowl",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 29,
+      "window": "closed"
+    },
+    {
+      "event": "story-joe-mixon",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

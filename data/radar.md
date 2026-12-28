@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4624 · Updated: 29/12/2026, 01:00:18 (Asia/Kolkata)
+Run #4625 · Updated: 29/12/2026, 01:43:14 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(39)
 
@@ -12,65 +12,51 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Scott Split — 22/100
+### Kate Middleton — 19/100
 
-**Event:** Scott Split: Zac Brown and Kendra Scott Split, Months After Greece Ceremony
+**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Scott Split scott split: zac brown and kendra scott split, months after greece ceremony filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** RESEARCH
-
-### Michael Jai — 20/100
-
-**Event:** Michael Jai: 'GTA 6’ Actor Michael Jai White Says He Hasn't Played The Game, And Called Playing As A Grown Man “the Definit
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+6 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Michael Jai story is a proxy fight about something bigger — the other side of the fight
+> What the Kate Middleton kate middleton: signs that kate middleton was "overwhelmed" on christmas day walkabout amid viral clip scandal filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news
-
-**Status:** RESEARCH
-
-### Jay Glazer — 22/100
-
-**Event:** Jay Glazer: Mike Tomlin Wouldn't Coach Jets for $82B, Says Jay Glazer, New Rumors on Kevin O'Connell Addressed
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jay Glazer jay glazer: amon-ra st. brown doing all he can to play monday night vs. the giants, per jay glazer filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Michael Hawkins — 19/100
+### Rose Bowl — 18/100
 
-**Event:** Michael Hawkins: TOMORROW?! Michael Hawkins Jr. & Pat McAfee Rumors HEATING UP for WVU Football
+**Event:** Rose Bowl: or Fiesta Bowl? Here’s where Devon Dampier wants Utah to open the College Football Playoff.
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 29 (-2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Michael Hawkins michael hawkins: trending now filings actually say — line by line — the other side of the fight
+> The Rose Bowl rose bowl: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 2.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.6h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** BOOSTED
+
+### Joe Mixon — 25/100
+
+**Event:** Joe Mixon: Seahawks GM describes Jadarian Price’s injury prognosis--and looks at Joe Mixon
+
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-3 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Joe Mixon story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
+
+**Status:** ARCHIVED
 
 
 </details>
