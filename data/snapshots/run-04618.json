@@ -1,0 +1,16 @@
+{
+  "runNo": 4618,
+  "at": "2026-12-28T15:58:00.150Z",
+  "rows": [
+    {
+      "event": "story-jay-clayton",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 9,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
