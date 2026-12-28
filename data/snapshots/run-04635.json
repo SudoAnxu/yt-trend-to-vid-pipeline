@@ -1,0 +1,16 @@
+{
+  "runNo": 4635,
+  "at": "2026-12-28T23:53:11.772Z",
+  "rows": [
+    {
+      "event": "story-lance-taylor",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 18,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
