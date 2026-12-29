@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4661 · Updated: 29/12/2026, 17:00:52 (Asia/Kolkata)
+Run #4662 · Updated: 29/12/2026, 17:20:05 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,21 +12,21 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Michael Hawkins — 23/100
+### Michael Hawkins — 22/100
 
 **Event:** Michael Hawkins: TOMORROW?! Michael Hawkins Jr. & Pat McAfee Rumors HEATING UP for WVU Football
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-7 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4.8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Michael Hawkins story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 4.8h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 5.4h · sources: trends, news
 
 **Status:** RESEARCH
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Mike Hawkins: announces return to WVU in 2027
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -44,31 +44,17 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Andrew Shue — 16/100
+### Andrew Shue — 14/100
 
 **Event:** Andrew Shue: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Andrew Shue andrew shue: t.j. holmes’ ex defends marriage to andrew shue after gma scandal filings actually say — line by line — the other side of the fight
 
 **Competition:** 10 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jim Cramer — 28/100
-
-**Event:** Jim Cramer: Calls Elon Musk Acquiring Lower Frequency Spectrum 'HUGE' for SpaceX; Chamath Palihapitiya Says It's A 'Very B
-
-**Why now:** 2 source lane(s): news, trends · momentum 25 (+15 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jim Cramer jim cramer: calls major tech stock a 'buy, buy, buy' filings actually say — line by line — the other side of the fight
-
-**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
