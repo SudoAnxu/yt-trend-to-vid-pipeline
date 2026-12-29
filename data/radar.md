@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4653 · Updated: 29/12/2026, 10:18:31 (Asia/Kolkata)
+Run #4654 · Updated: 29/12/2026, 11:31:05 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,61 +16,61 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Anthony Edwards' — 13/100
+### Jack Black — 23/100
 
-**Event:** Anthony Edwards': One of Anthony Edwards’ most trusted voices
+**Event:** Jack Black: Dwayne Johnson, Jack Black and Danny DeVito in Final ‘Jumanji’ Photos (Exclusive)
 
-**Why now:** 2 source lane(s): news, trends · momentum 1 (-19 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 24 (+7 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Anthony Edwards' anthony edwards': anthony edwards filings actually say — line by line — the other side of the fight
+> The Jack Black story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
+
+**Status:** BOOSTED
+
+### Best Actress — 21/100
+
+**Event:** Best Actress: Why Zendaya Is Campaigning as Best Actress for Dune: Part 3 in the Upcoming Oscars Race
+
+**Why now:** 1 source lane(s): news · momentum 17 (-8 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Best Actress story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news
 
 **Status:** ARCHIVED
 
-### Jonathan Kuminga — 20/100
+### Mike Epps — 27/100
 
-**Event:** Jonathan Kuminga: trending now
+**Event:** Mike Epps: Said No to Druski’s Megachurch Comedy. Then Druski Called Back ‘With Some Money’
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jonathan Kuminga jonathan kuminga: timberwolves' jonathan kuminga exits game vs. warriors, later ruled out with shoulder injury filings actually say — line by line — the other side of the fight
-
-**Competition:** 17 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Warren Buffett — 18/100
-
-**Event:** Warren Buffett: Says Buy This Vanguard Index Fund -- It Could Turn $400 Per Month Into $820,000
-
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-8 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Warren Buffett warren buffett: called bank of america to invest $5 billion. the employee who answered didn’t believe it was him filings actually say — line by line — the number behind the headline
+> The Mike Epps mike epps: said no to druski’s megachurch comedy. then druski called back ‘with some money’ story is actually a money story — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Buffett Called Bank — 21/100
-
-**Event:** Buffett Called Bank: Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Hi
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 6 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Buffett Called Bank buffett called bank: warren buffett called bank of america to invest $5 billion. the employee who answered didn’t believe it was hi filings actually say — line by line — the number behind the headline
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 14 videos in last 6h · TTS ≈ 6.6h · sources: news
 
 **Status:** RESEARCH
+
+### Justin Hartley — 17/100
+
+**Event:** Justin Hartley: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Justin Hartley justin hartley: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
