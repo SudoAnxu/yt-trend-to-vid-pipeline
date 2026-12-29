@@ -1,0 +1,23 @@
+{
+  "runNo": 4637,
+  "at": "2026-12-29T00:16:29.173Z",
+  "rows": [
+    {
+      "event": "story-will-no",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-be",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
