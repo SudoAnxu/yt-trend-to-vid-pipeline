@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4684 · Updated: 30/12/2026, 03:24:03 (Asia/Kolkata)
+Run #4685 · Updated: 30/12/2026, 03:28:15 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
+
+### Jerry Jones' — 19/100
+
+**Event:** Jerry Jones': Troy Aikman questions Jerry Jones’ power: ‘The head coach has to have the biggest voice’
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Jerry Jones' jerry jones': troy aikman questions jerry jones’ power: ‘the head coach has to have the biggest voice’ story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
 
 ### Riley Green — 18/100
 
 **Event:** Riley Green: Kelly Clarkson Had a Shocking Reaction to a ‘Voice’ Contestant Who Couldn’t Stop Staring at Riley Green
 
-**Why now:** 2 source lane(s): news, trends · momentum 14 (-6 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,7 +44,21 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### John Fetterman — 18/100
+### Council Passes Budget — 19/100
+
+**Event:** Council Passes Budget: City Council Passes Budget After Weeks Of Political Infighting And Public Outcry
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Council Passes Budget council passes budget: city council passes budget after weeks of political infighting and public outcry filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### John Fetterman — 15/100
 
 **Event:** John Fetterman: trending now
 
