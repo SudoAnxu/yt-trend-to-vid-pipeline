@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4648 · Updated: 29/12/2026, 09:04:22 (Asia/Kolkata)
+Run #4649 · Updated: 29/12/2026, 09:24:34 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,29 +12,71 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Jordan Walsh — 22/100
+### Zoe Saldana — 19/100
+
+**Event:** Zoe Saldana: Pushes Taylor Sheridan to Change Lioness Finale
+
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Zoe Saldana zoe saldana: mara roszak’s red-carpet hair winners on zoe saldana, elle fanning and more story is actually a money story — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 9.6h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Emma Stone — 16/100
+
+**Event:** Emma Stone: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-6 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.8h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Emma Stone story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.8h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Zoe Salda — 22/100
+
+**Event:** Zoe Salda: ña Says She’s Not Ready to Join Another Taylor Sheridan Show for This Reason (Exclusive)
+
+**Why now:** 1 source lane(s): news · momentum 8 (+1 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Zoe Salda story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.7h · sources: news
+
+**Status:** ARCHIVED
+
+### Jordan Walsh — 20/100
 
 **Event:** Jordan Walsh: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 22 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Jordan Walsh jordan walsh: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Sam Merrill — 19/100
+### Sam Merrill — 17/100
 
 **Event:** Sam Merrill: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -48,41 +90,13 @@ Sources this run: trends(40)
 
 **Event:** Actor Was: Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Actor Was story is a proxy fight about something bigger — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** ARCHIVED
-
-### Charles Barkley — 21/100
-
-**Event:** Charles Barkley: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+6 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Charles Barkley story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Adam Silver — 17/100
-
-**Event:** Adam Silver: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Adam Silver story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
