@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4664 · Updated: 29/12/2026, 18:48:16 (Asia/Kolkata)
+Run #4665 · Updated: 29/12/2026, 19:22:35 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,51 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Michael Schumacher — 16/100
+### Brian Schottenheimer — 15/100
 
-**Event:** Michael Schumacher: Guenther Steiner says Fred Vasseur “regrets” signing Lewis Hamilton in Michael Schumacher comparison
+**Event:** Brian Schottenheimer: OK with Cowboys' players-only meeting panned by Mike Tomlin
 
-**Why now:** 2 source lane(s): news, trends · momentum 23 (+4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Michael Schumacher michael schumacher: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** KEPT
-
-### Lance Bottoms' — 22/100
-
-**Event:** Lance Bottoms': Keisha Lance Bottoms turns to familiar faces to help run Georgia government
-
-**Why now:** 2 source lane(s): news, trends · momentum 32 (+4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Lance Bottoms' lance bottoms': ticket information announced for keisha lance bottoms' historic inauguration at state farm arena filings actually say — line by line — the other side of the fight
+> What the Brian Schottenheimer brian schottenheimer: message nfc east filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Ryan Seacrest — 24/100
+### Eric Schmidt — 26/100
 
-**Event:** Ryan Seacrest: Fans React to Shocking Way He Eats His Pizza
+**Event:** Eric Schmidt: Google's former CEO Eric Schmidt says he got frightened by the 'non-stop answer' that a Chinese AI model
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 10 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Ryan Seacrest ryan seacrest: shares joyful christmas and birthday photos after emotional holiday last year filings actually say — line by line — the other side of the fight
+> The Eric Schmidt eric schmidt: google's former ceo eric schmidt says he got frightened by the 'non-stop answer' that a chinese ai model story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
