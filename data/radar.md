@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4655 · Updated: 29/12/2026, 12:58:38 (Asia/Kolkata)
+Run #4656 · Updated: 29/12/2026, 13:26:15 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,35 +12,91 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Christopher Nolan's — 14/100
+### Mark Ruffalo — 15/100
 
-**Event:** Christopher Nolan's: Matt Johnson Takes Shots at Christopher Nolan’s ‘Cold and Dead’ Films
+**Event:** Mark Ruffalo: blasts Paramount-Warner Bros. merger after judge clears $110B Hollywood deal
 
-**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Christopher Nolan's christopher nolan's: sci-fi masterpiece is leaving netflix ahead of historic theatrical release filings actually say — line by line — the other side of the fight
+> What the Mark Ruffalo mark ruffalo: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Diego County — 19/100
+### William Kennedy — 25/100
 
-**Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
+**Event:** William Kennedy: trending now
 
-**Why now:** 1 source lane(s): news · momentum 23 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-10 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Diego County diego county: el niño could bring heavy rain, flooding to san diego county story is actually a money story — the other side of the fight
+> What the William Kennedy william kennedy: novelist william kennedy, who made albany his muse, dies at 98 filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Billy Bob — 15/100
+
+**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
+
+**Why now:** 1 source lane(s): news · momentum 5 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Billy Bob billy bob: thornton officially reunites with ali larter in new look at taylor sheridan’s ‘landman’ season 3 filings actually say — line by line — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 4h · sources: news
+
+**Status:** ARCHIVED
+
+### Tom Felton — 19/100
+
+**Event:** Tom Felton: Advises New Draco Malfoy Actor Lox Pratt
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tom Felton story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Fans Say It's — 19/100
+
+**Event:** Fans Say It's: A First-Of-Its-Kind Oreo Just Hit Store Shelves—And Fans Say It’s a ‘GAME CHANGER’
+
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Fans Say It's fans say it's: 'draco woke up and chose paris fashion week': 'harry potter' fans say it's hard to hate hbo's malfoy who 'aura filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Michael Mann — 18/100
+
+**Event:** Michael Mann: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Michael Mann michael mann: ‘heat 2' delayed, again: michael mann now shooting march 22 story is actually a money story — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 8h · sources: trends, news
 
 **Status:** ARCHIVED
 
