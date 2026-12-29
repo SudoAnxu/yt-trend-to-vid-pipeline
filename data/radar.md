@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4660 · Updated: 29/12/2026, 15:43:09 (Asia/Kolkata)
+Run #4661 · Updated: 29/12/2026, 17:00:52 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,51 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Ashley Nic's — 19/100
+### Michael Hawkins — 23/100
 
-**Event:** Ashley Nic's: Blueface’s Baby Mama Trashes Ashley Nic’s Stuff Over ‘Talking Sh*t’
+**Event:** Michael Hawkins: TOMORROW?! Michael Hawkins Jr. & Pat McAfee Rumors HEATING UP for WVU Football
+
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-7 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4.8h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Michael Hawkins story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 12 videos in last 6h · TTS ≈ 4.8h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Mike Hawkins — 19/100
+
+**Event:** Mike Hawkins: announces return to WVU in 2027
 
 **Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Ashley Nic's ashley nic's: blueface’s baby mama trashes ashley nic’s stuff over ‘talking sh*t’ filings actually say — line by line — the other side of the fight
+> What the Mike Hawkins mike hawkins: announces return to wvu in 2027 filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
 
-### Sofia Vergara — 18/100
+### Andrew Shue — 16/100
 
-**Event:** Sofia Vergara: Heidi Klum kicks off Halloween with her kids, Sofia Vergara, more – Photos
+**Event:** Andrew Shue: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 4 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Sofia Vergara sofia vergara: trending now filings actually say — line by line — the other side of the fight
+> What the Andrew Shue andrew shue: t.j. holmes’ ex defends marriage to andrew shue after gma scandal filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 10 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Snell Reveals True — 19/100
+### Jim Cramer — 28/100
 
-**Event:** Snell Reveals True: Blake Snell Reveals True Feelings Over Tarik Skubal’s Departure
+**Event:** Jim Cramer: Calls Elon Musk Acquiring Lower Frequency Spectrum 'HUGE' for SpaceX; Chamath Palihapitiya Says It's A 'Very B
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 25 (+15 vs prev run) · spice 4 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Snell Reveals True snell reveals true: blake snell reveals true feelings over tarik skubal’s departure filings actually say — line by line — the other side of the fight
+> What the Jim Cramer jim cramer: calls major tech stock a 'buy, buy, buy' filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
