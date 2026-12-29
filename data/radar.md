@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4687 · Updated: 30/12/2026, 04:09:23 (Asia/Kolkata)
+Run #4688 · Updated: 30/12/2026, 04:16:36 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,63 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Carlos Robles — 31/100
+### Victor Wembanyama — 20/100
 
-**Event:** Carlos Robles: Muere el actor Carlos Robles (‘Águila Roja’) a los 46 años
+**Event:** Victor Wembanyama: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+10 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Carlos Robles story is a proxy fight about something bigger — the other side of the fight
+> The Victor Wembanyama story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Chris Hubbard — 18/100
+
+**Event:** Chris Hubbard: Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings
+
+**Why now:** 2 source lane(s): trends, news · momentum 13 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Chris Hubbard chris hubbard: out for season, but lions could get two ots back soon filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Russell Crowe — 13/100
+### Sean Combs — 17/100
 
-**Event:** Russell Crowe: and Leonardo DiCaprio’s CIA Thriller Officially Hits Apple TV
+**Event:** Sean Combs: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 15 (+6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Russell Crowe story is a proxy fight about something bigger — the other side of the fight
+> What the Sean Combs sean combs: gets new prison release date, federal bureau of prisons reveals filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 6.6h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Russell Crowe's — 20/100
+### Josh Allen — 15/100
 
-**Event:** Russell Crowe's: 2000 Classic, Ranked Among the 'Greatest Movies of All Time,' Is Coming to Netflix This Month
+**Event:** Josh Allen: injury
 
-**Why now:** 1 source lane(s): news · momentum 26 (+8 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Russell Crowe's story is a proxy fight about something bigger — the other side of the fight
+> What the Josh Allen josh allen: projected no. 1 overall pick draws comparisons to bills qb josh allen filings actually say — line by line — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 6.6h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Ray Dalio — 18/100
+### Will Drew — 19/100
 
-**Event:** Ray Dalio: warns humans have invented a ‘new species’ that could eclipse them as AI progresses
+**Event:** Will Drew: Mestemaker play in Pop-Tarts Bowl? What potential top NFL draft pick decided
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Ray Dalio ray dalio: warns humans have invented a ‘new species’ that could eclipse them as ai agents become increasingly autonomous story is actually a money story — the other side of the fight
+> The Will Drew story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 14 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
