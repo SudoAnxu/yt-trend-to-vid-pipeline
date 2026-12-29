@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4637 · Updated: 29/12/2026, 05:46:29 (Asia/Kolkata)
+Run #4638 · Updated: 29/12/2026, 05:52:15 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Will No: Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
