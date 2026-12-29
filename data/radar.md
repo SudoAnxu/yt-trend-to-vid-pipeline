@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4689 · Updated: 30/12/2026, 04:36:32 (Asia/Kolkata)
+Run #4690 · Updated: 30/12/2026, 05:23:45 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Billy Evans — 19/100
+### Nathan Fielder — 19/100
 
-**Event:** Billy Evans: Nathan Fielder Questions Elizabeth Holmes, Billy Evans in ‘You Can See Everything’ Trailer
+**Event:** Nathan Fielder: ‘You Can See Everything’ Trailer: Nathan Fielder Lives With Elizabeth Holmes, Makes Her Cry and Interrogates H
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Billy Evans billy evans: trending now filings actually say — line by line — the other side of the fight
+> What the Nathan Fielder nathan fielder: the enigmatic nathan fielder, co-director 'you can see everything' filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 19 videos in last 6h · TTS ≈ 2.3h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Chris Hubbard — 18/100
+### Paul Pierce — 20/100
 
-**Event:** Chris Hubbard: Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings
+**Event:** Paul Pierce: Accused of Withholding Cannabis Business Records
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Chris Hubbard chris hubbard: out for season, but lions could get two ots back soon filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** KEPT
-
-### Victor Wembanyama — 20/100
-
-**Event:** Victor Wembanyama: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 24 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Victor Wembanyama story is a proxy fight about something bigger — the other side of the fight
+> What the Paul Pierce paul pierce: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
