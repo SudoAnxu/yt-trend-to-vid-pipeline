@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4654 · Updated: 29/12/2026, 11:31:05 (Asia/Kolkata)
+Run #4655 · Updated: 29/12/2026, 12:58:38 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,35 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Jack Black — 23/100
+### Christopher Nolan's — 14/100
 
-**Event:** Jack Black: Dwayne Johnson, Jack Black and Danny DeVito in Final ‘Jumanji’ Photos (Exclusive)
+**Event:** Christopher Nolan's: Matt Johnson Takes Shots at Christopher Nolan’s ‘Cold and Dead’ Films
 
-**Why now:** 2 source lane(s): news, trends · momentum 24 (+7 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Jack Black story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
-
-**Status:** BOOSTED
-
-### Best Actress — 21/100
-
-**Event:** Best Actress: Why Zendaya Is Campaigning as Best Actress for Dune: Part 3 in the Upcoming Oscars Race
-
-**Why now:** 1 source lane(s): news · momentum 17 (-8 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Best Actress story is a proxy fight about something bigger — the other side of the fight
+> What the Christopher Nolan's christopher nolan's: sci-fi masterpiece is leaving netflix ahead of historic theatrical release filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** ARCHIVED
 
-### Mike Epps — 27/100
+### Diego County — 19/100
 
-**Event:** Mike Epps: Said No to Druski’s Megachurch Comedy. Then Druski Called Back ‘With Some Money’
+**Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
 
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Mike Epps mike epps: said no to druski’s megachurch comedy. then druski called back ‘with some money’ story is actually a money story — the number behind the headline
-
-**Competition:** 14 videos in last 6h · TTS ≈ 6.6h · sources: news
-
-**Status:** RESEARCH
-
-### Justin Hartley — 17/100
-
-**Event:** Justin Hartley: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 23 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Justin Hartley justin hartley: trending now filings actually say — line by line — the other side of the fight
+> The Diego County diego county: el niño could bring heavy rain, flooding to san diego county story is actually a money story — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: news
 
 **Status:** ARCHIVED
 
