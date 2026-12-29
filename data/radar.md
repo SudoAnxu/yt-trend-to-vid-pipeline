@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4647 · Updated: 29/12/2026, 08:35:32 (Asia/Kolkata)
+Run #4648 · Updated: 29/12/2026, 09:04:22 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -12,21 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Josh Allen — 18/100
+### Jordan Walsh — 22/100
 
-**Event:** Josh Allen: injury
+**Event:** Jordan Walsh: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Josh Allen story is a proxy fight about something bigger — the other side of the fight
+> What the Jordan Walsh jordan walsh: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Sam Merrill — 19/100
+
+**Event:** Sam Merrill: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Sam Merrill sam merrill: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Actor Was — 24/100
+
+**Event:** Actor Was: Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Actor Was story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** ARCHIVED
+
+### Charles Barkley — 21/100
+
+**Event:** Charles Barkley: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+6 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Charles Barkley story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Adam Silver — 17/100
+
+**Event:** Adam Silver: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Adam Silver story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
