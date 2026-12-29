@@ -1,0 +1,23 @@
+{
+  "runNo": 4682,
+  "at": "2026-12-29T21:24:59.662Z",
+  "rows": [
+    {
+      "event": "story-could-make-major",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-luis-javier",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 18,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
