@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4652 · Updated: 29/12/2026, 10:04:06 (Asia/Kolkata)
+Run #4653 · Updated: 29/12/2026, 10:18:31 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,71 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Brandon Williams — 19/100
+### Anthony Edwards' — 13/100
 
-**Event:** Brandon Williams: trending now
+**Event:** Anthony Edwards': One of Anthony Edwards’ most trusted voices
 
-**Why now:** 2 source lane(s): trends, news · momentum 21 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Brandon Williams brandon williams: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 12 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Warren Buffett — 22/100
-
-**Event:** Warren Buffett: Says Buy This Vanguard Index Fund -- It Could Turn $400 Per Month Into $820,000
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 1 (-19 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Warren Buffett warren buffett: in 2005, an indiana rv maker went to omaha to sell his company. warren buffett told him to name his own salary filings actually say — line by line — the number behind the headline
+> What the Anthony Edwards' anthony edwards': anthony edwards filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Steve Young — 18/100
-
-**Event:** Steve Young: Hall of Famer Steve Young explains how 49ers should approach NFL trade deadline
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Steve Young steve young: reveals what led to 49ers loss to the chiefs filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Cody Williams — 16/100
-
-**Event:** Cody Williams: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-26 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Cody Williams cody williams: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jonathan Kuminga — 19/100
+### Jonathan Kuminga — 20/100
 
 **Event:** Jonathan Kuminga: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -85,6 +43,34 @@ Sources this run: trends(40)
 **Competition:** 17 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
+
+### Warren Buffett — 18/100
+
+**Event:** Warren Buffett: Says Buy This Vanguard Index Fund -- It Could Turn $400 Per Month Into $820,000
+
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-8 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Warren Buffett warren buffett: called bank of america to invest $5 billion. the employee who answered didn’t believe it was him filings actually say — line by line — the number behind the headline
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Buffett Called Bank — 21/100
+
+**Event:** Buffett Called Bank: Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Hi
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 6 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Buffett Called Bank buffett called bank: warren buffett called bank of america to invest $5 billion. the employee who answered didn’t believe it was hi filings actually say — line by line — the number behind the headline
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
