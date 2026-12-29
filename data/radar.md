@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4645 · Updated: 29/12/2026, 08:02:21 (Asia/Kolkata)
+Run #4646 · Updated: 29/12/2026, 08:20:29 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -12,29 +12,71 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Plays Host — 19/100
+### Josh Allen — 18/100
 
-**Event:** Plays Host: Big Blue Preview: No. 5/5 Kentucky Plays Host to Kent State on Monday at 3 p.m. ET
+**Event:** Josh Allen: injury
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 18 (+10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Plays Host plays host: big blue preview: no. 5/5 kentucky plays host to kent state on monday at 3 p.m. et filings actually say — line by line — the other side of the fight
+> The Josh Allen story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### Rose Bowl — 16/100
+
+**Event:** Rose Bowl: or Fiesta Bowl? Here’s where Devon Dampier wants Utah to open the College Football Playoff.
+
+**Why now:** 2 source lane(s): news, trends · momentum 22 (-7 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Rose Bowl rose bowl: organizers say safety top of mind with heavy rain expected for game story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** BOOSTED
+
+### Max Streaming — 19/100
+
+**Event:** Max Streaming: paramount+ hbo max streaming combination
+
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Max Streaming situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Robert Pattinson's — 15/100
+
+**Event:** Robert Pattinson's: Pierce Brosnan reacts to Robert Pattinson's casting as James Bond
+
+**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Robert Pattinson's robert pattinson's: new anti-batman crime thriller based on a true story sets hbo max release date filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
 
 ### Ben Johnson — 15/100
 
 **Event:** Ben Johnson: and Nick Sirianni face off in Monday's unapologetic bowl | Mike Sielski
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 6 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,59 +86,31 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
+### Logan Jones — 22/100
+
+**Event:** Logan Jones: Bears center Logan Jones draws praise after first NFL start
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Logan Jones story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 5.3h · sources: news
+
+**Status:** RESEARCH
+
 ### Ben Johnson's — 19/100
 
 **Event:** Ben Johnson's: Bears Bits: Ben Johnson's Screen Game Frustration, Booker Down to the Wire, and a 1948 Flashback
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Ben Johnson's ben johnson's: surprising personnel decision could have enormous postseason implications filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
-
-### Mitchell Robinson — 17/100
-
-**Event:** Mitchell Robinson: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Mitchell Robinson mitchell robinson: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 18 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Harry Potter — 14/100
-
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
-
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Harry Potter harry potter: when does the next harry potter come out filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Chris Hubbard — 20/100
-
-**Event:** Chris Hubbard: Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Chris Hubbard chris hubbard: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
 
 **Status:** RESEARCH
 
