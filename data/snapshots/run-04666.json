@@ -1,0 +1,16 @@
+{
+  "runNo": 4666,
+  "at": "2026-12-29T14:46:34.464Z",
+  "rows": [
+    {
+      "event": "story-jim-cramer",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 9,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
