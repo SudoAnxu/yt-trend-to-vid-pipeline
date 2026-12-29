@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4656 · Updated: 29/12/2026, 13:26:15 (Asia/Kolkata)
+Run #4657 · Updated: 29/12/2026, 13:59:45 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -16,11 +16,25 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Sofia Vergara — 22/100
+
+**Event:** Sofia Vergara: Heidi Klum kicks off Halloween with her kids, Sofia Vergara, more – Photos
+
+**Why now:** 2 source lane(s): news, trends · momentum 23 (+4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Sofia Vergara sofia vergara: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
 ### Mark Ruffalo — 15/100
 
 **Event:** Mark Ruffalo: blasts Paramount-Warner Bros. merger after judge clears $110B Hollywood deal
 
-**Why now:** 2 source lane(s): news, trends · momentum 7 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 7 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -34,21 +48,21 @@ Sources this run: trends(40)
 
 **Event:** William Kennedy: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-10 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the William Kennedy william kennedy: novelist william kennedy, who made albany his muse, dies at 98 filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Billy Bob — 15/100
+### Billy Bob — 16/100
 
 **Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
 
-**Why now:** 1 source lane(s): news · momentum 5 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 7 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -58,45 +72,31 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Tom Felton — 19/100
+### Tom Felton — 16/100
 
 **Event:** Tom Felton: Advises New Draco Malfoy Actor Lox Pratt
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Tom Felton story is a proxy fight about something bigger — the other side of the fight
+> What the Tom Felton tom felton: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 11 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 14 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Fans Say It's — 19/100
+### Harry Potter — 15/100
 
-**Event:** Fans Say It's: A First-Of-Its-Kind Oreo Just Hit Store Shelves—And Fans Say It’s a ‘GAME CHANGER’
+**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
 
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Fans Say It's fans say it's: 'draco woke up and chose paris fashion week': 'harry potter' fans say it's hard to hate hbo's malfoy who 'aura filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Michael Mann — 18/100
-
-**Event:** Michael Mann: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+4 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Michael Mann michael mann: ‘heat 2' delayed, again: michael mann now shooting march 22 story is actually a money story — the other side of the fight
+> The Harry Potter harry potter: fans praise new draco malfoy actor lox pratt for capturing the character's trademark arrogance story is actually a money story — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 8h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
