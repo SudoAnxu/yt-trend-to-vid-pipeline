@@ -1,0 +1,16 @@
+{
+  "runNo": 4678,
+  "at": "2026-12-29T20:16:29.720Z",
+  "rows": [
+    {
+      "event": "story-barry-cutler",
+      "alert": "ARCHIVE",
+      "opportunity": 32,
+      "momentum": 36,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
