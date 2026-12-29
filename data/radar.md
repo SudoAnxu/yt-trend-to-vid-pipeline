@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4669 · Updated: 29/12/2026, 21:46:29 (Asia/Kolkata)
+Run #4670 · Updated: 29/12/2026, 22:13:46 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,15 +12,43 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (7)
 
 <details><summary>show</summary>
 
-### Sean Murray — 21/100
+### Mike Waltz — 12/100
+
+**Event:** Mike Waltz: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mike Waltz mike waltz: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Crawford Gets Offered — 19/100
+
+**Event:** Crawford Gets Offered: Terence Crawford Gets Offered Historic 6th-Division Title Shot
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Crawford Gets Offered crawford gets offered: terence crawford gets offered historic 6th-division title shot filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Sean Murray — 18/100
 
 **Event:** Sean Murray: ‘NCIS’ Star Sean Murray Admits He’s Considered Leaving the Show and Reveals Why He’s Stayed for 500 Episodes (
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+10 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (-10 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,17 +58,31 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Matt Dinniman — 20/100
+### Star Addresses Potential — 21/100
+
+**Event:** Star Addresses Potential: ‘NCIS’ Star Addresses Potential Exit After 500 Episodes
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Star Addresses Potential story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
+
+### Matt Dinniman — 19/100
 
 **Event:** Matt Dinniman: new book release
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 24 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Matt Dinniman matt dinniman: new book release filings actually say — line by line — the other side of the fight
 
-**Competition:** 7 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+**Competition:** 7 videos in last 6h · TTS ≈ 2.3h · sources: trends, news
 
 **Status:** KEPT
 
@@ -48,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Carl Book: Matt Dinniman Confirms New Release Coming Ahead of Dungeon Crawler Carl Book 9
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -58,19 +100,19 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Will Get — 19/100
+### Matt Dinniman's — 18/100
 
-**Event:** Will Get: Musk Says Tesla’s Real-World AI Will Get Smarter by “About an Order of Magnitude per Year”
+**Event:** Matt Dinniman's: Matt Dinniman’s Next Paperback Release Is Available For Pre-Order Now
 
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Will Get will get: emilie kiser reveals if she will get rid of pool after son trigg’s death, hints family almost moved filings actually say — line by line — the other side of the fight
+> The Matt Dinniman's matt dinniman's: matt dinniman’s next paperback release is available for pre-order now story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
