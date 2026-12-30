@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4691 · Updated: 30/12/2026, 05:28:55 (Asia/Kolkata)
+Run #4692 · Updated: 30/12/2026, 06:22:49 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,35 +12,21 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Nathan Fielder — 17/100
+### Victor Wembanyama — 15/100
 
-**Event:** Nathan Fielder: ‘You Can See Everything’ Trailer: Nathan Fielder Lives With Elizabeth Holmes, Makes Her Cry and Interrogates H
+**Event:** Victor Wembanyama: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Nathan Fielder nathan fielder: the enigmatic nathan fielder, co-director 'you can see everything' filings actually say — line by line — the other side of the fight
-
-**Competition:** 19 videos in last 6h · TTS ≈ 2.3h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Paul Pierce — 17/100
-
-**Event:** Paul Pierce: Accused of Withholding Cannabis Business Records
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-9 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Paul Pierce paul pierce: trending now filings actually say — line by line — the other side of the fight
+> The Victor Wembanyama victor wembanyama: grizzlies await victor wembanyama update before spurs rematch story is actually a money story — the other side of the fight
 
-**Competition:** 14 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
