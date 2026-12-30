@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4730 · Updated: 31/12/2026, 02:20:21 (Asia/Kolkata)
+Run #4731 · Updated: 31/12/2026, 02:31:05 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -16,11 +16,11 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Pedro Pascal — 24/100
+### Pedro Pascal — 25/100
 
 **Event:** Pedro Pascal: We’re Dangerously Close to Another #OscarsSoWhite Year. Can Zendaya, Colman Domingo, Pedro Pascal and More Pre
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (+3 vs prev run) · spice 14 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
