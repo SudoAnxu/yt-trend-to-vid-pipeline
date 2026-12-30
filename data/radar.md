@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4701 · Updated: 30/12/2026, 10:34:13 (Asia/Kolkata)
+Run #4702 · Updated: 30/12/2026, 12:25:04 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -16,73 +16,73 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Joel Embiid — 15/100
+### Alex Garland — 22/100
 
-**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
+**Event:** Alex Garland: invited his Elden Ring cast over to watch him play Elden Ring
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Joel Embiid joel embiid: jaylen brown out, lebron james and joel embiid available for sixers-kings story is actually a money story — the other side of the fight
+> What the Alex Garland alex garland: invited his elden ring cast over to watch him play elden ring filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Ryan Gosling — 19/100
+
+**Event:** Ryan Gosling: star wars: starfighter
+
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+10 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Ryan Gosling story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Zach Lavine — 17/100
+### Aaron Taylor — 17/100
 
-**Event:** Zach Lavine: trending now
+**Event:** Aaron Taylor: johnson
 
 **Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Zach Lavine zach lavine: trending now filings actually say — line by line — the other side of the fight
+> What the Aaron Taylor aaron taylor: johnson filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** ARCHIVED
 
-### Nicholas Hoult — 13/100
+### Robert Eggers' — 15/100
 
-**Event:** Nicholas Hoult: trending now
+**Event:** Robert Eggers': Robert Eggers’ ‘Werwulf’: First Reactions
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Nicholas Hoult nicholas hoult: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### David Corenswet — 17/100
-
-**Event:** David Corenswet: ‘Mr. Irrelevant’ Co-Stars David Corenswet & Isabel May Kick Off Press Tour Early with MTV VMAs 2026 Appearance
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the David Corenswet david corenswet: ‘f—ing chaotic’: man of tomorrow’s ‘bigger’ action scenes get awesome david corenswet tease filings actually say — line by line — the other side of the fight
+> What the Robert Eggers' robert eggers': aaron taylor-johnson spent three and a half months preparing for one shot in robert eggers' 'werwulf' filings actually say — line by line — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
 
-**Status:** ARCHIVED
+**Status:** KEPT
 
-### Jose Weather — 18/100
+### Michael Jordan — 16/100
 
-**Event:** Jose Weather: san jose weather
+**Event:** Michael Jordan: "Isn't that wild?!" – Michael Jordan explained why Clyde Drexler was an easier opponent than Reggie Miller and
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jose Weather jose weather: san jose weather story is actually a money story — the other side of the fight
+> What the Michael Jordan michael jordan: “mike played 82 at age 40” - clippers fan heckles lebron james with michael jordan comparison filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news, trends
 
 **Status:** ARCHIVED
 
