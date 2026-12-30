@@ -1,0 +1,37 @@
+{
+  "runNo": 4697,
+  "at": "2026-12-30T02:24:49.974Z",
+  "rows": [
+    {
+      "event": "story-diego-state",
+      "alert": "ARCHIVE",
+      "opportunity": 24,
+      "momentum": 20,
+      "window": "closed"
+    },
+    {
+      "event": "story-joel-embiid",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-michelle-randolph",
+      "alert": "ARCHIVE",
+      "opportunity": 27,
+      "momentum": 24,
+      "window": "closed"
+    },
+    {
+      "event": "story-andrew-wiggins-",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 18,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

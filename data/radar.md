@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4696 · Updated: 30/12/2026, 07:34:05 (Asia/Kolkata)
+Run #4697 · Updated: 30/12/2026, 07:54:50 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,35 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Dylan Raiola — 24/100
+### Diego State — 24/100
 
-**Event:** Dylan Raiola: Oregon QB Dante Moore ruled out vs. UCLA; Dylan Raiola to start
+**Event:** Diego State: San Diego State vs. Fresno State live stream, where to watch online, CBS Sports Network channel finder, odds
 
-**Why now:** 2 source lane(s): news, trends · momentum 23 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 20 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Dylan Raiola dylan raiola: trending now story is actually a money story — the other side of the fight
+> What the Diego State diego state: san diego state vs ucla prediction, picks & odds | 29 dec 2026 filings actually say — line by line — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 8.3h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jason Kidd — 22/100
+### Joel Embiid — 16/100
 
-**Event:** Jason Kidd: trending now
+**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jason Kidd jason kidd: trending now filings actually say — line by line — the other side of the fight
+> What the Joel Embiid joel embiid: jaylen brown out, lebron james and joel embiid questionable for sixers-kings filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Michelle Randolph — 27/100
+
+**Event:** Michelle Randolph: ‘Chad Powers’ Star Glen Powell and Michelle Randolph Step Out for Rare Public Date Night at Texas-Tennessee Sh
+
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+17 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Michelle Randolph michelle randolph: glen powell spotted on weekend coffee date with girlfriend michelle randolph (photos) filings actually say — line by line — the other side of the fight
+
+**Competition:** 12 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Andrew Wiggins' — 19/100
+
+**Event:** Andrew Wiggins': Andrew Wiggins’ Decline Has Created A $64 Million Problem For The Miami Heat
+
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Andrew Wiggins' story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** ARCHIVED
 
