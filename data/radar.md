@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4724 · Updated: 31/12/2026, 00:07:25 (Asia/Kolkata)
+Run #4725 · Updated: 31/12/2026, 00:21:33 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,7 +16,35 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Adam Schefter — 17/100
+### Alex Golesh — 24/100
+
+**Event:** Alex Golesh: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Alex Golesh alex golesh: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
+
+### Hybrid Shines Brightly — 19/100
+
+**Event:** Hybrid Shines Brightly: Seventh-Gen 2028 Honda CR-V Hybrid Shines Brightly in CGI Way Ahead of the Official Introduction
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Hybrid Shines Brightly hybrid shines brightly: seventh-gen 2028 honda cr-v hybrid shines brightly in cgi way ahead of the official introduction filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Adam Schefter — 18/100
 
 **Event:** Adam Schefter: trending now
 
@@ -30,11 +58,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Larry Johnson — 18/100
+### Larry Johnson — 17/100
 
 **Event:** Larry Johnson: ohio state
 
-**Why now:** 2 source lane(s): trends, news · momentum 24 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -48,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Rose Depp: lily rose depp
 
-**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · external momentum 11 below 45 — watching, not striking
+**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · external momentum 10 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -62,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Robert Eggers: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -71,34 +99,6 @@ Sources this run: trends(40)
 **Competition:** 14 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Kate Middleton — 19/100
-
-**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
-
-**Why now:** 2 source lane(s): news, trends · momentum 16 (-1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Kate Middleton kate middleton: did kate middleton break royal protocol with surprise beauty move on christmas? story is actually a money story — the part that was not supposed to be public
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Kate Broke One — 19/100
-
-**Event:** Kate Broke One: Princess Kate Broke One of Queen Elizabeth's Biggest Royal Style and Beauty Rules on Christmas Day
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Kate Broke One kate broke one: princess kate broke one of queen elizabeth's biggest royal style and beauty rules on christmas day filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
