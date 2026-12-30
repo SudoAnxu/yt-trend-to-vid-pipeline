@@ -1,0 +1,23 @@
+{
+  "runNo": 4738,
+  "at": "2026-12-30T23:55:26.671Z",
+  "rows": [
+    {
+      "event": "story-justin-gaethje",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-larry-johnson",
+      "alert": "ARCHIVE",
+      "opportunity": 12,
+      "momentum": 3,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
