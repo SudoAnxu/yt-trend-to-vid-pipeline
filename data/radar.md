@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4727 · Updated: 31/12/2026, 01:31:05 (Asia/Kolkata)
+Run #4728 · Updated: 31/12/2026, 01:54:11 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,65 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Jonah Jackson — 20/100
-
-**Event:** Jonah Jackson: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jonah Jackson jonah jackson: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Ben Johnson — 19/100
-
-**Event:** Ben Johnson: and Nick Sirianni face off in Monday's unapologetic bowl | Mike Sielski
-
-**Why now:** 2 source lane(s): news, trends · momentum 19 (+13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Ben Johnson story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 7.7h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Marcus Rashford — 22/100
+### Marcus Rashford — 12/100
 
 **Event:** Marcus Rashford: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (-6 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-21 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Marcus Rashford marcus rashford: trending now filings actually say — line by line — the other side of the fight
+> What the Marcus Rashford marcus rashford: bruno fernandes and marcus rashford make history as man utd duo break premier league record in nottingham fore filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
-**Status:** BOOSTED
+**Status:** ARCHIVED
 
-### Hybrid Shines Brightly — 19/100
+### Sam Leavitt — 18/100
 
-**Event:** Hybrid Shines Brightly: Seventh-Gen 2028 Honda CR-V Hybrid Shines Brightly in CGI Way Ahead of the Official Introduction
+**Event:** Sam Leavitt: trending now
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-8 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Hybrid Shines Brightly hybrid shines brightly: seventh-gen 2028 honda cr-v hybrid shines brightly in cgi way ahead of the official introduction filings actually say — line by line — the other side of the fight
+> What the Sam Leavitt sam leavitt: speculation is sign tennessee football is thinking big | adams filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 12 videos in last 6h · TTS ≈ 4h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### Josh Heupel — 16/100
+
+**Event:** Josh Heupel: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Josh Heupel josh heupel: the four options josh heupel has for tennessee quarterback position in 2027 filings actually say — line by line — the other side of the fight
+
+**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
