@@ -1,0 +1,23 @@
+{
+  "runNo": 4716,
+  "at": "2026-12-30T15:26:00.712Z",
+  "rows": [
+    {
+      "event": "story-michael-burry",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 23,
+      "window": "closed"
+    },
+    {
+      "event": "story-kate-middleton",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
