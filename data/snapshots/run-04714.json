@@ -1,0 +1,23 @@
+{
+  "runNo": 4714,
+  "at": "2026-12-30T14:38:25.554Z",
+  "rows": [
+    {
+      "event": "story-late-singer",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-kate-gosselin",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
