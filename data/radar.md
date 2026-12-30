@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4731 · Updated: 31/12/2026, 02:31:05 (Asia/Kolkata)
+Run #4732 · Updated: 31/12/2026, 03:05:00 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,21 +12,35 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Pedro Pascal — 25/100
+### Anthony Davis — 20/100
 
-**Event:** Pedro Pascal: We’re Dangerously Close to Another #OscarsSoWhite Year. Can Zendaya, Colman Domingo, Pedro Pascal and More Pre
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
 
-**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 9 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+7 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Pedro Pascal story is a proxy fight about something bigger — the other side of the fight
+> The Anthony Davis filing that will matter in six months — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 10.4h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Will Play — 19/100
+
+**Event:** Will Play: Chargers-Broncos Week 5 Inactives: Ladd McConkey Will Play Against Denver
+
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Will Play will play: banged up jordan castell will play in bowl game filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
