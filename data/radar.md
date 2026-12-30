@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4728 · Updated: 31/12/2026, 01:54:11 (Asia/Kolkata)
+Run #4729 · Updated: 31/12/2026, 02:01:56 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(39)
 
@@ -16,11 +16,11 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Marcus Rashford — 12/100
+### Marcus Rashford — 13/100
 
 **Event:** Marcus Rashford: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-21 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,25 +30,25 @@ Sources this run: trends(39)
 
 **Status:** ARCHIVED
 
-### Sam Leavitt — 18/100
+### Sam Leavitt — 19/100
 
 **Event:** Sam Leavitt: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 10 (-8 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Sam Leavitt sam leavitt: speculation is sign tennessee football is thinking big | adams filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 12 videos in last 6h · TTS ≈ 4h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Josh Heupel — 16/100
+### Josh Heupel — 17/100
 
 **Event:** Josh Heupel: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
