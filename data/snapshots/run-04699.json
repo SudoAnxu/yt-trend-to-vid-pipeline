@@ -1,0 +1,23 @@
+{
+  "runNo": 4699,
+  "at": "2026-12-30T03:15:25.126Z",
+  "rows": [
+    {
+      "event": "story-tiffany-haddish",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 25,
+      "window": "closed"
+    },
+    {
+      "event": "story-noah-wyle",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 5,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

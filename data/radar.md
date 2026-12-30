@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4698 · Updated: 30/12/2026, 08:25:03 (Asia/Kolkata)
+Run #4699 · Updated: 30/12/2026, 08:45:25 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,77 +12,35 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Jon Bernthal — 18/100
+### Tiffany Haddish — 23/100
 
-**Event:** Jon Bernthal: trending now
+**Event:** Tiffany Haddish: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jon Bernthal story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Jon Bernthal's — 17/100
-
-**Event:** Jon Bernthal's: Brad Pitt, Jon Bernthal’s ‘Fury’ climbs Apple TV chart
-
-**Why now:** 1 source lane(s): news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Jon Bernthal's story is a proxy fight about something bigger — the other side of the fight
+> What the Tiffany Haddish tiffany haddish: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 7.2h · sources: news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Christopher Nolan's — 14/100
+### Noah Wyle — 18/100
 
-**Event:** Christopher Nolan's: Matt Johnson Takes Shots at Christopher Nolan’s ‘Cold and Dead’ Films
+**Event:** Noah Wyle: ‘The Pitt’ Star Noah Wyle Mourns Heartbreaking Family Loss: ‘Devastated’
 
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Christopher Nolan's story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: news
-
-**Status:** ARCHIVED
-
-### Michael Porter — 14/100
-
-**Event:** Michael Porter: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-19 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Michael Porter michael porter: dynasty basketball stock watch: baba miller rises, michael porter jr. falls filings actually say — line by line — the other side of the fight
+> What the Noah Wyle noah wyle: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 17 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Anthony Davis — 14/100
-
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
-
-**Why now:** 2 source lane(s): trends, news · momentum 4 (-13 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Anthony Davis anthony davis: traded to warriors filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 13 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
