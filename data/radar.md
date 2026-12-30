@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4709 · Updated: 30/12/2026, 16:56:37 (Asia/Kolkata)
+Run #4710 · Updated: 30/12/2026, 17:40:30 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,49 +12,63 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Anthony Hill — 19/100
+### Jonathan Haight — 16/100
 
-**Event:** Anthony Hill: Titans' Anthony Hill Jr. having impressive rookie campaign
+**Event:** Jonathan Haight: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Anthony Hill anthony hill: trending now filings actually say — line by line — the other side of the fight
+> The Jonathan Haight jonathan haight: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 3.4h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: trends
+
+**Status:** RESEARCH
+
+### Joel Embiid — 15/100
+
+**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
+
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Joel Embiid joel embiid: jaylen brown out, lebron james and joel embiid available for sixers-kings story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Robert Saleh's — 25/100
+### Amy Robach — 22/100
 
-**Event:** Robert Saleh's: Hot Topics From Titans HC Robert Saleh's Zoom Call on Monday
+**Event:** Amy Robach: and T.J. Holmes' Exes Andrew Shue, Marilee Fiebig Are Engaged
 
-**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 11 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Robert Saleh's robert saleh's: how robert saleh’s gamesmanship led to concussion check for titans linebacker - the athletic filings actually say — line by line — the other side of the fight
+> The Amy Robach situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 1 videos in last 6h · TTS ≈ 5.4h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Kate Middleton — 17/100
+### Andrew Shue — 22/100
 
-**Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
+**Event:** Andrew Shue: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 16 (+11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Kate Middleton kate middleton: what did kate middleton say to georgina sperling at sandringham? a breakdown of the viral exchange. filings actually say — line by line — the other side of the fight
+> The Andrew Shue situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 10 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
