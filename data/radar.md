@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4694 · Updated: 30/12/2026, 06:55:51 (Asia/Kolkata)
+Run #4695 · Updated: 30/12/2026, 07:20:07 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,37 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Louis Blues — 23/100
+### Irving Blockbuster — 19/100
 
-**Event:** Louis Blues: Projected Lineup: Oct. 8 vs. San Jose | St. Louis Blues
+**Event:** Irving Blockbuster: A New Kyrie Irving Blockbuster NBA Trade Idea
 
-**Why now:** 2 source lane(s): news, trends · momentum 22 (+5 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Louis Blues louis blues: st louis blues vs colorado avalanche prediction, picks & odds | 29 dec 2026 filings actually say — line by line — the other side of the fight
+> The Irving Blockbuster story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+
+**Status:** RESEARCH
+
+### Billy Bob — 23/100
+
+**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
+
+**Why now:** 1 source lane(s): news · momentum 18 (+10 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Billy Bob situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 16 videos in last 6h · TTS ≈ 4.9h · sources: news
 
 **Status:** ARCHIVED
 
-### Marvel Reveals First — 25/100
+### Lincoln Lawyer' Creator — 21/100
 
-**Event:** Marvel Reveals First: Official Look at 2 of Avengers: Doomsday's Biggest Secret Cameos
+**Event:** Lincoln Lawyer' Creator: ‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 7 · risk 64 · external momentum 28 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Marvel Reveals First marvel reveals first: official look at 2 of avengers: doomsday's biggest secret cameos filings actually say — line by line — the detail nobody has explained
+> The Lincoln Lawyer' Creator situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
 
-**Status:** RESEARCH
+**Status:** KEPT
+
+### Lawyer' Creator — 21/100
+
+**Event:** Lawyer' Creator: ‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation
+
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Lawyer' Creator situation is weirder than the clips suggest — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news
+
+**Status:** KEPT
 
 
 </details>
