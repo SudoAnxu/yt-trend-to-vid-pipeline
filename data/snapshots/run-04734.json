@@ -1,0 +1,23 @@
+{
+  "runNo": 4734,
+  "at": "2026-12-30T22:19:06.682Z",
+  "rows": [
+    {
+      "event": "story-will-reportedly",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-harry-hamlin-s",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
