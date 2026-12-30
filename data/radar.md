@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4729 · Updated: 31/12/2026, 02:01:56 (Asia/Kolkata)
+Run #4730 · Updated: 31/12/2026, 02:20:21 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -12,49 +12,21 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Marcus Rashford — 13/100
+### Pedro Pascal — 24/100
 
-**Event:** Marcus Rashford: trending now
+**Event:** Pedro Pascal: We’re Dangerously Close to Another #OscarsSoWhite Year. Can Zendaya, Colman Domingo, Pedro Pascal and More Pre
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Marcus Rashford marcus rashford: bruno fernandes and marcus rashford make history as man utd duo break premier league record in nottingham fore filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Sam Leavitt — 19/100
-
-**Event:** Sam Leavitt: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+3 vs prev run) · spice 14 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Sam Leavitt sam leavitt: speculation is sign tennessee football is thinking big | adams filings actually say — line by line — the detail nobody has explained
+> The Pedro Pascal story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 13 videos in last 6h · TTS ≈ 4.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Josh Heupel — 17/100
-
-**Event:** Josh Heupel: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Josh Heupel josh heupel: the four options josh heupel has for tennessee quarterback position in 2027 filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
