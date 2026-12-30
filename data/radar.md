@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4710 · Updated: 30/12/2026, 17:40:30 (Asia/Kolkata)
+Run #4711 · Updated: 30/12/2026, 18:02:29 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -16,11 +16,39 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Jonathan Haight — 16/100
+### Zach Bryan — 21/100
+
+**Event:** Zach Bryan: sparks debate after wearing 'Free Palestine' shirt at venue that barred Macklemore
+
+**Why now:** 2 source lane(s): news, trends · momentum 18 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Zach Bryan zach bryan: is expecting his first baby with wife samantha leonard: ‘haven’t stopped smiling in months’ filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Rose Bowl — 19/100
+
+**Event:** Rose Bowl: or Fiesta Bowl? Here’s where Devon Dampier wants Utah to open the College Football Playoff.
+
+**Why now:** 2 source lane(s): news, trends · momentum 19 (-3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Rose Bowl rose bowl: weather story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** BOOSTED
+
+### Jonathan Haight — 15/100
 
 **Event:** Jonathan Haight: trending now
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · external momentum 11 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -34,41 +62,13 @@ Sources this run: trends(40)
 
 **Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Joel Embiid joel embiid: jaylen brown out, lebron james and joel embiid available for sixers-kings story is actually a money story — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Amy Robach — 22/100
-
-**Event:** Amy Robach: and T.J. Holmes' Exes Andrew Shue, Marilee Fiebig Are Engaged
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Amy Robach situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 5.4h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Andrew Shue — 22/100
-
-**Event:** Andrew Shue: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Andrew Shue situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 10 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
