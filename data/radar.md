@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4700 · Updated: 30/12/2026, 09:08:27 (Asia/Kolkata)
+Run #4701 · Updated: 30/12/2026, 10:34:13 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,51 +12,79 @@ Sources this run: trends(39)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Tim Hardaway — 26/100
+### Joel Embiid — 15/100
 
-**Event:** Tim Hardaway: Sr. calls out Giannis Antetokounmpo while praising Cooper Flagg
+**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
 
-**Why now:** 2 source lane(s): news, trends · momentum 26 (+7 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Tim Hardaway tim hardaway: "the knicks called me a snitch" - tim hardaway recalled telling on all the people who left the bench in the in story is actually a money story — the other side of the fight
+> The Joel Embiid joel embiid: jaylen brown out, lebron james and joel embiid available for sixers-kings story is actually a money story — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 8h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Ralph Fiennes — 15/100
+### Zach Lavine — 17/100
 
-**Event:** Ralph Fiennes: trending now
+**Event:** Zach Lavine: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-21 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ralph Fiennes ralph fiennes: trending now filings actually say — line by line — the other side of the fight
+> What the Zach Lavine zach lavine: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 3.9h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** ARCHIVED
 
-### Katherine Heigl — 29/100
+### Nicholas Hoult — 13/100
 
-**Event:** Katherine Heigl: Shares Rare Video with 9-Year-Old Son Joshua, Reveals Their ‘Favorite Nighttime Rituals’
+**Event:** Nicholas Hoult: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Katherine Heigl katherine heigl: shares rare video with 9-year-old son joshua, reveals their ‘favorite nighttime rituals’ filings actually say — line by line — the other side of the fight
+> What the Nicholas Hoult nicholas hoult: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 11 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### David Corenswet — 17/100
+
+**Event:** David Corenswet: ‘Mr. Irrelevant’ Co-Stars David Corenswet & Isabel May Kick Off Press Tour Early with MTV VMAs 2026 Appearance
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the David Corenswet david corenswet: ‘f—ing chaotic’: man of tomorrow’s ‘bigger’ action scenes get awesome david corenswet tease filings actually say — line by line — the other side of the fight
+
+**Competition:** 12 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Jose Weather — 18/100
+
+**Event:** Jose Weather: san jose weather
+
+**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Jose Weather jose weather: san jose weather story is actually a money story — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
