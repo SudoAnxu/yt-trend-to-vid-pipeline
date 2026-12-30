@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4721 · Updated: 30/12/2026, 23:00:42 (Asia/Kolkata)
+Run #4722 · Updated: 30/12/2026, 23:20:45 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (9)
+## ⚫ ARCHIVED (10)
 
 <details><summary>show</summary>
+
+### Larry Johnson — 25/100
+
+**Event:** Larry Johnson: ohio state
+
+**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Larry Johnson larry johnson: ohio state filings actually say — line by line — the other side of the fight
+
+**Competition:** 18 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
 
 ### Robert Eggers — 18/100
 
 **Event:** Robert Eggers: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,25 +44,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Sam Darnold — 19/100
-
-**Event:** Sam Darnold: seahawks sam darnold
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Sam Darnold story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Kate Middleton — 20/100
+### Kate Middleton — 19/100
 
 **Event:** Kate Middleton: Goes Full Movie Star Mode for a Night With Tom Cruise
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (-2 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 18 (-1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -58,45 +58,45 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
+### Kate Broke One — 19/100
+
+**Event:** Kate Broke One: Princess Kate Broke One of Queen Elizabeth's Biggest Royal Style and Beauty Rules on Christmas Day
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Kate Broke One kate broke one: princess kate broke one of queen elizabeth's biggest royal style and beauty rules on christmas day filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
 ### Carlos Alcaraz — 20/100
 
 **Event:** Carlos Alcaraz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 22 (+11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Carlos Alcaraz carlos alcaraz: “they’re both going to get booed” – fans in disbelief watching carlos alcaraz & alexander zverev practice ahea filings actually say — line by line — the other side of the fight
+> What the Carlos Alcaraz carlos alcaraz: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Alexander Zverev — 23/100
-
-**Event:** Alexander Zverev: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (+0 vs prev run) · spice 13 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Alexander Zverev situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Lee Ralph — 27/100
+### Lee Ralph — 22/100
 
 **Event:** Lee Ralph: Sheryl Lee Ralph Is 70! See the Emmy Award-Winning Actress’ Life and Career in Photos
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Lee Ralph story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 9 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** RESEARCH
 
@@ -118,29 +118,43 @@ Sources this run: trends(40)
 
 **Event:** Michael Schumacher's: Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate
 
-**Why now:** 1 source lane(s): news · momentum 28 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Michael Schumacher's michael schumacher's: michael schumacher’s bugatti eb110 super sport heads to auction with seven-figure estimate filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
 
 **Status:** RESEARCH
 
-### Will Play — 21/100
+### Harry Took Her — 21/100
 
-**Event:** Will Play: Chargers-Broncos Week 5 Inactives: Ladd McConkey Will Play Against Denver
+**Event:** Harry Took Her: Meghan Markle Reveals Prince Harry Took Her to See Her Musical Idol, and She Had ‘Zero Chill’
 
-**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Will Play will play: djokovic dominates world no. 1 zverev and will play for $6 million prize in six kings slam final filings actually say — line by line — the number behind the headline
+> What the Harry Took Her harry took her: meghan markle reveals prince harry took her to see her musical idol, and she had ‘zero chill’ filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
+
+### Markle Reveals Prince — 18/100
+
+**Event:** Markle Reveals Prince: Meghan Markle Reveals Prince Harry Took Her to See Her Musical Idol, and She Had ‘Zero Chill’
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Markle Reveals Prince markle reveals prince: meghan markle reveals prince harry took her to see her musical idol, and she had ‘zero chill’ filings actually say — line by line — the other side of the fight
+
+**Competition:** 13 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
