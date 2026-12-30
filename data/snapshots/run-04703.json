@@ -1,0 +1,16 @@
+{
+  "runNo": 4703,
+  "at": "2026-12-30T07:43:06.238Z",
+  "rows": [
+    {
+      "event": "story-alex-garland",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 18,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
