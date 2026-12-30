@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4714 · Updated: 30/12/2026, 20:08:26 (Asia/Kolkata)
+Run #4715 · Updated: 30/12/2026, 20:20:16 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,7 +12,7 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
@@ -20,27 +20,13 @@ Sources this run: trends(40)
 
 **Event:** Late Singer: Robbie Williams Admits He Was ‘Genuinely Embarrassed’ by His Own Abilities While Performing With Late Singer
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 5 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 5 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
 > The Late Singer story is a proxy fight about something bigger — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
-
-**Status:** RESEARCH
-
-### Kate Gosselin — 21/100
-
-**Event:** Kate Gosselin: Shares Rare Snap with 7 of Her 8 Kids as She Recaps How She Spent the Holidays
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Kate Gosselin kate gosselin: shares rare snap with 7 of her 8 kids as she recaps how she spent the holidays filings actually say — line by line — the other side of the fight
-
-**Competition:** 10 videos in last 6h · TTS ≈ 3.1h · sources: news
 
 **Status:** RESEARCH
 

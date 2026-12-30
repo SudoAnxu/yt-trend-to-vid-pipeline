@@ -1,0 +1,16 @@
+{
+  "runNo": 4715,
+  "at": "2026-12-30T14:50:15.739Z",
+  "rows": [
+    {
+      "event": "story-late-singer",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 18,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
