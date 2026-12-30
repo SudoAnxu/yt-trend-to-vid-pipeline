@@ -1,0 +1,30 @@
+{
+  "runNo": 4737,
+  "at": "2026-12-30T23:16:42.670Z",
+  "rows": [
+    {
+      "event": "story-donna-mills",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 24,
+      "window": "closed"
+    },
+    {
+      "event": "story-barry-cutler",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 20,
+      "window": "closed"
+    },
+    {
+      "event": "story-gunn-hits-netflix",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
