@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4703 · Updated: 30/12/2026, 13:13:06 (Asia/Kolkata)
+Run #4704 · Updated: 30/12/2026, 13:34:18 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,23 +12,37 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Alex Garland — 19/100
+### Best Actress — 15/100
 
-**Event:** Alex Garland: invited his Elden Ring cast over to watch him play Elden Ring
+**Event:** Best Actress: Why Zendaya Is Campaigning as Best Actress for Dune: Part 3 in the Upcoming Oscars Race
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 8 (-9 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Alex Garland alex garland: invited his elden ring cast over to watch him play elden ring filings actually say — line by line — the other side of the fight
+> What the Best Actress best actress: we already pretty much know who’s going to win the best actress oscar, and she absolutely deserves it filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### James Gray — 17/100
+
+**Event:** James Gray: Is Now Writing Julia Roberts Thriller ‘Kill Your Darlings,’ Says ‘The Sun Also Rises' Would Cost $180 Million
+
+**Why now:** 1 source lane(s): news · momentum 2 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the James Gray james gray: has some brutal truths filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: news
+
+**Status:** ARCHIVED
 
 
 </details>

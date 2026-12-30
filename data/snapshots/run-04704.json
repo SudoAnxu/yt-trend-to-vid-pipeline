@@ -1,0 +1,23 @@
+{
+  "runNo": 4704,
+  "at": "2026-12-30T08:04:17.839Z",
+  "rows": [
+    {
+      "event": "story-best-actress",
+      "alert": "ARCHIVE",
+      "opportunity": 15,
+      "momentum": 8,
+      "window": "closed"
+    },
+    {
+      "event": "story-james-gray",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 2,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
