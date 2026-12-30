@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4725 · Updated: 31/12/2026, 00:21:33 (Asia/Kolkata)
+Run #4726 · Updated: 31/12/2026, 01:18:43 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,29 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Alex Golesh — 24/100
+### Marcus Rashford — 23/100
 
-**Event:** Alex Golesh: trending now
+**Event:** Marcus Rashford: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 34 (+22 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Alex Golesh alex golesh: trending now filings actually say — line by line — the other side of the fight
+> What the Marcus Rashford marcus rashford: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** BOOSTED
 
 ### Hybrid Shines Brightly — 19/100
 
 **Event:** Hybrid Shines Brightly: Seventh-Gen 2028 Honda CR-V Hybrid Shines Brightly in CGI Way Ahead of the Official Introduction
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -44,61 +44,19 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Adam Schefter — 18/100
+### Cody Sigler — 27/100
 
-**Event:** Adam Schefter: trending now
+**Event:** Cody Sigler: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Adam Schefter adam schefter: eagles news: adam schefter mentions jalen hurts amidst “looming questions for franchise quarterbacks” filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Larry Johnson — 17/100
-
-**Event:** Larry Johnson: ohio state
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Larry Johnson larry johnson: ohio state filings actually say — line by line — the other side of the fight
+> What the Cody Sigler cody sigler: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** RESEARCH
-
-### Rose Depp — 17/100
-
-**Event:** Rose Depp: lily rose depp
-
-**Why now:** 1 source lane(s): trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · external momentum 10 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Rose Depp rose depp: lily rose depp filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** RESEARCH
-
-### Robert Eggers — 19/100
-
-**Event:** Robert Eggers: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Robert Eggers robert eggers: how robert eggers mixes horror with history in ‘werwulf’ filings actually say — line by line — the other side of the fight
-
-**Competition:** 14 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
