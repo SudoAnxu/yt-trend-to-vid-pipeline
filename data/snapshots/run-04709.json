@@ -1,0 +1,30 @@
+{
+  "runNo": 4709,
+  "at": "2026-12-30T11:26:36.783Z",
+  "rows": [
+    {
+      "event": "story-anthony-hill",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "closed"
+    },
+    {
+      "event": "story-robert-saleh-s",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 15,
+      "window": "closed"
+    },
+    {
+      "event": "story-kate-middleton",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 9,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
