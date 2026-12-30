@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4712 · Updated: 30/12/2026, 18:35:06 (Asia/Kolkata)
+Run #4713 · Updated: 30/12/2026, 19:24:13 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
@@ -12,77 +12,119 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
 
-### Ryan Smith — 19/100
+### Adrian Fontes — 30/100
 
-**Event:** Ryan Smith: trending now
+**Event:** Adrian Fontes: plans to work part-time at same law firm that his state office paid nearly $1 million for outside legal counse
 
-**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ryan Smith ryan smith: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
-
-**Status:** ARCHIVED
-
-### Dylan Dreyer — 20/100
-
-**Event:** Dylan Dreyer: Jenna Bush Hager and Sheinelle Jones Call Out Dylan Dreyer on Today for Crashing Their Live Show to Eat a Sala
-
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.8h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 9 · risk 64 · external momentum 33 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Dylan Dreyer dylan dreyer: trending now story is actually a money story — the other side of the fight
+> The Adrian Fontes adrian fontes: plans to work part-time at same law firm that his state office paid nearly $1 million for outside legal counse story is actually a money story — the number behind the headline
 
-**Competition:** 25 videos in last 6h · TTS ≈ 8.8h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Dylan Dreyer's — 23/100
-
-**Event:** Dylan Dreyer's: emotional tribute post sparks major fan reaction
-
-**Why now:** 1 source lane(s): news · momentum 25 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Dylan Dreyer's dylan dreyer's: mother linda talks living with her three grandsons filings actually say — line by line — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 3.4h · sources: news
-
-**Status:** ARCHIVED
-
-### Brian Fichera — 22/100
-
-**Event:** Brian Fichera: Dylan Dreyer’s Kids: Meet Her 3 Sons With Ex-Husband Brian Fichera
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Brian Fichera brian fichera: dylan dreyer’s kids: meet her 3 sons with ex-husband brian fichera filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
 
 **Status:** RESEARCH
 
-### Zach Bryan — 16/100
+### Travis Kelce — 18/100
 
-**Event:** Zach Bryan: sparks debate after wearing 'Free Palestine' shirt at venue that barred Macklemore
+**Event:** Travis Kelce: Taylor Swift Ponzi
 
-**Why now:** 2 source lane(s): news, trends · momentum 12 (-6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 18 (+11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Zach Bryan zach bryan: is expecting his first baby with wife samantha leonard: ‘haven’t stopped smiling in months’ filings actually say — line by line — the other side of the fight
+> What the Travis Kelce travis kelce: shares touching gifts he and taylor swift received for their first christmas married filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Travis Kelce's — 19/100
+
+**Event:** Travis Kelce's: sister-in-law issues public invitation to Princess of Wales
+
+**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Travis Kelce's travis kelce's: taylor swift and travis kelce's first christmas as a married couple comes with a sweet surprise filings actually say — line by line — the part that was not supposed to be public
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Rob Gronkowski — 18/100
+
+**Event:** Rob Gronkowski: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Rob Gronkowski rob gronkowski: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 14 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Adrian Peterson — 17/100
+
+**Event:** Adrian Peterson: & Whiskey Myers Members Have Banded Together Since High School
+
+**Why now:** 1 source lane(s): news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Adrian Peterson adrian peterson: roethlisberger, gronkowski, adrian peterson, richard sherman among hof finalists filings actually say — line by line — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 3.7h · sources: news
+
+**Status:** ARCHIVED
+
+### Eli Manning — 17/100
+
+**Event:** Eli Manning: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Eli Manning eli manning: and frank gore miss out on final list for pro football hall of fame class of 2027 filings actually say — line by line — the other side of the fight
+
+**Competition:** 7 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Rose Bowl — 20/100
+
+**Event:** Rose Bowl: or Fiesta Bowl? Here’s where Devon Dampier wants Utah to open the College Football Playoff.
+
+**Why now:** 2 source lane(s): news, trends · momentum 22 (+3 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Rose Bowl rose bowl: weather forecast story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
+
+**Status:** KEPT
+
+### Floyd Mayweather — 16/100
+
+**Event:** Floyd Mayweather: finally announces his next two fights including 100 million blockbuster
+
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Floyd Mayweather floyd mayweather: another floyd mayweather jnr event in legal peril, company claims story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
 
 **Status:** ARCHIVED
 
