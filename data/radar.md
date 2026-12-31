@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4755 · Updated: 31/12/2026, 15:27:34 (Asia/Kolkata)
+Run #4756 · Updated: 31/12/2026, 16:58:03 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,33 +16,33 @@ Sources this run: trends(38)
 
 <details><summary>show</summary>
 
-### Ubisoft Shares Rebound — 22/100
+### Michael Badgley — 17/100
 
-**Event:** Ubisoft Shares Rebound: as Switch 2 Game Leak Draws Attention
+**Event:** Michael Badgley: Steelers rule out Chris Boswell for Week 15 vs. Ravens, Michael Badgley to kick
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · external momentum 28 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ubisoft Shares Rebound ubisoft shares rebound: as switch 2 game leak draws attention filings actually say — line by line — the other side of the fight
+> What the Michael Badgley michael badgley: steelers release michael badgley filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** RESEARCH
+
+### Will Have — 20/100
+
+**Event:** Will Have: Unpopular Opinion: I Don't Like "Blackout-Themed" Football Games Like Baylor Will Have vs. TCU in Week 7
+
+**Why now:** 1 source lane(s): news · momentum 15 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Will Have will have: letitia wright’s black panther 3 update will have shuri fans worried filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
-
-### Isaac Herzog — 18/100
-
-**Event:** Isaac Herzog: President Isaac Herzog welcomes Jerusalem interfaith youth soccer team at residence
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Isaac Herzog isaac herzog: president isaac herzog welcomes jerusalem interfaith youth soccer team at residence story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
