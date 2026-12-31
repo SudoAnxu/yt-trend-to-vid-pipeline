@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4771 · Updated: 31/12/2026, 23:56:36 (Asia/Kolkata)
+Run #4772 · Updated: 01/01/2027, 00:25:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,21 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Aaron Philo — 20/100
+### Sam Darnold — 20/100
 
-**Event:** Aaron Philo: Sources - Florida's Aaron Philo resumes QB1 role vs. Georgia
+**Event:** Sam Darnold: seahawks sam darnold
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+1 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Aaron Philo aaron philo: trending now filings actually say — line by line — the other side of the fight
+> The Sam Darnold story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Victor Wembanyama — 15/100
+
+**Event:** Victor Wembanyama: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Victor Wembanyama victor wembanyama: spurs' victor wembanyama scores 29 points with 9 rebounds, 7 blocks in return from injury filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
