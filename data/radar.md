@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4747 · Updated: 31/12/2026, 08:55:33 (Asia/Kolkata)
+Run #4748 · Updated: 31/12/2026, 09:18:08 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,61 +16,61 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Michael Jackson — 18/100
+### Mario Cristobal — 15/100
 
-**Event:** Michael Jackson: super bowl
+**Event:** Mario Cristobal: Miami’s Mario Cristobal shares every reason why Darian Mensah is so special ahead of Pitt clash
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-13 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 9 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Michael Jackson story is a proxy fight about something bigger — the part that was not supposed to be public
+> The Mario Cristobal mario cristobal: has heartfelt message for carson beck before miami’s fiesta bowl against utah story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 6 videos in last 6h · TTS ≈ 8.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Alex Sarr — 20/100
+### Jayden Daniels — 23/100
 
-**Event:** Alex Sarr: trending now
+**Event:** Jayden Daniels: What's next for Jayden Daniels, Commanders after elbow injury?
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+**Why now:** 2 source lane(s): news, trends · momentum 21 (+9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Alex Sarr alex sarr: trending now filings actually say — line by line — the other side of the fight
+> What the Jayden Daniels jayden daniels: qb rankings downgrades for week 17 fantasy football: jayden daniels & more filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Kevin Durant — 19/100
+
+**Event:** Kevin Durant: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+14 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Kevin Durant kevin durant: out for rockets vs. warriors in 1st game since draymond green trade, details revealed story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Stephen Curry's — 22/100
+
+**Event:** Stephen Curry's: Resting Rockets’ Kevin Durant will not face Stephen Curry’s Warriors
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Stephen Curry's stephen curry's: resting rockets’ kevin durant will not face stephen curry’s warriors filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
-
-### Jon Bernthal — 17/100
-
-**Event:** Jon Bernthal: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jon Bernthal story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 8 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Tom Holland — 20/100
-
-**Event:** Tom Holland: How Zendaya Really Feels About Law Roach Announcing Her Wedding to Tom Holland
-
-**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Tom Holland tom holland: wears tight black briefs in leaked 'spider-man' video filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
 
 
 </details>
