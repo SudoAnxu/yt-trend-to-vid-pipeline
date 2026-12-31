@@ -1,0 +1,30 @@
+{
+  "runNo": 4768,
+  "at": "2026-12-31T17:24:26.319Z",
+  "rows": [
+    {
+      "event": "story-anthony-colandrea",
+      "alert": "ARCHIVE",
+      "opportunity": 26,
+      "momentum": 32,
+      "window": "closed"
+    },
+    {
+      "event": "story-matt-rhule",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 7,
+      "window": "closed"
+    },
+    {
+      "event": "story-lewis-pullman",
+      "alert": "ARCHIVE",
+      "opportunity": 12,
+      "momentum": 11,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
