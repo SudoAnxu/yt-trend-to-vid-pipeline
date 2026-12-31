@@ -1,0 +1,16 @@
+{
+  "runNo": 4760,
+  "at": "2026-12-31T13:24:29.093Z",
+  "rows": [
+    {
+      "event": "story-jeremy-pruitt",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 24,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: SyntaxError: Unexpected token 'T', \"The specif\"... is not valid JSON"
+  ]
+}
