@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4786 · Updated: 01/01/2027, 05:21:01 (Asia/Kolkata)
+Run #4787 · Updated: 01/01/2027, 05:26:22 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -12,51 +12,79 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### John Roberts — 22/100
+### Bobby Flay — 21/100
+
+**Event:** Bobby Flay: Shares How a Mystery Movie Star Helped Him Win Over Brooke Williamson
+
+**Why now:** 2 source lane(s): news, trends · momentum 19 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Bobby Flay bobby flay: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 3 videos in last 6h · TTS ≈ 4h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Bobby Flay's — 18/100
+
+**Event:** Bobby Flay's: Simple Tip For Elevating Almost Any Pasta Dish Instantly
+
+**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Bobby Flay's bobby flay's: preferred budget-friendly cut for philly cheesesteak isn't ribeye filings actually say — line by line — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
+
+### Anthony Davis — 14/100
+
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Anthony Davis anthony davis: waive candidates emerge for wizards after anthony davis trade story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### John Roberts — 18/100
 
 **Event:** John Roberts: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · external momentum 25 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The John Roberts john roberts: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: trends, news
+**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Logan Cooley — 24/100
+### Logan Cooley — 23/100
 
 **Event:** Logan Cooley: Named to 2027 NHL All-Star Skills
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > The Logan Cooley story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** RESEARCH
-
-### Billy Crystal — 21/100
-
-**Event:** Billy Crystal: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 11 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Billy Crystal billy crystal: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
