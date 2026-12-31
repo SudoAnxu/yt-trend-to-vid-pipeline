@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4751 · Updated: 31/12/2026, 13:16:06 (Asia/Kolkata)
+Run #4752 · Updated: 31/12/2026, 13:35:31 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
@@ -16,11 +16,25 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Ryan Seacrest — 13/100
+
+**Event:** Ryan Seacrest: Fans React to Shocking Way He Eats His Pizza
+
+**Why now:** 2 source lane(s): trends, news · momentum 0 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ryan Seacrest ryan seacrest: shares the late dick clark’s ‘really good’ advice for hosting new year’s rockin’ eve (exclusive) filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
 ### Joe Burrow — 15/100
 
 **Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
 
-**Why now:** 2 source lane(s): trends, news · momentum 7 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Alan Ritchson: Keanu Reeves to Star in Netflix Action Movie ‘Maelstrom’ After Alan Ritchson Drops Out
 
-**Why now:** 2 source lane(s): news, trends · momentum 24 (+19 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 22 (-2 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -44,31 +58,17 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Chris Hemsworth — 15/100
+### Chris Hemsworth — 16/100
 
 **Event:** Chris Hemsworth: ‘Thor’ Meets ‘The Iron Man’: Chris Hemsworth Gets Surprise Visit From Rodtang While Filming In Thailand
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
 > What the Chris Hemsworth chris hemsworth: alan ritchson seemingly pitches himself as thor, jokes about chris hemsworth filings actually say — line by line — the other side of the fight
 
 **Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Diego County — 16/100
-
-**Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
-
-**Why now:** 1 source lane(s): news · momentum 12 (-11 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Diego County diego county: san diego county ramps up storm preparations ahead of heavy rain story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: news
 
 **Status:** ARCHIVED
 
