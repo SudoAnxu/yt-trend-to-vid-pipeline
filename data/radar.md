@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4782 · Updated: 01/01/2027, 03:33:11 (Asia/Kolkata)
+Run #4783 · Updated: 01/01/2027, 04:05:10 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,35 +12,63 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (2)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Lee Zeldin — 17/100
+### Cody Campbell — 21/100
 
-**Event:** Lee Zeldin: trending now
+**Event:** Cody Campbell: texas tech ncaa
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-19 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 10 (-16 vs prev run) · spice 10 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Lee Zeldin lee zeldin: trending now filings actually say — line by line — the other side of the fight
+> What the Cody Campbell cody campbell: funny money and broken promises. cody campbell on how texas tech lost mack leftwich to ole miss filings actually say — line by line — the number behind the headline
 
-**Competition:** 4 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Aiden Flora — 13/100
+### Sam Houston — 21/100
 
-**Event:** Aiden Flora: What’s it like to block for ISU star Aiden Flora? Let Austin Barrett and Jake Taylor explain
+**Event:** Sam Houston: Texas Tech vs. Sam Houston Final Stats
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (-20 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 17 (-2 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Aiden Flora aiden flora: liberty bowl berth is "a blessing" for aiden flora and his iowa state teammates story is actually a money story — the other side of the fight
+> The Sam Houston sam houston: missouri state vs sam houston prediction, picks & odds | 31 dec 2026 story is actually a money story — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5.1h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Rose Bowl — 13/100
+
+**Event:** Rose Bowl: or Fiesta Bowl? Here’s where Devon Dampier wants Utah to open the College Football Playoff.
+
+**Why now:** 2 source lane(s): news, trends · momentum 2 (-20 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Rose Bowl rose bowl: is the rose bowl cancelled filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Cody Williams — 23/100
+
+**Event:** Cody Williams: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 27 (+21 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Cody Williams story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
