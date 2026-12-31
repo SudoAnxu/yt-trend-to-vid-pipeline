@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4769 · Updated: 31/12/2026, 23:15:03 (Asia/Kolkata)
+Run #4770 · Updated: 31/12/2026, 23:29:32 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,59 +16,73 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### James Pearce — 22/100
+### Aaron Philo — 20/100
+
+**Event:** Aaron Philo: Sources - Florida's Aaron Philo resumes QB1 role vs. Georgia
+
+**Why now:** 2 source lane(s): news, trends · momentum 22 (+5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Aaron Philo aaron philo: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### James Pearce — 17/100
 
 **Event:** James Pearce: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The James Pearce filing that will matter in six months — the other side of the fight
+> What the James Pearce james pearce: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 15 videos in last 6h · TTS ≈ 14h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Grant Williams — 25/100
-
-**Event:** Grant Williams: ruled out for Charlotte on New Year's Eve
-
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Grant Williams grant williams: ruled out for charlotte on new year's eve story is actually a money story — the other side of the fight
-
-**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Kevin Sobieski — 29/100
+### Kevin Sobieski — 21/100
 
 **Event:** Kevin Sobieski: Andy Cohen and finance executive Kevin Sobieski are engaged: See the proposal pic
 
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Kevin Sobieski kevin sobieski: andy cohen and finance executive kevin sobieski are engaged: see the proposal pic filings actually say — line by line — the other side of the fight
+> What the Kevin Sobieski kevin sobieski: andy cohen is engaged to kevin sobieski after more than a year of dating filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 4 videos in last 6h · TTS ≈ 2.6h · sources: news
 
 **Status:** RESEARCH
 
-### Anthony Colandrea — 21/100
+### Miss Leads Four — 23/100
+
+**Event:** Miss Leads Four: New Year’s Eve Bowl Slate: USC vs. Ole Miss Leads Four Games Worth Your Whole Day
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 9 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Miss Leads Four miss leads four: new year’s eve bowl slate: usc vs. ole miss leads four games worth your whole day filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
+### Anthony Colandrea — 19/100
 
 **Event:** Anthony Colandrea: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Anthony Colandrea story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
+**Competition:** 9 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -76,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Matt Rhule: Nebraska HC Matt Rhule makes cameo in HBO's 'Lanterns' season finale
 
-**Why now:** 2 source lane(s): news, trends · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -85,20 +99,6 @@ Sources this run: trends(40)
 **Competition:** 21 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
-
-### Lewis Pullman — 12/100
-
-**Event:** Lewis Pullman: Kaia Gerber and Lewis Pullman Split After Nearly 2 Years of Dating, Source Says They Were ‘Drifting Apart’ (Ex
-
-**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Lewis Pullman lewis pullman: kaia gerber dating: lewis pullman split, quinn hughes reports in december story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news
-
-**Status:** KEPT
 
 
 </details>
