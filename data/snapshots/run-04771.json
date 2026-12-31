@@ -1,0 +1,16 @@
+{
+  "runNo": 4771,
+  "at": "2026-12-31T18:26:36.091Z",
+  "rows": [
+    {
+      "event": "story-aaron-philo",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 19,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
