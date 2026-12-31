@@ -1,0 +1,51 @@
+{
+  "runNo": 4746,
+  "at": "2026-12-31T02:56:27.266Z",
+  "rows": [
+    {
+      "event": "story-jon-bernthal",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 17,
+      "window": "closed"
+    },
+    {
+      "event": "story-tom-holland",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 12,
+      "window": "closed"
+    },
+    {
+      "event": "story-jesse-jackson",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-norman-powell",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 29,
+      "window": "closed"
+    },
+    {
+      "event": "story-jack-nicklaus",
+      "alert": "ARCHIVE",
+      "opportunity": 20,
+      "momentum": 18,
+      "window": "closed"
+    },
+    {
+      "event": "story-xavier-restrepo",
+      "alert": "ARCHIVE",
+      "opportunity": 30,
+      "momentum": 31,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

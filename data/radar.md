@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4745 · Updated: 31/12/2026, 07:37:54 (Asia/Kolkata)
+Run #4746 · Updated: 31/12/2026, 08:26:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -16,89 +16,89 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Mario Cristobal — 19/100
+### Jon Bernthal — 17/100
 
-**Event:** Mario Cristobal: Miami’s Mario Cristobal shares every reason why Darian Mensah is so special ahead of Pitt clash
+**Event:** Jon Bernthal: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mario Cristobal mario cristobal: trending now filings actually say — line by line — the other side of the fight
+> The Jon Bernthal story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 4.1h · sources: news, trends
+**Competition:** 7 videos in last 6h · TTS ≈ 7.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Xavier Basketball — 17/100
+### Tom Holland — 20/100
 
-**Event:** Xavier Basketball: trending now
+**Event:** Tom Holland: How Zendaya Really Feels About Law Roach Announcing Her Wedding to Tom Holland
 
-**Why now:** 1 source lane(s): trends · momentum 10 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 12 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Xavier Basketball xavier basketball: trending now filings actually say — line by line — the other side of the fight
+> What the Tom Holland tom holland: wears tight black briefs in leaked 'spider-man' video filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Jesse Jackson — 17/100
+
+**Event:** Jesse Jackson: trending now
+
+**Why now:** 1 source lane(s): trends · momentum 11 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Jesse Jackson jesse jackson: trending now filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
-**Status:** ARCHIVED
-
-### Xavier Musketeers — 22/100
-
-**Event:** Xavier Musketeers: and the No. 2 Virginia Cavaliers square off in Nassau, Bahamas
-
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Xavier Musketeers xavier musketeers: visit georgetown looking for 1st road win of 2026 filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Peter Walker — 30/100
-
-**Event:** Peter Walker: , Marlboro Man and Actor in Film, Television and Broadway, Dies at 99
-
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 5 · risk 34 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Peter Walker story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 8 videos in last 6h · TTS ≈ 5.3h · sources: news
-
 **Status:** RESEARCH
 
-### Will Be — 22/100
+### Norman Powell — 23/100
 
-**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
+**Event:** Norman Powell: trending now
 
-**Why now:** 1 source lane(s): news · momentum 23 (+9 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 29 (+21 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Will Be will be: trump: nvidia’s blackwell “will be obsolete in 15 minutes.” that’s why losing china matters less than it looks filings actually say — line by line — the detail nobody has explained
+> What the Norman Powell norman powell: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 5 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Mike Khouw — 22/100
+### Jack Nicklaus — 20/100
 
-**Event:** Mike Khouw: Nvidia may be a coiled spring. Here's how Mike Khouw is trading it
+**Event:** Jack Nicklaus: In 2025, After $50 Million Defamation Verdict, Jack Nicklaus Buys Back His Namesake Company
 
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 34 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mike Khouw mike khouw: nvidia may be a coiled spring. here's how mike khouw is trading it filings actually say — line by line — the other side of the fight
+> What the Jack Nicklaus jack nicklaus: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 7 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
+
+### Xavier Restrepo — 30/100
+
+**Event:** Xavier Restrepo: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+16 vs prev run) · spice 16 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Xavier Restrepo story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** ARCHIVED
 
 
 </details>
