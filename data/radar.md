@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4740 · Updated: 31/12/2026, 06:03:02 (Asia/Kolkata)
+Run #4741 · Updated: 31/12/2026, 06:25:45 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,77 +12,91 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Mario Cristobal — 18/100
+### Harry Hamlin — 17/100
 
-**Event:** Mario Cristobal: Miami’s Mario Cristobal shares every reason why Darian Mensah is so special ahead of Pitt clash
+**Event:** Harry Hamlin: Delilah Belle Hamlin, Lisa Rinna and Harry Hamlin Star in Express Holiday Campaign (Exclusive)
 
-**Why now:** 2 source lane(s): news, trends · momentum 9 (-6 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Mario Cristobal mario cristobal: video: mario cristobal at fiesta bowl media day filings actually say — line by line — the other side of the fight
+> What the Harry Hamlin harry hamlin: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 4 videos in last 6h · TTS ≈ 4h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Joel Embiid — 20/100
+### Harry Hamlin's — 18/100
 
-**Event:** Joel Embiid: LeBron James, Nick Nurse dispute Mike Breen’s story about Joel Embiid
+**Event:** Harry Hamlin's: Lisa Rinna and Harry Hamlin’s Younger Daughter Amelia Is Engaged to Guess Heir Nicolai Marciano
 
-**Why now:** 2 source lane(s): news, trends · momentum 13 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Joel Embiid joel embiid: jaylen brown out vs. kings; lebron james and joel embiid play for sixers filings actually say — line by line — the other side of the fight
+> The Harry Hamlin's harry hamlin's: lisa rinna and harry hamlin’s younger daughter amelia is engaged to guess heir nicolai marciano story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
+
+### Michael Porter — 18/100
+
+**Event:** Michael Porter: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 10 (+7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Michael Porter michael porter: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 17 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Steve Smith — 19/100
+### Joe Rogan — 24/100
 
-**Event:** Steve Smith: trending now
+**Event:** Joe Rogan: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 27 (+17 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Steve Smith steve smith: trending now filings actually say — line by line — the other side of the fight
+> What the Joe Rogan joe rogan: 'the aliens have always been here': joe rogan floats theory that aliens are secretly watching humanity filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Adrian Peterson — 18/100
+### Harry Potter — 14/100
 
-**Event:** Adrian Peterson: & Whiskey Myers Members Have Banded Together Since High School
+**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
 
-**Why now:** 1 source lane(s): news · momentum 13 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-19 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Adrian Peterson adrian peterson: roethlisberger, gronkowski, adrian peterson, richard sherman among hof finalists filings actually say — line by line — the other side of the fight
+> What the Harry Potter harry potter: hbo’s harry potter surprised me completely filings actually say — line by line — the other side of the fight
 
-**Competition:** 11 videos in last 6h · TTS ≈ 3.7h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Ben Roethlisberger — 18/100
+### Ryan Seacrest — 18/100
 
-**Event:** Ben Roethlisberger: trending now
+**Event:** Ryan Seacrest: Fans React to Shocking Way He Eats His Pizza
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (+2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ben Roethlisberger ben roethlisberger: chris simms ‘not shocked’ by eli manning’s hof snub, says players think ben roethlisberger was better filings actually say — line by line — the other side of the fight
+> What the Ryan Seacrest ryan seacrest: face filings actually say — line by line — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
