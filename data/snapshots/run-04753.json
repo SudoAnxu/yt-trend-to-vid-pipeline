@@ -1,0 +1,16 @@
+{
+  "runNo": 4753,
+  "at": "2026-12-31T08:51:35.641Z",
+  "rows": [
+    {
+      "event": "story-austin-butler",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

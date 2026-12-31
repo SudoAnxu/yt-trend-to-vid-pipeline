@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4752 · Updated: 31/12/2026, 13:35:31 (Asia/Kolkata)
+Run #4753 · Updated: 31/12/2026, 14:21:36 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,21 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Ryan Seacrest — 13/100
+### Austin Butler — 21/100
 
-**Event:** Ryan Seacrest: Fans React to Shocking Way He Eats His Pizza
+**Event:** Austin Butler: See Michael B. Jordan, Austin Butler in 1st look at 'Miami Vice '85'
 
-**Why now:** 2 source lane(s): trends, news · momentum 0 (-16 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Ryan Seacrest ryan seacrest: shares the late dick clark’s ‘really good’ advice for hosting new year’s rockin’ eve (exclusive) filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Joe Burrow — 15/100
-
-**Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
-
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 25 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Joe Burrow joe burrow: quick hits | joe burrow looks to keep late-season paycor magic alive; bud dupree hopes to add another afc nort filings actually say — line by line — the other side of the fight
+> The Austin Butler story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Alan Ritchson — 28/100
-
-**Event:** Alan Ritchson: Keanu Reeves to Star in Netflix Action Movie ‘Maelstrom’ After Alan Ritchson Drops Out
-
-**Why now:** 2 source lane(s): news, trends · momentum 22 (-2 vs prev run) · spice 22 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Alan Ritchson alan ritchson: dc vs. marvel: alan ritchson picks a side after aquaman role & recent thor photo filings actually say — line by line — the detail nobody has explained
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Chris Hemsworth — 16/100
-
-**Event:** Chris Hemsworth: ‘Thor’ Meets ‘The Iron Man’: Chris Hemsworth Gets Surprise Visit From Rodtang While Filming In Thailand
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Chris Hemsworth chris hemsworth: alan ritchson seemingly pitches himself as thor, jokes about chris hemsworth filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 8 videos in last 6h · TTS ≈ 6.7h · sources: news, trends
 
 **Status:** ARCHIVED
 
