@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4776 · Updated: 01/01/2027, 02:10:02 (Asia/Kolkata)
+Run #4777 · Updated: 01/01/2027, 02:16:13 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -20,7 +20,7 @@ Sources this run: trends(40)
 
 **Event:** Brandon Miller: NBA rumors, news roundup: Brandon Miller a $200 million man? No Anthony Black extension.
 
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -30,11 +30,25 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
+### Charles Lee — 19/100
+
+**Event:** Charles Lee: Sees Growth in Brandon Miller’s Game Reads
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Charles Lee charles lee: sees growth in brandon miller’s game reads filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
 ### Brandon Miller's — 19/100
 
 **Event:** Brandon Miller's: The Hornets Must Find an Answer to Brandon Miller’s Growing Concerns
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,45 +58,31 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Tyler Austin — 22/100
+### John Daly — 21/100
 
-**Event:** Tyler Austin: Report: Teams showing interest in Tyler Austin
+**Event:** John Daly: PGA Tour star John Daly delivers Christmas cheer at Clearwater Country Club
 
-**Why now:** 1 source lane(s): news · momentum 14 (-19 vs prev run) · spice 6 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Tyler Austin tyler austin: exclusive | former prospect tyler austin reunites with yankees on minor league contract filings actually say — line by line — the number behind the headline
-
-**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: news
-
-**Status:** ARCHIVED
-
-### Austin To — 21/100
-
-**Event:** Austin To: Yankees To Sign Tyler Austin To Minor League Deal
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 6 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Austin To austin to: yankees to sign tyler austin to minor league deal filings actually say — line by line — the number behind the headline
+> The John Daly story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 4 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** RESEARCH
 
-### Dennis Schroder — 20/100
+### Dennis Schroder — 17/100
 
 **Event:** Dennis Schroder: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 19 (-12 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-2 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
 > What the Dennis Schroder dennis schroder: fantasy basketball injury update: coby white's absence opens door for dennis schroder filings actually say — line by line — the other side of the fight
 
-**Competition:** 10 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
+**Competition:** 12 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -90,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Rudy Gobert: corrals 15 rebounds vs. Miami
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (+1 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (+2 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -100,11 +100,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Jake Renfro — 21/100
+### Jake Renfro — 20/100
 
 **Event:** Jake Renfro: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 0 · risk 64 · external momentum 26 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 23 (-3 vs prev run) · spice 0 · risk 64 · external momentum 23 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -114,19 +114,19 @@ Sources this run: trends(40)
 
 **Status:** RESEARCH
 
-### Joe Keery — 16/100
+### Starter Makes Rare — 19/100
 
-**Event:** Joe Keery: See photos of Julia Louis-Dreyfus, Ed Harris, Allison Janney, Joe Keery, Lily Rabe in 'Other Desert Cities' on
+**Event:** Starter Makes Rare: Illinois Starter Makes Rare 8th-Year Decision
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Joe Keery joe keery: trending now filings actually say — line by line — the other side of the fight
+> The Starter Makes Rare story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 18 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
