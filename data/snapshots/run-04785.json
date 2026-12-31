@@ -1,0 +1,23 @@
+{
+  "runNo": 4785,
+  "at": "2026-12-31T23:10:49.650Z",
+  "rows": [
+    {
+      "event": "story-max-strus",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-rudy-gobert-s",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}

@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4784 · Updated: 01/01/2027, 04:15:56 (Asia/Kolkata)
+Run #4785 · Updated: 01/01/2027, 04:40:50 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -16,33 +16,33 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Cody Campbell — 21/100
+### Max Strus — 19/100
 
-**Event:** Cody Campbell: texas tech ncaa
+**Event:** Max Strus: Clippers Darius Garland and Max Strus reunite in Cleveland for New Year's Eve
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 10 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Cody Campbell cody campbell: funny money and broken promises. cody campbell on how texas tech lost mack leftwich to ole miss filings actually say — line by line — the number behind the headline
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Sam Houston — 21/100
-
-**Event:** Sam Houston: Texas Tech vs. Sam Houston Final Stats
-
-**Why now:** 2 source lane(s): news, trends · momentum 17 (+0 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Sam Houston sam houston: missouri state vs sam houston prediction, picks & odds | 31 dec 2026 story is actually a money story — the other side of the fight
+> What the Max Strus max strus: clippers darius garland and max strus reunite in cleveland for new year's eve filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.1h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
+
+### Rudy Gobert's — 17/100
+
+**Event:** Rudy Gobert's: Nuggets’ Kris Dunn hit with Flagrant 1 foul after hitting Timberwolves center Rudy Gobert’s face
+
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Rudy Gobert's rudy gobert's: nuggets’ kris dunn hit with flagrant 1 foul after hitting timberwolves center rudy gobert’s face filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
