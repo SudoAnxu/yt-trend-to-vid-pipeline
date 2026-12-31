@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4773 · Updated: 01/01/2027, 00:44:13 (Asia/Kolkata)
+Run #4774 · Updated: 01/01/2027, 01:33:31 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,79 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Dylan Harper — 18/100
+### Travis Scott — 20/100
 
-**Event:** Dylan Harper: NBA All-Breakout Team, starring Cooper Flagg, Dylan Harper and … Leonard Miller?
+**Event:** Travis Scott: Reveals Limited-Edition Nike Air Force 1 Low "GTA 6"
 
-**Why now:** 2 source lane(s): news, trends · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 26 (+15 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Dylan Harper dylan harper: trending now filings actually say — line by line — the other side of the fight
+> What the Travis Scott travis scott: watch sza and travis scott drag race through a new “low” video filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Victor Wembanyama's — 20/100
+### John Connolly — 26/100
 
-**Event:** Victor Wembanyama's: Mavs' Rebounding Struggles Before Facing Victor Wembanyama's Spurs
+**Event:** John Connolly: trending now
 
-**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Victor Wembanyama's victor wembanyama's: dylan harper is bolstering his mip case by stepping up in victor wembanyama's absence filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** KEPT
-
-### Victor Wembanyama — 16/100
-
-**Event:** Victor Wembanyama: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 10 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Victor Wembanyama victor wembanyama: spurs' victor wembanyama scores 29 points with 9 rebounds, 7 blocks in return from injury filings actually say — line by line — the other side of the fight
+> What the John Connolly john connolly: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 3 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Josh Heupel — 24/100
+### Terry Smith — 25/100
 
-**Event:** Josh Heupel: trending now
+**Event:** Terry Smith: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 28 (+14 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Josh Heupel josh heupel: tennessee football's josh heupel wins bobby dodd national coach of year filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 3.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Sam Darnold — 20/100
-
-**Event:** Sam Darnold: seahawks sam darnold
-
-**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Sam Darnold story is a proxy fight about something bigger — the other side of the fight
+> What the Terry Smith terry smith: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.7h · sources: trends, news
+**Competition:** 5 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
