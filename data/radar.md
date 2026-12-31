@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4753 · Updated: 31/12/2026, 14:21:36 (Asia/Kolkata)
+Run #4754 · Updated: 31/12/2026, 15:15:51 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(37)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,17 +16,17 @@ Sources this run: trends(37)
 
 <details><summary>show</summary>
 
-### Austin Butler — 21/100
+### Joe Rogan — 18/100
 
-**Event:** Austin Butler: See Michael B. Jordan, Austin Butler in 1st look at 'Miami Vice '85'
+**Event:** Joe Rogan: trending now
 
-**Why now:** 2 source lane(s): news, trends · momentum 25 (+12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 6.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-9 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Austin Butler story is a proxy fight about something bigger — the other side of the fight
+> The Joe Rogan story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 6.7h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
 
 **Status:** ARCHIVED
 

@@ -1,0 +1,16 @@
+{
+  "runNo": 4754,
+  "at": "2026-12-31T09:45:49.505Z",
+  "rows": [
+    {
+      "event": "story-joe-rogan",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 14,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
