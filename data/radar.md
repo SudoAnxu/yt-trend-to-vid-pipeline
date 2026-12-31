@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4754 · Updated: 31/12/2026, 15:15:51 (Asia/Kolkata)
+Run #4755 · Updated: 31/12/2026, 15:27:34 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(38)
 
@@ -12,23 +12,37 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Joe Rogan — 18/100
+### Ubisoft Shares Rebound — 22/100
 
-**Event:** Joe Rogan: trending now
+**Event:** Ubisoft Shares Rebound: as Switch 2 Game Leak Draws Attention
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (-9 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · external momentum 28 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Joe Rogan story is a proxy fight about something bigger — the other side of the fight
+> What the Ubisoft Shares Rebound ubisoft shares rebound: as switch 2 game leak draws attention filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5.3h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
+
+### Isaac Herzog — 18/100
+
+**Event:** Isaac Herzog: President Isaac Herzog welcomes Jerusalem interfaith youth soccer team at residence
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> The Isaac Herzog isaac herzog: president isaac herzog welcomes jerusalem interfaith youth soccer team at residence story is actually a money story — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
+
+**Status:** RESEARCH
 
 
 </details>
