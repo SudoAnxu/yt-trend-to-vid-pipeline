@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4748 · Updated: 31/12/2026, 09:18:08 (Asia/Kolkata)
+Run #4749 · Updated: 31/12/2026, 10:38:44 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,65 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Mario Cristobal — 15/100
+### Jose Sea — 14/100
 
-**Event:** Mario Cristobal: Miami’s Mario Cristobal shares every reason why Darian Mensah is so special ahead of Pitt clash
+**Event:** Jose Sea: san jose sea lions
 
-**Why now:** 2 source lane(s): news, trends · momentum 9 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8.7h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-13 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Mario Cristobal mario cristobal: has heartfelt message for carson beck before miami’s fiesta bowl against utah story is actually a money story — the other side of the fight
+> What the Jose Sea jose sea: san jose sea lions filings actually say — line by line — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 8.7h · sources: news, trends
+**Competition:** 6 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Jayden Daniels — 23/100
+### Anthony Davis — 14/100
 
-**Event:** Jayden Daniels: What's next for Jayden Daniels, Commanders after elbow injury?
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
 
-**Why now:** 2 source lane(s): news, trends · momentum 21 (+9 vs prev run) · spice 0 · risk 34 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 6 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Jayden Daniels jayden daniels: qb rankings downgrades for week 17 fantasy football: jayden daniels & more filings actually say — line by line — the other side of the fight
+> What the Anthony Davis anthony davis: sources: warriors land anthony davis, ship draymond green to wizards filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Kevin Durant — 19/100
+### Anthony Davis' — 19/100
 
-**Event:** Kevin Durant: trending now
+**Event:** Anthony Davis': Anthony Davis’ 44 points upstaged by Wizards’ woes: ‘It’s everything right now’ - The Athletic
 
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+14 vs prev run) · spice 9 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Kevin Durant kevin durant: out for rockets vs. warriors in 1st game since draymond green trade, details revealed story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Stephen Curry's — 22/100
-
-**Event:** Stephen Curry's: Resting Rockets’ Kevin Durant will not face Stephen Curry’s Warriors
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Stephen Curry's stephen curry's: resting rockets’ kevin durant will not face stephen curry’s warriors filings actually say — line by line — the other side of the fight
+> What the Anthony Davis' anthony davis': new warriors number revealed after draymond green, wizards trade filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
 
 </details>
