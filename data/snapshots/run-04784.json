@@ -1,0 +1,23 @@
+{
+  "runNo": 4784,
+  "at": "2026-12-31T22:45:55.460Z",
+  "rows": [
+    {
+      "event": "story-cody-campbell",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-sam-houston",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 17,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
