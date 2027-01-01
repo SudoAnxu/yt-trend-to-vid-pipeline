@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4815 · Updated: 01/01/2027, 22:28:03 (Asia/Kolkata)
+Run #4816 · Updated: 01/01/2027, 23:08:03 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(37)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,63 +12,35 @@ Sources this run: trends(37)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Aaron Taylor — 17/100
+### Sam Roush — 26/100
 
-**Event:** Aaron Taylor: johnson
+**Event:** Sam Roush: CATCH-22: Bears TE Sam Roush hoping to make a world of difference
 
-**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 30 (+16 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Aaron Taylor aaron taylor: trending now filings actually say — line by line — the other side of the fight
+> What the Sam Roush sam roush: bears put sam roush on injured reserve after he played through lacerated kidney vs. packers filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 2 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Diego County — 20/100
+### Hannah Hidalgo — 16/100
 
-**Event:** Diego County: Potential for high surf, beach erosion and coastal flooding on the way to San Diego County
+**Event:** Hannah Hidalgo: Notre Dame's Leah Macy emerging as ideal co-star for Hannah Hidalgo ahead of Sweet 16 rematch with Vanderbilt
 
-**Why now:** 1 source lane(s): news · momentum 27 (+15 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Diego County diego county: rain intensity timeline: when will the heaviest downpours arrive in san diego county? story is actually a money story — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: news
-
-**Status:** ARCHIVED
-
-### John Gibson — 19/100
-
-**Event:** John Gibson: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The John Gibson john gibson: trending now story is actually a money story — the other side of the fight
+> What the Hannah Hidalgo hannah hidalgo: “we're ready for next time”: hannah hidalgo drops season-high 33 as she guides young notre dame past cal filings actually say — line by line — the part that was not supposed to be public
 
-**Competition:** 1 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Jordan Faison — 23/100
-
-**Event:** Jordan Faison: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-2 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 8.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Jordan Faison jordan faison: why notre dame wr jordan faison is ‘grateful’ for iowa story is actually a money story — the detail nobody has explained
-
-**Competition:** 4 videos in last 6h · TTS ≈ 8.4h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
 
 **Status:** ARCHIVED
 
