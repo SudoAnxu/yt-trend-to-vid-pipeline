@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4801 · Updated: 01/01/2027, 14:37:00 (Asia/Kolkata)
+Run #4802 · Updated: 01/01/2027, 15:34:37 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(38)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,23 +12,9 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (0)
 
 <details><summary>show</summary>
-
-### Adam Sandler — 17/100
-
-**Event:** Adam Sandler: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 5 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Adam Sandler adam sandler: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.2h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
