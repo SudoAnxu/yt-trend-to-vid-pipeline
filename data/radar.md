@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4828 · Updated: 02/01/2027, 03:17:44 (Asia/Kolkata)
+Run #4829 · Updated: 02/01/2027, 03:23:28 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,15 +12,29 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (9)
+## ⚫ ARCHIVED (8)
 
 <details><summary>show</summary>
+
+### Kevin Knight — 22/100
+
+**Event:** Kevin Knight: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Kevin Knight kevin knight: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 4 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** RESEARCH
 
 ### Mike Bobo — 17/100
 
 **Event:** Mike Bobo: Georgia offensive coordinator Mike Bobo named 2026 Broyles Award finalist
 
-**Why now:** 2 source lane(s): news, trends · momentum 11 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 10 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(40)
 
 **Event:** Leonard Williams: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,11 +58,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Jack Smith — 20/100
+### Jack Smith — 19/100
 
 **Event:** Jack Smith: Live updates: Jack Smith testifies before the Senate Judiciary Committee
 
-**Why now:** 2 source lane(s): trends, news · momentum 20 (+7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 2.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -62,7 +76,7 @@ Sources this run: trends(40)
 
 **Event:** Jack Smith's: Eric Schmitt defends mix-up that led to viral gaffe during Jack Smith’s hearing
 
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 20 · risk 64 · forecast window elapsed (TTS 16h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 16 (+0 vs prev run) · spice 20 · risk 64 · forecast window elapsed (TTS 16h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -72,11 +86,11 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Zach Ertz — 16/100
+### Zach Ertz — 17/100
 
 **Event:** Zach Ertz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -90,7 +104,7 @@ Sources this run: trends(40)
 
 **Event:** Nick Sirianni: explains why Makai Lemon’s role could grow with Eagles
 
-**Why now:** 2 source lane(s): news, trends · momentum 10 (-7 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 11 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -100,47 +114,19 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Joe Moore — 24/100
+### Joe Moore — 19/100
 
 **Event:** Joe Moore: Kirby Smart found way to motivate Georgia football O-line for Joe Moore Award win
 
-**Why now:** 1 source lane(s): news · momentum 33 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 28 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Joe Moore joe moore: kirby smart found way to motivate georgia football o-line for joe moore award win story is actually a money story — the other side of the fight
+> The Joe Moore joe moore: georgia veteran lineman reveals how kirby smart reacted to joe moore award news story is actually a money story — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 6.6h · sources: news
+**Competition:** 6 videos in last 6h · TTS ≈ 5.6h · sources: news
 
 **Status:** RESEARCH
-
-### Chris Cole — 22/100
-
-**Event:** Chris Cole: Georgia’s Chris Cole on Stacking NIL Deals and Balancing Pre-Med
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-3 vs prev run) · spice 5 · risk 64 · forecast window elapsed (TTS 5.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Chris Cole story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 5.9h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Brian Branch — 16/100
-
-**Event:** Brian Branch: Lions will be without Brian Branch, Kerby Joseph vs. Bears
-
-**Why now:** 1 source lane(s): news · momentum 13 (-12 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Brian Branch brian branch: lions list jahmyr gibbs as questionable, rule out brian branch and kerby joseph filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 2.6h · sources: news
-
-**Status:** ARCHIVED
 
 
 </details>
