@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4807 · Updated: 01/01/2027, 18:54:17 (Asia/Kolkata)
+Run #4808 · Updated: 01/01/2027, 19:24:36 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,91 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (6)
 
 <details><summary>show</summary>
 
-### Will Take — 19/100
+### Kurt Warner — 15/100
 
-**Event:** Will Take: “We Will Take You Wherever We Want”: Health Harms from U.S. Third-Country Removals
+**Event:** Kurt Warner: NFL Legend Kurt Warner Posts Tutorial Video for Young QBs
+
+**Why now:** 2 source lane(s): trends, news · momentum 3 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Kurt Warner kurt warner: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 9 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Anthony Richardson — 19/100
+
+**Event:** Anthony Richardson: Injury Latest Colts
+
+**Why now:** 2 source lane(s): trends, news · momentum 21 (-2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Anthony Richardson anthony richardson: colts qb anthony richardson knows what went wrong against bengals. can he fix it? story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Anthony Richardson's — 22/100
+
+**Event:** Anthony Richardson's: Why Anthony Richardson’s productive return is an indictment of Colts coach Shane Steichen
 
 **Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Will Take will take: what it means for the royal family that princess diana’s story will take center stage in 2027 filings actually say — line by line — the other side of the fight
+> What the Anthony Richardson's anthony richardson's: progress stalls in colts' turnover-filled loss to bengals filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Luke Littler — 13/100
+### Seth Rogen — 26/100
 
-**Event:** Luke Littler: World Darts Championship LIVE! Latest scores, highlights with Luke Littler, Beau Greaves and Michael van Gerwe
+**Event:** Seth Rogen: trending now
 
-**Why now:** 1 source lane(s): news · momentum 9 (-17 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+4 vs prev run) · spice 14 · risk 34 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Luke Littler luke littler: world darts championship live! luke littler, luke humphries, gary anderson in quarter-final action at alexandr filings actually say — line by line — the other side of the fight
+> The Seth Rogen situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 2.3h · sources: news
+**Competition:** 17 videos in last 6h · TTS ≈ 5.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Will Be — 16/100
+### Seth Rogen's — 18/100
 
-**Event:** Will Be: Bruno Tonioli Warns Judging Will Be Tougher Than Ever on ‘Dancing With the Stars’ Season 35
+**Event:** Seth Rogen's: Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’
 
-**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 13 (-12 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Will Be will be: prediction: a $10,000 investment in nvidia on the first trading day of 2027 will be worth this much by year's  filings actually say — line by line — the other side of the fight
+> The Seth Rogen's story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 17 videos in last 6h · TTS ≈ 4.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Steve Sarkisian — 20/100
+
+**Event:** Steve Sarkisian: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Steve Sarkisian steve sarkisian: the ncaa extended the transfer portal window. here's why texas football coach steve sarkisian approves story is actually a money story — the detail nobody has explained
+
+**Competition:** 22 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
