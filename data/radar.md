@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4787 · Updated: 01/01/2027, 05:26:22 (Asia/Kolkata)
+Run #4788 · Updated: 01/01/2027, 06:20:58 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
 Sources this run: trends(40)
 
@@ -12,79 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Bobby Flay — 21/100
+### Hayden Winks' — 19/100
 
-**Event:** Bobby Flay: Shares How a Mystery Movie Star Helped Him Win Over Brooke Williamson
+**Event:** Hayden Winks': Fantasy Football Rankings: Hayden Winks' QB, TE, D/ST, kicker Blueprint for Week 6
 
-**Why now:** 2 source lane(s): news, trends · momentum 19 (-8 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 15 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Bobby Flay bobby flay: trending now filings actually say — line by line — the other side of the fight
+> What the Hayden Winks' hayden winks': fantasy football rankings: hayden winks' rb blueprint for week 17 filings actually say — line by line — the other side of the fight
 
-**Competition:** 3 videos in last 6h · TTS ≈ 4h · sources: news, trends
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Bobby Flay's — 18/100
+### Kyle Hamilton — 16/100
 
-**Event:** Bobby Flay's: Simple Tip For Elevating Almost Any Pasta Dish Instantly
+**Event:** Kyle Hamilton: Ravens defensive back Kyle Hamilton injured vs Browns in NFL Week 16
 
-**Why now:** 1 source lane(s): news · momentum 16 (-12 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 14 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Bobby Flay's bobby flay's: preferred budget-friendly cut for philly cheesesteak isn't ribeye filings actually say — line by line — the other side of the fight
+> What the Kyle Hamilton kyle hamilton: zay flowers, kyle hamilton named pro bowlers filings actually say — line by line — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 6 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Anthony Davis — 14/100
+### Chris Pratt's — 15/100
 
-**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
+**Event:** Chris Pratt's: Inside Chris Pratt's 'Terminal List' fight with real Navy SEAL Jack Carr
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Anthony Davis anthony davis: waive candidates emerge for wizards after anthony davis trade story is actually a money story — the other side of the fight
+> The Chris Pratt's situation is weirder than the clips suggest — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 5h · sources: news
 
 **Status:** ARCHIVED
-
-### John Roberts — 18/100
-
-**Event:** John Roberts: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The John Roberts john roberts: trending now story is actually a money story — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Logan Cooley — 23/100
-
-**Event:** Logan Cooley: Named to 2027 NHL All-Star Skills
-
-**Why now:** 2 source lane(s): trends, news · momentum 26 (-5 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Logan Cooley story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** RESEARCH
 
 
 </details>
