@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4794 · Updated: 01/01/2027, 08:32:00 (Asia/Kolkata)
+Run #4795 · Updated: 01/01/2027, 09:01:36 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,65 +12,51 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (4)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Jon Bernthal's — 18/100
+### Ron Desantis — 20/100
 
-**Event:** Jon Bernthal's: Brad Pitt, Jon Bernthal’s ‘Fury’ climbs Apple TV chart
+**Event:** Ron Desantis: withdraws execution order
 
-**Why now:** 1 source lane(s): news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jon Bernthal's jon bernthal's: 6-part netflix thriller is officially the most-watched tv show of 2026 filings actually say — line by line — the other side of the fight
-
-**Competition:** 3 videos in last 6h · TTS ≈ 4.2h · sources: news
-
-**Status:** ARCHIVED
-
-### Emily Blunt — 14/100
-
-**Event:** Emily Blunt: ‘Sicario 3‘: Emily Blunt, Benicio Del Toro, Josh Brolin to Star
-
-**Why now:** 2 source lane(s): trends, news · momentum 3 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): trends · momentum 9 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Emily Blunt emily blunt: trending now filings actually say — line by line — the other side of the fight
+> What the Ron Desantis ron desantis: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
 
 **Status:** ARCHIVED
 
-### Tom Holland — 27/100
+### Noah Wyle — 22/100
 
-**Event:** Tom Holland: How Zendaya Really Feels About Law Roach Announcing Her Wedding to Tom Holland
+**Event:** Noah Wyle: ‘The Pitt’ Star Noah Wyle Mourns Heartbreaking Family Loss: ‘Devastated’
 
-**Why now:** 2 source lane(s): news, trends · momentum 25 (+13 vs prev run) · spice 18 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 14 (+9 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 6.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tom Holland tom holland: wears tight black briefs in leaked 'spider-man' video filings actually say — line by line — the detail nobody has explained
+> The Noah Wyle noah wyle: playfully hides behind wife sara as they leave craig’s restaurant after dinner date (photos) story is actually a money story — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 13 videos in last 6h · TTS ≈ 6.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Bryan Cook — 22/100
+### Thomas Moved — 19/100
 
-**Event:** Bryan Cook: Bengals’ Bryan Cook suffers injury vs. Commanders
+**Event:** Thomas Moved: Marlo Thomas Moved Out of Apartment She Shared with Phil Donahue (Exclusive)
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (-10 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> The Bryan Cook story is a proxy fight about something bigger — the other side of the fight
+> What the Thomas Moved thomas moved: marlo thomas moved out of apartment she shared with phil donahue (exclusive) filings actually say — line by line — the other side of the fight
 
-**Competition:** 12 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
 
 </details>
