@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4809 · Updated: 01/01/2027, 20:14:55 (Asia/Kolkata)
+Run #4810 · Updated: 01/01/2027, 20:44:44 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,49 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Bobby Brown — 23/100
+### Kirk Ferentz — 25/100
 
-**Event:** Bobby Brown: millie bobby brown family photo
+**Event:** Kirk Ferentz: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Bobby Brown bobby brown: millie bobby brown family photo filings actually say — line by line — the other side of the fight
-
-**Competition:** 22 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Bobby Brown's — 22/100
-
-**Event:** Bobby Brown's: Proof Millie Bobby Brown's Holiday Celebration With Her Kids Is an 11 Out of 10
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 24 (+7 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 9.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Bobby Brown's bobby brown's: proof millie bobby brown's holiday celebration with her kids is an 11 out of 10 filings actually say — line by line — the other side of the fight
+> The Kirk Ferentz kirk ferentz: why kirk ferentz is cfb's most underappreciated coach story is actually a money story — the detail nobody has explained
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 5 videos in last 6h · TTS ≈ 9.1h · sources: trends, news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Aiden Flora — 14/100
+### Marcus Freeman — 23/100
 
-**Event:** Aiden Flora: What’s it like to block for ISU star Aiden Flora? Let Austin Barrett and Jake Taylor explain
+**Event:** Marcus Freeman: Notre Dame football coach Marcus Freeman on QB CJ Carr's line checks
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 19 (+11 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Aiden Flora aiden flora: liberty bowl berth is "a blessing" for aiden flora and his iowa state teammates story is actually a money story — the other side of the fight
+> What the Marcus Freeman marcus freeman: wife filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
+**Competition:** 4 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
