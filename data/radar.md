@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4799 · Updated: 01/01/2027, 13:27:18 (Asia/Kolkata)
+Run #4800 · Updated: 01/01/2027, 14:05:54 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(38)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,49 +12,21 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (1)
 
 <details><summary>show</summary>
 
-### Ryan Gosling — 14/100
+### Adam Sandler — 16/100
 
-**Event:** Ryan Gosling: star wars: starfighter
+**Event:** Adam Sandler: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 6 (-10 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Ryan Gosling ryan gosling: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Connor Storrie — 21/100
-
-**Event:** Connor Storrie: ‘Heated Rivalry’ star Connor Storrie has arrived at the Academy Museum Gala
-
-**Why now:** 2 source lane(s): trends, news · momentum 20 (+9 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Connor Storrie connor storrie: heated rivalry's connor storrie joins mcu as villain in marvel's 'ghostrider' story is actually a money story — the other side of the fight
+> What the Adam Sandler adam sandler: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 6.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Ryan Gosling's — 19/100
-
-**Event:** Ryan Gosling's: Star Wars Starfighter Trailer Breaks a 49-Year-Old Franchise Tradition
-
-**Why now:** 1 source lane(s): news · momentum 22 (+10 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.7h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Ryan Gosling's story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 11 videos in last 6h · TTS ≈ 7.7h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.2h · sources: trends, news
 
 **Status:** ARCHIVED
 
