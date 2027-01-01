@@ -1,6 +1,6 @@
 # 🔥 TREND RADAR
 
-Run #4818 · Updated: 01/01/2027, 23:51:46 (Asia/Kolkata)
+Run #4819 · Updated: 02/01/2027, 00:15:04 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
@@ -16,11 +16,39 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
+### Tony Diaz — 24/100
+
+**Event:** Tony Diaz: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 28 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Tony Diaz tony diaz: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 2 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
+
+**Status:** RESEARCH
+
+### James Gunn's — 16/100
+
+**Event:** James Gunn's: Chris Pratt Officially Addresses Star-Lord Return Amid James Gunn's DC Departure
+
+**Why now:** 1 source lane(s): news · momentum 14 (-1 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the James Gunn's james gunn's: james gunn’s man of tomorrow first look at adria arjona’s mystery character unveiled filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+
+**Status:** ARCHIVED
+
 ### Robert Pattinson's — 15/100
 
 **Event:** Robert Pattinson's: Pierce Brosnan reacts to Robert Pattinson's casting as James Bond
 
-**Why now:** 1 source lane(s): news · momentum 11 (-17 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 11 (+0 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -30,17 +58,31 @@ Sources this run: trends(40)
 
 **Status:** ARCHIVED
 
-### Hank Brown — 19/100
+### Robert Pattinson — 16/100
+
+**Event:** Robert Pattinson: James Bond Surprise: Robert Pattinson Screen Tested to Play 007
+
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Robert Pattinson robert pattinson: netflix sets january 15 debut for robert pattinson heist thriller filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Hank Brown — 18/100
 
 **Event:** Hank Brown: Kirk Ferentz -- Iowa can't count on Hank Brown being ready Fri.
 
-**Why now:** 2 source lane(s): news, trends · momentum 20 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 19 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 9.6h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Hank Brown hank brown: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 6 videos in last 6h · TTS ≈ 9.6h · sources: news, trends
+**Competition:** 8 videos in last 6h · TTS ≈ 9.6h · sources: news, trends
 
 **Status:** ARCHIVED
 
@@ -48,7 +90,7 @@ Sources this run: trends(40)
 
 **Event:** Hank Brown's: From a botched screen to delivering in the CFP, Hank Brown’s story is one of redemption
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · external momentum 18 below 45 — watching, not striking
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 0 · risk 64 · external momentum 17 below 45 — watching, not striking
 
 **Recommended angle**
 
@@ -57,48 +99,6 @@ Sources this run: trends(40)
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
 **Status:** RESEARCH
-
-### Michael Reinstein — 17/100
-
-**Event:** Michael Reinstein: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-4 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> What the Michael Reinstein michael reinstein: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 2.6h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Kirk Ferentz — 21/100
-
-**Event:** Kirk Ferentz: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-9 vs prev run) · spice 10 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Kirk Ferentz filing that will matter in six months — the number behind the headline
-
-**Competition:** 9 videos in last 6h · TTS ≈ 16.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Leonard Williams — 20/100
-
-**Event:** Leonard Williams: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 12 (-24 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Leonard Williams leonard williams: seahawks felt “disrespected” by rams’ fourth-down qb sneak filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** ARCHIVED
 
 
 </details>
