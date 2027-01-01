@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4792 · Updated: 01/01/2027, 07:29:52 (Asia/Kolkata)
+Run #4793 · Updated: 01/01/2027, 07:54:03 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,107 +12,65 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (7)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Hayden Christensen — 20/100
+### Hugh Grant — 19/100
 
-**Event:** Hayden Christensen: trending now
+**Event:** Hugh Grant: nicole kidman, hugh grant series
 
-**Why now:** 1 source lane(s): trends · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · external momentum 12 below 45 — watching, not striking
+**Why now:** 2 source lane(s): trends, news · momentum 18 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Hayden Christensen hayden christensen: trending now filings actually say — line by line — the other side of the fight
+> What the Hugh Grant hugh grant: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends
+**Competition:** 6 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
+
+**Status:** BOOSTED
+
+### Owen Cooper — 20/100
+
+**Event:** Owen Cooper: Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant
+
+**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Owen Cooper story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
 
 **Status:** RESEARCH
 
-### Harry Potter — 15/100
+### Will Ferrell's — 22/100
 
-**Event:** Harry Potter: HBO’s Harry Potter series brings back original film actor Paul Whitehouse
+**Event:** Will Ferrell's: Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)
 
-**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 25 (+9 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Harry Potter harry potter: who is hbo’s “harry potter” reboot for? filings actually say — line by line — the other side of the fight
+> The Will Ferrell's story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
+**Competition:** 7 videos in last 6h · TTS ≈ 6.6h · sources: news
+
+**Status:** BOOSTED
+
+### Tyler Loop — 17/100
+
+**Event:** Tyler Loop: Ravens’ Jesse Minter puts Tyler Loop on notice for critical misses that are ‘almost like turnovers’
+
+**Why now:** 2 source lane(s): news, trends · momentum 7 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Tyler Loop tyler loop: trending now filings actually say — line by line — the other side of the fight
+
+**Competition:** 5 videos in last 6h · TTS ≈ 3h · sources: news, trends
 
 **Status:** ARCHIVED
-
-### Joe Burrow — 18/100
-
-**Event:** Joe Burrow: Bengals' Joe Burrow Responds After Stat About Lack of 4th-Quarter Comebacks Goes Viral
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-14 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Joe Burrow story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.6h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Joe Burrow's — 20/100
-
-**Event:** Joe Burrow's: “I’ve Barely Been Sleeping”: Bengals QB Joe Burrow’s Girlfriend Olivia Ponton Opens Up on Physical Toll Amid H
-
-**Why now:** 1 source lane(s): news · momentum 9 (-10 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Joe Burrow's story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6.4h · sources: news
-
-**Status:** ARCHIVED
-
-### Jeff Traylor — 19/100
-
-**Event:** Jeff Traylor: Baylor expected to hire UTSA's Jeff Traylor as Bears' next coach, sources say
-
-**Why now:** 2 source lane(s): news, trends · momentum 16 (-2 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Jeff Traylor jeff traylor: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 6 videos in last 6h · TTS ≈ 3.9h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Joe Klanderman — 20/100
-
-**Event:** Joe Klanderman: Everything Joe Klanderman said about the Texas Bowl on Monday
-
-**Why now:** 1 source lane(s): news · momentum 28 (-5 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Joe Klanderman joe klanderman: everything joe klanderman said about the texas bowl on monday story is actually a money story — the other side of the fight
-
-**Competition:** 2 videos in last 6h · TTS ≈ 5.6h · sources: news
-
-**Status:** RESEARCH
-
-### Keith Urban — 20/100
-
-**Event:** Keith Urban: 'Top secret': Nicole Kidman's strict new dating rules as things remain 'sensitive' with Keith Urban
-
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 11 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Keith Urban keith urban: 'top secret': nicole kidman's strict new dating rules as things remain 'sensitive' with keith urban story is actually a money story — the detail nobody has explained
-
-**Competition:** 19 videos in last 6h · TTS ≈ 6.6h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
