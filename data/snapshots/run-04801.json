@@ -1,0 +1,16 @@
+{
+  "runNo": 4801,
+  "at": "2027-01-01T09:07:00.655Z",
+  "rows": [
+    {
+      "event": "story-adam-sandler",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 5,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}

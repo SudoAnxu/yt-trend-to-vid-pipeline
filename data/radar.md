@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4800 · Updated: 01/01/2027, 14:05:54 (Asia/Kolkata)
+Run #4801 · Updated: 01/01/2027, 14:37:00 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(37)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,11 +16,11 @@ Sources this run: trends(37)
 
 <details><summary>show</summary>
 
-### Adam Sandler — 16/100
+### Adam Sandler — 17/100
 
 **Event:** Adam Sandler: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 5 (-17 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.2h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 5 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.2h − 2.5h buffer)
 
 **Recommended angle**
 
