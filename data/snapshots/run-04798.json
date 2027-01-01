@@ -1,0 +1,16 @@
+{
+  "runNo": 4798,
+  "at": "2027-01-01T07:21:26.914Z",
+  "rows": [
+    {
+      "event": "story-ken-jeong",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 8,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
