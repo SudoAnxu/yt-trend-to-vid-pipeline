@@ -1,0 +1,23 @@
+{
+  "runNo": 4814,
+  "at": "2027-01-01T16:53:05.160Z",
+  "rows": [
+    {
+      "event": "story-jordan-faison",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 23,
+      "window": "closed"
+    },
+    {
+      "event": "story-diego-county",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 12,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
