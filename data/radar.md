@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4820 · Updated: 02/01/2027, 00:27:46 (Asia/Kolkata)
+Run #4821 · Updated: 02/01/2027, 00:43:55 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(38)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,45 +16,45 @@ Sources this run: trends(40)
 
 <details><summary>show</summary>
 
-### Victor Evans — 29/100
+### Jeff Bezos — 21/100
 
-**Event:** Victor Evans: trending now
+**Event:** Jeff Bezos: pledged $10 billion to fight climate change in 2020; 6 years later, his Earth Fund is putting
 
-**Why now:** 2 source lane(s): trends, news · momentum 36 (+0 vs prev run) · spice 0 · risk 64 · external momentum 36 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Victor Evans victor evans: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
-
-**Status:** RESEARCH
-
-### Tony Diaz — 19/100
-
-**Event:** Tony Diaz: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 22 (-6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 26 (+21 vs prev run) · spice 6 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Tony Diaz tony diaz: trending now story is actually a money story — the other side of the fight
+> The Jeff Bezos jeff bezos: says his ai startup does in 12 hours what takes a team of engineers 6 to 9 months story is actually a money story — the other side of the fight
 
-**Competition:** 2 videos in last 6h · TTS ≈ 5.6h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: news, trends
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### James Gunn's — 17/100
+### Daniel Farke — 19/100
 
-**Event:** James Gunn's: Chris Pratt Officially Addresses Star-Lord Return Amid James Gunn's DC Departure
+**Event:** Daniel Farke: Joe Hart makes end-of-season Leeds prediction as Daniel Farke message shared
 
-**Why now:** 1 source lane(s): news · momentum 14 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 14 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the James Gunn's james gunn's: james gunn’s man of tomorrow first look at adria arjona’s mystery character unveiled filings actually say — line by line — the detail nobody has explained
+> What the Daniel Farke daniel farke: ‘late calls to be made’ admits daniel farke ahead of everton clash filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: news
+**Competition:** 7 videos in last 6h · TTS ≈ 3.9h · sources: news
+
+**Status:** ARCHIVED
+
+### Rose Bowl — 15/100
+
+**Event:** Rose Bowl: or Fiesta Bowl? Here’s where Devon Dampier wants Utah to open the College Football Playoff.
+
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-8 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Rose Bowl rose bowl: postponed filings actually say — line by line — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
 
 **Status:** ARCHIVED
 
