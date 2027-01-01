@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4808 · Updated: 01/01/2027, 19:24:36 (Asia/Kolkata)
+Run #4809 · Updated: 01/01/2027, 20:14:55 (Asia/Kolkata)
 
 > ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(38)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,91 +12,49 @@ Sources this run: trends(38)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (3)
 
 <details><summary>show</summary>
 
-### Kurt Warner — 15/100
+### Bobby Brown — 23/100
 
-**Event:** Kurt Warner: NFL Legend Kurt Warner Posts Tutorial Video for Young QBs
+**Event:** Bobby Brown: millie bobby brown family photo
 
-**Why now:** 2 source lane(s): trends, news · momentum 3 (-15 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Kurt Warner kurt warner: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 9 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Anthony Richardson — 19/100
-
-**Event:** Anthony Richardson: Injury Latest Colts
-
-**Why now:** 2 source lane(s): trends, news · momentum 21 (-2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 31 (+0 vs prev run) · spice 5 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Anthony Richardson anthony richardson: colts qb anthony richardson knows what went wrong against bengals. can he fix it? story is actually a money story — the other side of the fight
+> What the Bobby Brown bobby brown: millie bobby brown family photo filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
+**Competition:** 22 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Anthony Richardson's — 22/100
+### Bobby Brown's — 22/100
 
-**Event:** Anthony Richardson's: Why Anthony Richardson’s productive return is an indictment of Colts coach Shane Steichen
+**Event:** Bobby Brown's: Proof Millie Bobby Brown's Holiday Celebration With Her Kids Is an 11 Out of 10
 
-**Why now:** 1 source lane(s): news · momentum 18 (-1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
 
 **Recommended angle**
 
-> What the Anthony Richardson's anthony richardson's: progress stalls in colts' turnover-filled loss to bengals filings actually say — line by line — the other side of the fight
+> What the Bobby Brown's bobby brown's: proof millie bobby brown's holiday celebration with her kids is an 11 out of 10 filings actually say — line by line — the other side of the fight
 
 **Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
 
-**Status:** ARCHIVED
+**Status:** RESEARCH
 
-### Seth Rogen — 26/100
+### Aiden Flora — 14/100
 
-**Event:** Seth Rogen: trending now
+**Event:** Aiden Flora: What’s it like to block for ISU star Aiden Flora? Let Austin Barrett and Jake Taylor explain
 
-**Why now:** 2 source lane(s): trends, news · momentum 12 (+4 vs prev run) · spice 14 · risk 34 · forecast window elapsed (TTS 5.4h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Seth Rogen situation is weirder than the clips suggest — the other side of the fight
-
-**Competition:** 17 videos in last 6h · TTS ≈ 5.4h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Seth Rogen's — 18/100
-
-**Event:** Seth Rogen's: Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’
-
-**Why now:** 1 source lane(s): news · momentum 13 (-12 vs prev run) · spice 5 · risk 34 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 9 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Seth Rogen's story is a proxy fight about something bigger — the other side of the fight
+> The Aiden Flora aiden flora: liberty bowl berth is "a blessing" for aiden flora and his iowa state teammates story is actually a money story — the other side of the fight
 
-**Competition:** 17 videos in last 6h · TTS ≈ 4.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Steve Sarkisian — 20/100
-
-**Event:** Steve Sarkisian: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 7 (+1 vs prev run) · spice 7 · risk 64 · forecast window elapsed (TTS 8.3h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Steve Sarkisian steve sarkisian: the ncaa extended the transfer portal window. here's why texas football coach steve sarkisian approves story is actually a money story — the detail nobody has explained
-
-**Competition:** 22 videos in last 6h · TTS ≈ 8.3h · sources: trends, news
+**Competition:** 5 videos in last 6h · TTS ≈ 7.3h · sources: trends, news
 
 **Status:** ARCHIVED
 
