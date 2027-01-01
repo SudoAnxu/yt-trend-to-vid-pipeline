@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4793 · Updated: 01/01/2027, 07:54:03 (Asia/Kolkata)
+Run #4794 · Updated: 01/01/2027, 08:32:00 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
 
-Sources this run: trends(39)
+Sources this run: trends(40)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,59 +16,59 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
-### Hugh Grant — 19/100
+### Jon Bernthal's — 18/100
 
-**Event:** Hugh Grant: nicole kidman, hugh grant series
+**Event:** Jon Bernthal's: Brad Pitt, Jon Bernthal’s ‘Fury’ climbs Apple TV chart
 
-**Why now:** 2 source lane(s): trends, news · momentum 18 (-3 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Hugh Grant hugh grant: trending now filings actually say — line by line — the other side of the fight
-
-**Competition:** 6 videos in last 6h · TTS ≈ 4.2h · sources: trends, news
-
-**Status:** BOOSTED
-
-### Owen Cooper — 20/100
-
-**Event:** Owen Cooper: Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant
-
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 6h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 13 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> The Owen Cooper story is a proxy fight about something bigger — the other side of the fight
+> What the Jon Bernthal's jon bernthal's: 6-part netflix thriller is officially the most-watched tv show of 2026 filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 6h · sources: news
+**Competition:** 3 videos in last 6h · TTS ≈ 4.2h · sources: news
 
-**Status:** RESEARCH
+**Status:** ARCHIVED
 
-### Will Ferrell's — 22/100
+### Emily Blunt — 14/100
 
-**Event:** Will Ferrell's: Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)
+**Event:** Emily Blunt: ‘Sicario 3‘: Emily Blunt, Benicio Del Toro, Josh Brolin to Star
 
-**Why now:** 1 source lane(s): news · momentum 25 (+9 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.6h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Will Ferrell's story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 7 videos in last 6h · TTS ≈ 6.6h · sources: news
-
-**Status:** BOOSTED
-
-### Tyler Loop — 17/100
-
-**Event:** Tyler Loop: Ravens’ Jesse Minter puts Tyler Loop on notice for critical misses that are ‘almost like turnovers’
-
-**Why now:** 2 source lane(s): news, trends · momentum 7 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 3 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Tyler Loop tyler loop: trending now filings actually say — line by line — the other side of the fight
+> What the Emily Blunt emily blunt: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 5 videos in last 6h · TTS ≈ 3h · sources: news, trends
+**Competition:** 16 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Tom Holland — 27/100
+
+**Event:** Tom Holland: How Zendaya Really Feels About Law Roach Announcing Her Wedding to Tom Holland
+
+**Why now:** 2 source lane(s): news, trends · momentum 25 (+13 vs prev run) · spice 18 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Tom Holland tom holland: wears tight black briefs in leaked 'spider-man' video filings actually say — line by line — the detail nobody has explained
+
+**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Bryan Cook — 22/100
+
+**Event:** Bryan Cook: Bengals’ Bryan Cook suffers injury vs. Commanders
+
+**Why now:** 2 source lane(s): trends, news · momentum 16 (-10 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 6.4h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Bryan Cook story is a proxy fight about something bigger — the other side of the fight
+
+**Competition:** 12 videos in last 6h · TTS ≈ 6.4h · sources: trends, news
 
 **Status:** ARCHIVED
 
