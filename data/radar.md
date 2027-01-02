@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4844 · Updated: 02/01/2027, 09:06:46 (Asia/Kolkata)
+Run #4845 · Updated: 02/01/2027, 10:28:04 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
 Sources this run: trends(40)
 
@@ -12,91 +12,77 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (6)
+## ⚫ ARCHIVED (5)
 
 <details><summary>show</summary>
 
-### Tom Holland — 18/100
+### Justin Timberlake — 15/100
 
-**Event:** Tom Holland: How Zendaya Really Feels About Law Roach Announcing Her Wedding to Tom Holland
+**Event:** Justin Timberlake: , Jessica Biel Share Never-Before-Seen Photos on 14th Wedding Anniversary
 
-**Why now:** 2 source lane(s): news, trends · momentum 16 (+6 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): news, trends · momentum 8 (-9 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Tom Holland tom holland: trending now filings actually say — line by line — the other side of the fight
+> The Justin Timberlake story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.5h · sources: news, trends
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: news, trends
 
 **Status:** ARCHIVED
 
-### Jessica Alba — 17/100
+### Jessica Biel — 16/100
 
-**Event:** Jessica Alba: deletes Halloween photos after bloody Nancy Kerrigan costume sparks backlash
+**Event:** Jessica Biel: Justin Timberlake, Jessica Biel Share Never-Before-Seen Photos on 14th Wedding Anniversary
 
-**Why now:** 2 source lane(s): trends, news · momentum 16 (+10 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 7 (-5 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.7h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Jessica Alba jessica alba: to pay ex-husband cash warren half of her acting pension for life following divorce filings actually say — line by line — what happens next
+> What the Jessica Biel jessica biel: wants justin timberlake to ‘pick up the phone and thank’ britney spears for defending him filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 25 videos in last 6h · TTS ≈ 3.7h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Emily Blunt — 19/100
+### Billy Bob — 21/100
 
-**Event:** Emily Blunt: ‘Sicario 3‘: Emily Blunt, Benicio Del Toro, Josh Brolin to Star
+**Event:** Billy Bob: Thornton says he’s a holiday ‘purist’ as he brings back ‘traditional’ Thanksgiving at home
 
-**Why now:** 2 source lane(s): trends, news · momentum 15 (+12 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 1 source lane(s): news · momentum 17 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> The Emily Blunt emily blunt: explains why steven spielberg’s unusual director’s chair doesn’t have his name on it story is actually a money story — the detail nobody has explained
+> What the Billy Bob billy bob: why 'landman' season 3 is taking longer than expected and when billy bob thornton could return filings actually say — line by line — the detail nobody has explained
 
-**Competition:** 16 videos in last 6h · TTS ≈ 7.5h · sources: trends, news
+**Competition:** 20 videos in last 6h · TTS ≈ 4.5h · sources: news
 
 **Status:** ARCHIVED
 
-### Steven Spielberg's — 19/100
+### Anthony Davis — 19/100
 
-**Event:** Steven Spielberg's: Emily Blunt explains why Steven Spielberg’s unusual director’s chair doesn’t have his name on it
+**Event:** Anthony Davis: New Anthony Davis Rumors on Desire for New Contract After Offseason Trade Buzz
 
-**Why now:** 1 source lane(s): news · momentum 28 (+0 vs prev run) · spice 7 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Steven Spielberg's steven spielberg's: emily blunt explains why steven spielberg’s unusual director’s chair doesn’t have his name on it story is actually a money story — the detail nobody has explained
-
-**Competition:** 17 videos in last 6h · TTS ≈ 6.6h · sources: news
-
-**Status:** RESEARCH
-
-### Mike Brown — 19/100
-
-**Event:** Mike Brown: Knicks' Mike Brown questions FT disparity, Jalen Brunson's zero attempts in loss
-
-**Why now:** 1 source lane(s): news · momentum 24 (+9 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.9h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 12 (+0 vs prev run) · spice 0 · risk 34 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
-> What the Mike Brown mike brown: knicks coach mike brown ejected, felt 'disrespected' after ref turned his back filings actually say — line by line — the other side of the fight
+> The Anthony Davis story is a proxy fight about something bigger — the other side of the fight
 
-**Competition:** 8 videos in last 6h · TTS ≈ 3.9h · sources: news
+**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
 
 **Status:** ARCHIVED
 
-### Cody Rhodes — 15/100
+### Mike Lawler — 19/100
 
-**Event:** Cody Rhodes: Shares Major Update on WWE Contract and Future
+**Event:** Mike Lawler: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 8 (+2 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 8 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Cody Rhodes cody rhodes: smackdown preview, jan. 1, 2027: cody rhodes goes one-on-one with baron corbin on the first smackdown of 2027 filings actually say — line by line — the other side of the fight
+> What the Mike Lawler mike lawler: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: trends, news
 
 **Status:** ARCHIVED
 
