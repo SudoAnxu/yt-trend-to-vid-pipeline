@@ -1,8 +1,8 @@
 # 🔥 TREND RADAR
 
-Run #4847 · Updated: 02/01/2027, 13:06:33 (Asia/Kolkata)
+Run #4848 · Updated: 02/01/2027, 13:25:49 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
 Sources this run: trends(40)
 
@@ -12,21 +12,21 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (3)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Alex De — 25/100
+### Max Purcell — 21/100
 
-**Event:** Alex De: Flavio Cobolli reveals reason behind tears as Novak Djokovic and Alex De Minaur monitor injury situation
+**Event:** Max Purcell: Nonthaburi 3: Yaroslav Demin vs Max Purcell
 
-**Why now:** 1 source lane(s): news · momentum 17 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 11 (+1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.1h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Alex De alex de: january 2, 2027: alex de minaur vs thiago agustin tirante prediction market filings actually say — line by line — the other side of the fight
+> What the Max Purcell max purcell: january 1, 2027: max purcell vs marco trungelliti prediction market filings actually say — line by line — the other side of the fight
 
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+**Competition:** 1 videos in last 6h · TTS ≈ 3.1h · sources: trends, news
 
 **Status:** ARCHIVED
 
@@ -34,7 +34,7 @@ Sources this run: trends(40)
 
 **Event:** Katherine Schwarzenegger: , 36, looks 'exactly' like mom Maria Shriver, 71, in new photo
 
-**Why now:** 2 source lane(s): trends, news · momentum 13 (-6 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): trends, news · momentum 13 (+0 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -43,20 +43,6 @@ Sources this run: trends(40)
 **Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Hayden Christensen — 21/100
-
-**Event:** Hayden Christensen: trending now
-
-**Why now:** 2 source lane(s): trends, news · momentum 28 (-6 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.2h − 2.5h buffer)
-
-**Recommended angle**
-
-> The Hayden Christensen story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 8 videos in last 6h · TTS ≈ 7.2h · sources: trends, news
-
-**Status:** BOOSTED
 
 
 </details>

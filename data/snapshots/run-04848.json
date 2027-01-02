@@ -1,0 +1,23 @@
+{
+  "runNo": 4848,
+  "at": "2027-01-02T07:55:48.709Z",
+  "rows": [
+    {
+      "event": "story-max-purcell",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-katherine-schwarzenegger",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 13,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
