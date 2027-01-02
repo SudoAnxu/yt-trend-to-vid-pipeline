@@ -1,0 +1,37 @@
+{
+  "runNo": 4842,
+  "at": "2027-01-02T02:50:13.144Z",
+  "rows": [
+    {
+      "event": "story-bradley-cooper",
+      "alert": "ARCHIVE",
+      "opportunity": 16,
+      "momentum": 3,
+      "window": "closed"
+    },
+    {
+      "event": "story-will-bring",
+      "alert": "ARCHIVE",
+      "opportunity": 18,
+      "momentum": 14,
+      "window": "closed"
+    },
+    {
+      "event": "story-officially-hits-free",
+      "alert": "ARCHIVE",
+      "opportunity": 19,
+      "momentum": 19,
+      "window": "unknown"
+    },
+    {
+      "event": "story-ben-stiller",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 22,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
