@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4855 · Updated: 02/01/2027, 17:27:20 (Asia/Kolkata)
+Run #4856 · Updated: 02/01/2027, 18:04:44 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: TypeError: fetch failed
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(40)
+Sources this run: trends(35)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,21 +12,35 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (1)
+## ⚫ ARCHIVED (2)
 
 <details><summary>show</summary>
 
-### Ben Shelton — 17/100
+### Mark Harmon — 15/100
 
-**Event:** Ben Shelton: October 27, 2026: Ben Shelton vs Aleksandar Kovacevic: Set 1 Winner Tennis Prediction Market
+**Event:** Mark Harmon: What To Watch Tuesday: Mark Harmon, Michael Weatherly, And LL COOL J Return To The NCIS Franchise
 
-**Why now:** 2 source lane(s): news, trends · momentum 5 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 5 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.2h − 2.5h buffer)
 
 **Recommended angle**
 
-> What the Ben Shelton ben shelton: trending now filings actually say — line by line — the other side of the fight
+> What the Mark Harmon mark harmon: trending now filings actually say — line by line — the other side of the fight
 
-**Competition:** 25 videos in last 6h · TTS ≈ 4.5h · sources: news, trends
+**Competition:** 15 videos in last 6h · TTS ≈ 4.2h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Mark Harmon's — 13/100
+
+**Event:** Mark Harmon's: 'NCIS: Origins' Premiere Sneak Peek: Mark Harmon's Gibbs Gets Shot! (Exclusive)
+
+**Why now:** 1 source lane(s): news · momentum 10 (-18 vs prev run) · spice 0 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> What the Mark Harmon's mark harmon's: mark harmon’s ncis future addressed by cbs boss filings actually say — line by line — the other side of the fight
+
+**Competition:** 22 videos in last 6h · TTS ≈ 3.4h · sources: news
 
 **Status:** ARCHIVED
 
