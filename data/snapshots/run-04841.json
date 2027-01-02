@@ -1,0 +1,16 @@
+{
+  "runNo": 4841,
+  "at": "2027-01-02T02:24:56.542Z",
+  "rows": [
+    {
+      "event": "story-ben-stiller",
+      "alert": "ARCHIVE",
+      "opportunity": 23,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
