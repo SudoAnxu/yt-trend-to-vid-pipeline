@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4849 · Updated: 02/01/2027, 14:13:11 (Asia/Kolkata)
+Run #4850 · Updated: 02/01/2027, 14:59:46 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
+> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
 
-Sources this run: trends(40)
+Sources this run: trends(39)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -12,15 +12,57 @@ Sources this run: trends(40)
 
 ## 🟡 WATCH (0)
 
-## ⚫ ARCHIVED (5)
+## ⚫ ARCHIVED (4)
 
 <details><summary>show</summary>
 
-### Floyd Mayweather — 26/100
+### Justin Bieber — 20/100
+
+**Event:** Justin Bieber: trending now
+
+**Why now:** 2 source lane(s): trends, news · momentum 25 (+6 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+
+**Recommended angle**
+
+> The Justin Bieber justin bieber: shoves photographer in new year's eve video story is actually a money story — the other side of the fight
+
+**Competition:** 25 videos in last 6h · TTS ≈ 4.9h · sources: trends, news
+
+**Status:** ARCHIVED
+
+### Ryan Gosling's — 16/100
+
+**Event:** Ryan Gosling's: Star Wars Starfighter Trailer Breaks a 49-Year-Old Franchise Tradition
+
+**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+
+**Recommended angle**
+
+> What the Ryan Gosling's ryan gosling's: ryan gosling’s r-rated 164-minute sci-fi flop officially lands on netflix filings actually say — line by line — the other side of the fight
+
+**Competition:** 11 videos in last 6h · TTS ≈ 4.5h · sources: news
+
+**Status:** ARCHIVED
+
+### Paul Giamatti — 21/100
+
+**Event:** Paul Giamatti: Julianne Moore Goes Full Method Opposite Paul Giamatti in A24's 'The Debut' Trailer
+
+**Why now:** 2 source lane(s): news, trends · momentum 27 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+
+**Recommended angle**
+
+> The Paul Giamatti paul giamatti: trending now story is actually a money story — the other side of the fight
+
+**Competition:** 1 videos in last 6h · TTS ≈ 7.3h · sources: news, trends
+
+**Status:** ARCHIVED
+
+### Floyd Mayweather — 23/100
 
 **Event:** Floyd Mayweather: finally announces his next two fights including 100 million blockbuster
 
-**Why now:** 2 source lane(s): trends, news · momentum 23 (+13 vs prev run) · spice 16 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 17 (-6 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -29,62 +71,6 @@ Sources this run: trends(40)
 **Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
 
 **Status:** ARCHIVED
-
-### Adam Forde — 18/100
-
-**Event:** Adam Forde: Cairns Taipans stand down head coach Adam Forde after verbal assault on ref
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> The Adam Forde adam forde: cairns taipans stand down head coach adam forde after verbal assault on ref story is actually a money story — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 7.5h · sources: news
-
-**Status:** RESEARCH
-
-### Alex De — 22/100
-
-**Event:** Alex De: Flavio Cobolli reveals reason behind tears as Novak Djokovic and Alex De Minaur monitor injury situation
-
-**Why now:** 1 source lane(s): news · momentum 16 (-1 vs prev run) · spice 9 · risk 64 · forecast window elapsed (TTS 3.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Alex De alex de: january 2, 2027: alex de minaur vs thiago agustin tirante prediction market filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** ARCHIVED
-
-### Katherine Schwarzenegger — 22/100
-
-**Event:** Katherine Schwarzenegger: , 36, looks 'exactly' like mom Maria Shriver, 71, in new photo
-
-**Why now:** 2 source lane(s): trends, news · momentum 14 (+1 vs prev run) · spice 4 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
-
-**Recommended angle**
-
-> What the Katherine Schwarzenegger katherine schwarzenegger: shares family christmas photos with parents maria shriver and arnold filings actually say — line by line — the other side of the fight
-
-**Competition:** 5 videos in last 6h · TTS ≈ 4.5h · sources: trends, news
-
-**Status:** ARCHIVED
-
-### Schwarzenegger Shares Family — 21/100
-
-**Event:** Schwarzenegger Shares Family: Katherine Schwarzenegger Shares Family Christmas Photos With Parents Maria Shriver and Arnold
-
-**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 4 · risk 64 · external momentum 19 below 45 — watching, not striking
-
-**Recommended angle**
-
-> What the Schwarzenegger Shares Family schwarzenegger shares family: katherine schwarzenegger shares family christmas photos with parents maria shriver and arnold filings actually say — line by line — the other side of the fight
-
-**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
-
-**Status:** RESEARCH
 
 
 </details>
