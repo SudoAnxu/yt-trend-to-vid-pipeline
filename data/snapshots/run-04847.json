@@ -1,0 +1,30 @@
+{
+  "runNo": 4847,
+  "at": "2027-01-02T07:36:32.790Z",
+  "rows": [
+    {
+      "event": "story-alex-de",
+      "alert": "ARCHIVE",
+      "opportunity": 25,
+      "momentum": 17,
+      "window": "closed"
+    },
+    {
+      "event": "story-katherine-schwarzenegger",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 13,
+      "window": "closed"
+    },
+    {
+      "event": "story-hayden-christensen",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 28,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
