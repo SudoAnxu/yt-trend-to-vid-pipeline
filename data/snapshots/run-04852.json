@@ -1,0 +1,16 @@
+{
+  "runNo": 4852,
+  "at": "2027-01-02T10:44:23.163Z",
+  "rows": [
+    {
+      "event": "story-michelle-randolph",
+      "alert": "ARCHIVE",
+      "opportunity": 28,
+      "momentum": 25,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
