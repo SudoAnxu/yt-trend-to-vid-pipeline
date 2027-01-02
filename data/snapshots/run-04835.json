@@ -1,0 +1,30 @@
+{
+  "runNo": 4835,
+  "at": "2027-01-02T00:19:43.958Z",
+  "rows": [
+    {
+      "event": "story-mark-ingram",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 11,
+      "window": "closed"
+    },
+    {
+      "event": "story-marcus-freeman",
+      "alert": "ARCHIVE",
+      "opportunity": 17,
+      "momentum": 10,
+      "window": "closed"
+    },
+    {
+      "event": "story-alex-sarr",
+      "alert": "ARCHIVE",
+      "opportunity": 21,
+      "momentum": 34,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
