@@ -1,0 +1,16 @@
+{
+  "runNo": 4837,
+  "at": "2027-01-02T01:07:30.816Z",
+  "rows": [
+    {
+      "event": "story-rose-bowl",
+      "alert": "ARCHIVE",
+      "opportunity": 14,
+      "momentum": 3,
+      "window": "closed"
+    }
+  ],
+  "errors": [
+    "gdelt: Error: HTTP 429"
+  ]
+}
