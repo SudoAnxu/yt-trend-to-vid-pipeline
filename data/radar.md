@@ -1,10 +1,10 @@
 # 🔥 TREND RADAR
 
-Run #4850 · Updated: 02/01/2027, 14:59:46 (Asia/Kolkata)
+Run #4851 · Updated: 02/01/2027, 15:14:41 (Asia/Kolkata)
 
-> ⚠️ Collector issues this run: gdelt: SyntaxError: Unexpected token 'T', "The specif"... is not valid JSON
+> ⚠️ Collector issues this run: gdelt: Error: HTTP 429
 
-Sources this run: trends(39)
+Sources this run: trends(37)
 
 ## 🚨 STRIKE NOW (0)
 
@@ -16,11 +16,25 @@ Sources this run: trends(39)
 
 <details><summary>show</summary>
 
+### Ben Shelton's — 22/100
+
+**Event:** Ben Shelton's: “Proud Of You Gang” – Ben Shelton’s Sister Emma Shares Rare Message As American Looks Back On 2026
+
+**Why now:** 1 source lane(s): news · momentum 19 (+0 vs prev run) · spice 0 · risk 64 · external momentum 19 below 45 — watching, not striking
+
+**Recommended angle**
+
+> What the Ben Shelton's ben shelton's: “proud of you gang” – ben shelton’s sister emma shares rare message as american looks back on 2026 filings actually say — line by line — the other side of the fight
+
+**Competition:** 0 videos in last 6h · TTS ≈ 3.5h · sources: news
+
+**Status:** RESEARCH
+
 ### Justin Bieber — 20/100
 
 **Event:** Justin Bieber: trending now
 
-**Why now:** 2 source lane(s): trends, news · momentum 25 (+6 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
+**Why now:** 2 source lane(s): trends, news · momentum 22 (-3 vs prev run) · spice 4 · risk 64 · YouTube momentum high while external faded — story already owned by competition
 
 **Recommended angle**
 
@@ -34,7 +48,7 @@ Sources this run: trends(39)
 
 **Event:** Ryan Gosling's: Star Wars Starfighter Trailer Breaks a 49-Year-Old Franchise Tradition
 
-**Why now:** 1 source lane(s): news · momentum 12 (+1 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
+**Why now:** 1 source lane(s): news · momentum 12 (+0 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 4.5h − 2.5h buffer)
 
 **Recommended angle**
 
@@ -44,31 +58,17 @@ Sources this run: trends(39)
 
 **Status:** ARCHIVED
 
-### Paul Giamatti — 21/100
+### Paul Giamatti — 20/100
 
 **Event:** Paul Giamatti: Julianne Moore Goes Full Method Opposite Paul Giamatti in A24's 'The Debut' Trailer
 
-**Why now:** 2 source lane(s): news, trends · momentum 27 (+18 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 7.3h − 2.5h buffer)
+**Why now:** 2 source lane(s): news, trends · momentum 23 (-4 vs prev run) · spice 0 · risk 64 · forecast window elapsed (TTS 8h − 2.5h buffer)
 
 **Recommended angle**
 
 > The Paul Giamatti paul giamatti: trending now story is actually a money story — the other side of the fight
 
-**Competition:** 1 videos in last 6h · TTS ≈ 7.3h · sources: news, trends
-
-**Status:** ARCHIVED
-
-### Floyd Mayweather — 23/100
-
-**Event:** Floyd Mayweather: finally announces his next two fights including 100 million blockbuster
-
-**Why now:** 2 source lane(s): trends, news · momentum 17 (-6 vs prev run) · spice 13 · risk 64 · YouTube momentum high while external faded — story already owned by competition
-
-**Recommended angle**
-
-> The Floyd Mayweather story is a proxy fight about something bigger — the other side of the fight
-
-**Competition:** 25 videos in last 6h · TTS ≈ 6h · sources: trends, news
+**Competition:** 1 videos in last 6h · TTS ≈ 8h · sources: news, trends
 
 **Status:** ARCHIVED
 
