@@ -1,0 +1,16 @@
+{
+  "runNo": 4836,
+  "at": "2027-01-02T00:50:38.756Z",
+  "rows": [
+    {
+      "event": "story-james-cameron-s",
+      "alert": "ARCHIVE",
+      "opportunity": 22,
+      "momentum": 19,
+      "window": "unknown"
+    }
+  ],
+  "errors": [
+    "gdelt: TypeError: fetch failed"
+  ]
+}
